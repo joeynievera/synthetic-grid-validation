@@ -1,0 +1,258 @@
+{
+  "level": 2,
+  "title": "Electrical parameters",
+  "status": "done",
+  "note": "",
+  "scores": [
+    {
+      "name": "Line reactance per km, 330 kV (generated / baseline)",
+      "value": "0.15",
+      "band": "low",
+      "meaning": "median 0.252 vs 1.701 ohm/km"
+    },
+    {
+      "name": "Line rating, 330 kV (generated / baseline)",
+      "value": "1.28",
+      "band": "moderate",
+      "meaning": "median 1,122 vs 875 MVA"
+    },
+    {
+      "name": "Line reactance per km, 225 kV (generated / baseline)",
+      "value": "0.54",
+      "band": "low",
+      "meaning": "median 0.428 vs 0.797 ohm/km"
+    },
+    {
+      "name": "Line rating, 225 kV (generated / baseline)",
+      "value": "0.73",
+      "band": "moderate",
+      "meaning": "median 542 vs 740 MVA"
+    },
+    {
+      "name": "Line reactance per km, 161 kV (generated / baseline)",
+      "value": "0.72",
+      "band": "moderate",
+      "meaning": "median 0.301 vs 0.415 ohm/km"
+    },
+    {
+      "name": "Line rating, 161 kV (generated / baseline)",
+      "value": "1.35",
+      "band": "low",
+      "meaning": "median 287 vs 213 MVA"
+    },
+    {
+      "name": "Shared corridors with similar reactance",
+      "value": "40%",
+      "band": "low",
+      "meaning": "of 50 corridors in both grids, combined reactance within 30% of the baseline's"
+    },
+    {
+      "name": "Shared corridors with similar rating",
+      "value": "16%",
+      "band": "low",
+      "meaning": "of 50 corridors in both grids, total rating within 30%"
+    },
+    {
+      "name": "Shared corridors with similar charging (B)",
+      "value": "0%",
+      "band": "low",
+      "meaning": "of 50 corridors in both grids, total line charging within 30%"
+    },
+    {
+      "name": "Matched substations with similar transformer capacity",
+      "value": "57%",
+      "band": "moderate",
+      "meaning": "of 7 substations with transformers in both grids, total MVA within 30%"
+    },
+    {
+      "name": "Transformer reactance on own rating (generated / baseline)",
+      "value": "0.10",
+      "band": "low",
+      "meaning": "median 0.016 vs 0.160 pu"
+    },
+    {
+      "name": "Matched generation sites with similar capacity",
+      "value": "57%",
+      "band": "moderate",
+      "meaning": "of 7 substations with generation in both grids, total Pmax within 30%"
+    },
+    {
+      "name": "Generator Qmax / Pmax (generated / baseline)",
+      "value": "1.23",
+      "band": "moderate",
+      "meaning": "median 0.47 vs 0.38 Mvar per MW"
+    },
+    {
+      "name": "Generator Qmin / Pmax (generated / baseline)",
+      "value": "2.27",
+      "band": "low",
+      "meaning": "median -0.11 vs -0.05 Mvar per MW"
+    }
+  ],
+  "details": {
+    "comparable_kv": 161.0,
+    "matching": {
+      "max_km": 25.0,
+      "tie_km": 1.0,
+      "name_slack_km": 5.0,
+      "name_stopwords": [],
+      "site_matches": {}
+    },
+    "tolerance": 0.3,
+    "lines_by_kv": {
+      "baseline": {
+        "161.0": {
+          "n": 136,
+          "n_short": 3,
+          "n_unrated": 0,
+          "r_km": 0.12668513840381354,
+          "x_km": 0.4151318799060135,
+          "b_km": 0.0017784925131583591,
+          "xr": 3.276879081591288,
+          "rate": 213.00000011532393,
+          "hz": 1.29646231764505
+        },
+        "225.0": {
+          "n": 7,
+          "n_short": 0,
+          "n_unrated": 0,
+          "r_km": 0.16042881656400215,
+          "x_km": 0.7971028970344406,
+          "b_km": 5.210023913213577e-05,
+          "xr": 4.968576759632807,
+          "rate": 740.0,
+          "hz": 0.3074807181067535
+        },
+        "330.0": {
+          "n": 18,
+          "n_short": 0,
+          "n_unrated": 0,
+          "r_km": 0.3202729419619712,
+          "x_km": 1.7005026526619944,
+          "b_km": 6.632659609652804e-05,
+          "xr": 5.309541969420078,
+          "rate": 875.1450000238174,
+          "hz": 0.5067261842186418
+        }
+      },
+      "generated": {
+        "161.0": {
+          "n": 199,
+          "n_short": 18,
+          "n_unrated": 0,
+          "r_km": 0.05003321524064318,
+          "x_km": 0.30055188633632307,
+          "b_km": 4.252245711171437,
+          "xr": 6.005065039714515,
+          "rate": 287.100343297478,
+          "hz": 53.939850632090085
+        },
+        "330.0": {
+          "n": 19,
+          "n_short": 4,
+          "n_unrated": 0,
+          "r_km": 0.02118829458874983,
+          "x_km": 0.25208010687097204,
+          "b_km": 1.4272068433205884,
+          "xr": 11.897686665412827,
+          "rate": 1122.4703432972,
+          "hz": 28.618942457155402
+        },
+        "225.0": {
+          "n": 1,
+          "n_short": 0,
+          "n_unrated": 0,
+          "r_km": 0.0518617839963654,
+          "x_km": 0.4284098988164305,
+          "b_km": 3.954342908266503,
+          "xr": 8.260608598548297,
+          "rate": 542.220343297302,
+          "hz": 62.10230884810493
+        }
+      }
+    },
+    "corridors": {
+      "n_x": 50,
+      "similar_x": 40.0,
+      "median_x": 1.0831745027337982,
+      "n_rate": 50,
+      "similar_rate": 16.0,
+      "median_rate": 1.3478889349580983,
+      "n_b": 50,
+      "similar_b": 0.0,
+      "median_b": 5077.607865117116
+    },
+    "transformers": {
+      "n_b": 18,
+      "n_g": 17,
+      "mva_b": 17490.000000209307,
+      "mva_g": 17000.00583605258,
+      "n_both": 7,
+      "similar": 57.142857142857146,
+      "x_own_b": 0.15999000000331762,
+      "x_own_g": 0.016000005492755362
+    },
+    "generators": {
+      "n_both": 7,
+      "similar": 57.142857142857146,
+      "baseline": {
+        "n": 24,
+        "mw": 5590.25,
+        "qmax": 0.38280000000000003,
+        "qmin": -0.048850000000000005
+      },
+      "generated": {
+        "n": 39,
+        "mw": 5323.4,
+        "qmax": 0.47,
+        "qmin": -0.111
+      }
+    },
+    "data_checks": [
+      {
+        "grid": "Validated V3",
+        "text": "Validated V3, 330 kV lines: X and B per km imply 1 Hz, far from 50-60 Hz (median X 1.701 ohm/km, B 0.000 uS/km); one of the two is probably not realistic."
+      },
+      {
+        "grid": "Validated V3",
+        "text": "Validated V3: 1 of its 18 lines at 330 kV has less than a quarter of the median reactance per km (1.701 ohm/km), for example K2BSP - Yendi, 0.0071 ohm/km over 349 km. Such lines draw much more flow than a real line would."
+      },
+      {
+        "grid": "Validated V3",
+        "text": "Validated V3, 225 kV lines: X and B per km imply 0 Hz, far from 50-60 Hz (median X 0.797 ohm/km, B 0.000 uS/km); one of the two is probably not realistic."
+      },
+      {
+        "grid": "Validated V3",
+        "text": "Validated V3, 161 kV lines: X and B per km imply 1 Hz, far from 50-60 Hz (median X 0.415 ohm/km, B 0.002 uS/km); one of the two is probably not realistic."
+      },
+      {
+        "grid": "Validated V3",
+        "text": "Validated V3: 9 of its 136 lines at 161 kV have less than a quarter of the median reactance per km (0.415 ohm/km), for example Kasoa - Nkawkaw, 0.0035 ohm/km over 120 km; Mallam - A4BSP, 0.0036 ohm/km over 13 km; Kumasi - Konongo, 0.0036 ohm/km over 44 km. Such lines draw much more flow than a real line would."
+      },
+      {
+        "grid": "Validated V3",
+        "text": "Validated V3: 225 kV lines have 1.9 times the reactance per km of 161 kV lines (0.80 vs 0.42 ohm/km); higher-voltage lines normally have about the same or lower reactance per km."
+      },
+      {
+        "grid": "Validated V3",
+        "text": "Validated V3: 330 kV lines have 2.1 times the reactance per km of 225 kV lines (1.70 vs 0.80 ohm/km); higher-voltage lines normally have about the same or lower reactance per km."
+      },
+      {
+        "grid": "Validated V3",
+        "text": "Validated V3: 15 of its 18 transformers (at 161 kV and above) have exactly the same reactance (0.016 pu on 100 MVA), which suggests a default value rather than transformer-by-transformer data."
+      },
+      {
+        "grid": "Automated",
+        "text": "Automated, 330 kV lines: X and B per km imply 29 Hz, far from 50-60 Hz (median X 0.252 ohm/km, B 1.427 uS/km); one of the two is probably not realistic."
+      },
+      {
+        "grid": "Automated",
+        "text": "Automated: 5 of its 19 lines at 330 kV have less than a quarter of the median reactance per km (0.252 ohm/km), for example Tamale Substation - Savelugu Substation 1, 0.0018 ohm/km over 27 km; Tema Substation 1 - Tema Substation 4, 0.0072 ohm/km over 2 km; Tema Substation 1 - Tema Substation 4, 0.0206 ohm/km over 2 km. Such lines draw much more flow than a real line would."
+      },
+      {
+        "grid": "Automated",
+        "text": "Automated: 65 of its 199 lines at 161 kV have less than a quarter of the median reactance per km (0.301 ohm/km), for example Akwatia Substation - Tafo Substation, 0.0006 ohm/km over 55 km; Winneba Substation - Kasoa, 0.0008 ohm/km over 28 km; Ahafo Site - Mim Substation, 0.0008 ohm/km over 27 km. Such lines draw much more flow than a real line would."
+      }
+    ]
+  }
+}

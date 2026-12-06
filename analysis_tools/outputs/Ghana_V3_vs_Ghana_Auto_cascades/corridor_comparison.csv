@@ -1,0 +1,188 @@
+corridor,baseline_circuits,baseline_rank,baseline_share_pct,generated_circuits,generated_rank,generated_share_pct
+Akosombo - Tafo,2,1,58.86,2,72,0.01
+Nkawkaw - Tafo,1,2,6.87,4,36,0.12
+Prestea - Tarkwa,1,3,4.31,1,,0.0
+Bolgatanga2 - NewTamale,1,4,1.97,1,,0.0
+Asiekpe - Ho,1,5,1.63,0,,
+Sunyani - Techiman,1,6,1.56,2,37,0.11
+Asiekpe (transformer),1,7,1.55,0,,
+Bolgatanga2 (transformer),1,8,1.52,2,,0.0
+NewTamale (transformer),1,9,1.52,1,68,0.02
+Ho - Kpevee,1,10,1.44,0,,
+Bogoso - Prestea,1,11,1.39,1,,0.0
+Bolgatanga - Zebilla,1,12,1.33,1,6,2.35
+Kpandue - Kpevee,1,13,1.19,0,,
+Bogoso - Dunkwa,1,14,0.94,1,61,0.03
+Berekum - Sunyani,1,15,0.79,1,9,2.22
+Akosombo - Kumasi,1,16,0.78,0,,
+Kara - Yendi,1,17,0.61,0,,
+Bolgatanga - Tamale,1,18,0.58,1,,0.0
+Youga - Zebilla,1,19,0.57,0,,
+ESKenyase - Kenyase,2,20,0.57,0,,
+NewTema - Volta,2,21,0.55,0,,
+Aflao - LomeAflao,2,22,0.54,2,34,0.13
+Kenyase - Kumasi,1,23,0.54,1,8,2.26
+K2BSP (transformer),1,24,0.52,1,,0.0
+K2BSP - Yendi,1,25,0.52,0,,
+BRElubo - Efasu,2,26,0.52,0,,
+Zebilla (transformer),1,27,0.51,0,,
+Bolgatanga2 - Zagtouli,1,28,0.5,0,,
+NewTarkwa - Tarkwa,1,29,0.49,0,,
+Bolgatanga2 - Kodeni,1,30,0.49,0,,
+NewAbirem - Nkawkaw,1,31,0.44,0,,
+Asiekpe - Sogakope,1,32,0.39,0,,
+Bawku - Zebilla,1,33,0.33,3,,0.0
+Bui - Sawla,1,34,0.31,1,51,0.06
+Akosombo - Kpong,4,35,0.21,7,17,1.09
+Akyempim - Bogoso,1,36,0.19,1,71,0.02
+Bingerville - Dunkwa2,1,37,0.17,0,,
+Elubo - Riviera,1,38,0.15,0,,
+Kpong - Volta,4,39,0.13,1,,0.0
+Abobo - Elubo,1,40,0.12,0,,
+SmelterII - Volta,6,41,0.12,6,43,0.08
+Elubo - Prestea,1,42,0.11,1,,0.0
+Obuasi - Prestea,1,43,0.1,0,,
+Dunkwa2 (transformer),1,44,0.09,0,,
+KarPower - SmelterII,2,45,0.09,0,,
+Aboadze - Tarkwa,1,46,0.09,0,,
+SmelterI - SmelterII,6,47,0.08,0,,
+Akosombo - Asiekpe,2,48,0.07,1,10,2.12
+JNSunonAsogli - SunonAsogli,2,49,0.07,0,,
+Achimota - Mallam,2,50,0.07,0,,
+BRElubo - Elubo,1,51,0.06,0,,
+Akwatia - NewObuasi,1,52,0.06,0,,
+Aboadze - Karpower,1,53,0.06,0,,
+Ayanfuri - ESAyanfuri,2,54,0.06,0,,
+Navrongo - Tumu,1,55,0.06,0,,
+CapeCoast - Winneba,2,56,0.05,7,38,0.11
+Kenyase - Sunyani,1,57,0.05,1,29,0.19
+NewTamale - Tamale,3,58,0.05,2,,0.0
+Aboadze - CapeCoast,2,59,0.04,3,78,0.01
+KarPower - Karpower,1,60,0.04,0,,
+A3BSP - Volta,4,61,0.04,3,54,0.05
+NewTarkwa - Prestea,1,62,0.04,0,,
+A3BSP - Achimota,3,63,0.04,4,28,0.23
+Sawla - Wa,1,64,0.04,2,81,0.01
+Kasoa - Nkawkaw,1,65,0.03,0,,
+Aboadze - PP330,2,66,0.03,0,,
+Nkawkaw (internal line),2,67,0.03,0,,
+Kumasi - Techiman,1,68,0.03,1,52,0.06
+K2BSP - Kumasi,1,69,0.03,2,,0.0
+Achimota - Winneba,1,70,0.03,0,,
+Dunkwa (transformer),1,71,0.03,0,,
+Elubo (transformer),1,72,0.03,0,,
+Kintampo - NewTamale,1,73,0.03,0,,
+EnclavedPower - SmelterII,2,74,0.03,2,39,0.11
+Tamale - Yendi,2,75,0.03,1,47,0.07
+Konongo - Nkawkaw,1,76,0.02,2,63,0.03
+Aflao - Asiekpe,2,77,0.02,1,41,0.1
+NewObuasi - Obuasi,1,78,0.02,0,,
+KpongGS - Volta,1,79,0.02,0,,
+Buipe - Kintampo,1,80,0.02,0,,
+Akosombo - KpongGS,1,81,0.02,0,,
+Asawinso - Ayanfuri,1,82,0.02,0,,
+ESKenyase - NewObuasi,1,83,0.02,0,,
+SunonAsogli (transformer),1,84,0.02,1,77,0.01
+Buipe - Tamale,1,85,0.02,0,,
+CapeCoast - Mallam,1,86,0.02,0,,
+Akwatia - Tafo,1,87,0.02,2,53,0.06
+Mallam - Winneba,2,88,0.02,0,,
+NewTamale - Savannah,1,89,0.02,1,69,0.02
+Dunkwa - ESAyanfuri,1,90,0.02,0,,
+Akosombo - Volta,4,91,0.02,0,,
+Buipe - Savannah,1,92,0.02,1,,0.0
+Kintampo - Techiman,1,93,0.02,0,,
+ESKenyase - Kumasi,2,94,0.02,0,,
+Konongo - Kumasi,1,95,0.02,0,,
+Kenyase - Obuasi,1,96,0.01,0,,
+Takoradi - Tarkwa,1,97,0.01,1,74,0.01
+Ayanfuri - Dunkwa,1,98,0.01,2,76,0.01
+Efasu - Elubo,1,99,0.01,0,,
+Achimota - Kpong,1,100,0.01,0,,
+Asawinso - Bibiani,1,101,0.01,0,,
+K2BSP - Nkawkaw,1,102,0.01,1,,0.0
+Yendi (transformer),1,103,0.01,0,,
+K2BSP - Konongo,1,104,0.01,1,57,0.04
+A4BSP - PP330,1,105,0.01,0,,
+Efasu - Essiama,1,106,0.01,0,,
+Asawinso - Juabeso,1,107,0.01,1,23,0.3
+Bolgatanga2 - OuagaSud,2,108,0.01,0,,
+Dunkwa2 - PP330,2,109,0.01,0,,
+Bolgatanga - Navrongo,1,110,0.01,0,,
+Adubuliyili - Yendi,1,111,0.01,0,,
+SunonAsogli - Volta,3,112,0.0,1,,0.0
+Essiama - Takoradi,1,113,0.0,1,,0.0
+Adubuliyili - Nayagnia,1,114,0.0,0,,
+Asawinso - ESAyanfuri,1,115,0.0,0,,
+Dunkwa - NewObuasi,1,116,0.0,0,,
+Juabeso - Mim,1,117,0.0,1,4,2.76
+Aboadze - Winneba,1,118,0.0,0,,
+Aboadze - K2BSP,0,,,1,1,53.93
+Asawinso - Dunkwa,0,,,1,2,6.02
+LomeAflao - SunonAsogli,0,,,1,3,5.12
+LomeAflao (transformer),0,,,1,5,2.55
+Asiekpe - Kpevee,0,,,1,7,2.27
+Bolgatanga (internal line),0,,,1,11,1.85
+Kasoa - Mallam,0,,,2,12,1.58
+Kumasi - Obuasi,0,,,2,13,1.57
+Volta (internal line),0,,,4,14,1.43
+Aboadze (internal line),0,,,4,15,1.29
+Asawinso (internal line),0,,,1,16,1.17
+Kpong (internal line),0,,,7,18,1.06
+Bolgatanga - Bolgatanga2,0,,,1,19,0.87
+SmelterII (internal line),0,,,17,20,0.77
+Achimota (internal line),0,,,1,21,0.46
+Tamale - [unmatched] Savelugu Substation 2,0,,,1,22,0.39
+CapeCoast (internal line),0,,,9,24,0.29
+Sunyani (internal line),0,,,1,25,0.29
+Bui - Savannah,0,,,1,26,0.27
+EnclavedPower - Volta,0,,,19,27,0.24
+Kumasi (internal line),0,,,8,30,0.19
+Tarkwa (internal line),0,,,3,31,0.18
+JNSunonAsogli - Volta,0,,,5,32,0.16
+SmelterII - SunonAsogli,0,,,3,33,0.14
+Bolgatanga2 - Nayagnia,0,,,2,35,0.12
+Industry - Mallam,0,,,3,40,0.11
+Dunkwa - Obuasi,0,,,5,42,0.1
+Akwatia - Obuasi,0,,,1,44,0.08
+Aboadze - Volta,1,,0.0,1,45,0.08
+Bui - Techiman,1,,0.0,2,46,0.07
+Kasoa - Winneba,0,,,5,48,0.07
+Bui - Sunyani,1,,0.0,1,49,0.06
+Tumu - Wa,1,,0.0,1,50,0.06
+Dunkwa - Prestea,0,,,1,55,0.04
+Savannah (transformer),0,,,1,56,0.04
+Aboadze - Takoradi,2,,0.0,1,58,0.04
+Volta (transformer),1,,0.0,2,59,0.04
+Tamale (internal line),0,,,1,60,0.03
+Bolgatanga2 - Tumu,0,,,1,62,0.03
+JNSunonAsogli - Kpong,0,,,3,64,0.02
+Akyempim - Tarkwa,0,,,2,65,0.02
+Prestea (transformer),1,,0.0,1,66,0.02
+Kpong - Tafo,0,,,1,67,0.02
+Buipe - NewTamale,0,,,1,70,0.02
+Mim - Sunyani,1,,0.0,1,73,0.01
+Bui - K2BSP,0,,,1,75,0.01
+Aboadze (transformer),1,,0.0,2,79,0.01
+K2BSP (internal line),0,,,1,80,0.01
+Buipe - Techiman,0,,,1,82,0.01
+Tamale (transformer),0,,,1,83,0.01
+A4BSP - Mallam,1,,0.0,0,,
+Asawinso (transformer),1,,0.0,0,,
+BRElubo - Essiama,1,,0.0,0,,
+Bawku - Sinkasse,1,,0.0,0,,
+Bui (transformer),0,,,1,,0.0
+Bui - Kintampo,1,,0.0,0,,
+Davie - JNSunonAsogli,1,,0.0,0,,
+ESKenyase - Obuasi,1,,0.0,0,,
+Elubo - Moyassue,1,,0.0,0,,
+EnclavedPower (transformer),0,,,1,,0.0
+Essiama - Prestea,0,,,2,,0.0
+Industry - SmelterII,1,,0.0,0,,
+JNSunonAsogli (internal line),0,,,1,,0.0
+JNSunonAsogli - Tafo,0,,,1,,0.0
+K2BSP - Kintampo,1,,0.0,0,,
+Kenyase - Mim,0,,,2,,0.0
+Kintampo (transformer),1,,0.0,0,,
+Kumasi (transformer),0,,,1,,0.0
+Nayagnia (transformer),0,,,1,,0.0

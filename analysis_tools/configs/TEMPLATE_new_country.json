@@ -1,0 +1,32 @@
+{
+  "_how_to_use": "Copy this file to configs/<country>.json, replace the <...> values, and delete the keys you do not need (any key starting with _ is just a note and is ignored). Then run: python check_config.py configs/<country>.json. Every option is explained in README.md (section Configuration).",
+
+  "country": "<Country name, used in titles>",
+  "output_prefix": "<short_name_for_output_files>",
+  "output_dir": "../outputs",
+
+  "_optional_top_level": "expected_ranges and fuel_synonyms are optional; delete them if not needed.",
+  "expected_ranges": {
+    "name": "<where these ranges come from>",
+    "ranges": {"load_per_bus_mean_MW": "6-18 MW"}
+  },
+  "fuel_synonyms": {"<label used in your files>": "<standard fuel: gas, oil, coal, nuclear, hydro, solar, wind, ...>"},
+
+  "grids": {
+    "baseline": {
+      "label": "<name of the trusted reference grid>",
+      "case": "../inputs/<baseline_case>.m",
+
+      "_optional_baseline": "Everything below is optional. Without bus_csv, coordinates and names are read from mpc.coordinates / mpc.bus_name in the .m file if present.",
+      "bus_csv": {"path": "../inputs/<bus_table>.csv", "bus": "auto", "lat": "auto", "lon": "auto", "name": "auto"},
+      "generator_csv": {"path": "../inputs/<generator_table>.csv", "fuel": "auto", "name": "auto"},
+      "transformer_rule": "auto",
+      "substation_grouping": "auto"
+    },
+    "generated": {
+      "_optional_generated": "Delete this whole 'generated' section if there is no generated grid yet; the metrics and map then run on the baseline alone.",
+      "label": "<name of the automatically generated grid>",
+      "case": "../inputs/<generated_case>.m"
+    }
+  }
+}

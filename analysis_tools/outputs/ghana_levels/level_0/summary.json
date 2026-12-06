@@ -1,0 +1,63 @@
+{
+  "level": 0,
+  "title": "Inventory and statistics",
+  "status": "done",
+  "note": "",
+  "scores": [
+    {
+      "name": "Birchfield checks within range: Validated V3",
+      "value": "7 of 25",
+      "band": "-",
+      "meaning": "checks with data where the grid falls in the expected range (realism against the reference grids, not agreement between the two grids)"
+    },
+    {
+      "name": "Birchfield checks within range: Automated",
+      "value": "7 of 25",
+      "band": "-",
+      "meaning": "checks with data where the grid falls in the expected range (realism against the reference grids, not agreement between the two grids)"
+    },
+    {
+      "name": "Same Birchfield verdict as the baseline",
+      "value": "64%",
+      "band": "moderate",
+      "meaning": "16 of 25 checks give both grids the same verdict"
+    },
+    {
+      "name": "Substations (generated / baseline)",
+      "value": "0.86",
+      "band": "moderate",
+      "meaning": "77 vs 90"
+    },
+    {
+      "name": "Lines (in service) (generated / baseline)",
+      "value": "1.31",
+      "band": "low",
+      "meaning": "219 vs 167"
+    },
+    {
+      "name": "Total load (MW) (generated / baseline)",
+      "value": "0.79",
+      "band": "moderate",
+      "meaning": "2,100 vs 2,648"
+    },
+    {
+      "name": "Generating capacity (MW) (generated / baseline)",
+      "value": "0.95",
+      "band": "high",
+      "meaning": "5,323 vs 5,590"
+    }
+  ],
+  "details": {
+    "birchfield_within_range": {
+      "Validated V3": [
+        7,
+        25
+      ],
+      "Automated": [
+        7,
+        25
+      ]
+    },
+    "same_verdict_pct": 64.0
+  }
+}

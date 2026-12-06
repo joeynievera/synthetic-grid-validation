@@ -1,0 +1,15 @@
+metric,baseline,generated
+sites,82,77
+corridors,111,107
+mean_degree,2.707317073170732,2.779220779220779
+max_degree,8,8
+max_degree_site,Volta,Tema Substation 1
+pct_degree_1,28.048780487804876,20.77922077922078
+clustering,0.1402439024390244,0.16849103277674704
+islands,2,1
+largest_island_pct,97.5609756097561,100.0
+diameter_hops,13,15
+mean_path_hops,5.387658227848101,5.817498291182502
+bridges,32,23
+pct_bridges,28.82882882882883,21.49532710280374
+cut_sites,21,23

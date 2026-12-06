@@ -1,0 +1,6 @@
+# Personal Claude Code files (each person keeps their own)
+CLAUDE.local.md
+.claude/settings.local.json
+# Local Python environment and caches
+venv/
+__pycache__/

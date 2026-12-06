@@ -1,0 +1,95 @@
+generated_bus,generated_name,baseline_substation,distance_km,how
+1,Konongo Substation_161kV,Konongo,0.01,name + location
+2,Ahafo Site_161kV,Kenyase,0.09,location only
+3,Buipe Substation_161kV,Buipe,0.03,name + location
+4,Akropong Substation_161kV,Akosombo,0.03,location only
+5,Kpong Generating Station_161kV,Kpong,9.35,name + location
+6,Techiman Substation_161kV,Techiman,0.02,name + location
+7,Kpong_161kV,Kpong,0.03,name + location
+8,Tema Substation 1_330kV,Volta,0.03,location only
+9,Tema Substation 1_161kV,Volta,0.03,location only
+10,Station B Korlebu_161kV,Industry,4.59,location only
+11,Station D_161kV,Achimota,3.53,location; tie with Industry
+12,Volta River Authority_161kV,Sunyani,0.06,location only
+13,Obuasi Substation_161kV,Obuasi,0.01,name + location
+14,Akwatia Substation_161kV,Akwatia,0.04,name + location
+15,Asawinso Substation_161kV,Asawinso,0.04,name + location
+16,GENSER_161kV,Ayanfuri,0.12,location only
+17,Dunkwa_161kV,Dunkwa,0.02,name + location
+18,Kumasi Substation_161kV,Kumasi,0.09,name + location
+19,Tafo Substation_161kV,Tafo,0.02,name + location
+20,Wa Substation_161kV,Wa,0.04,location only
+21,Zebilla Substation_161kV,Zebilla,0.05,name + location
+22,Bolgatanga Substation 1_161kV,Bolgatanga,18.76,name + location
+23,Bolgatanga Substation 2_161kV,Bolgatanga,0.02,name + location
+24,Tarkwa Substation 1_161kV,Tarkwa,0.12,name + location
+25,Sawla Substation_161kV,Sawla,0.06,name + location
+26,Gridco Substation Tamale_161kV,Tamale,0.03,name + location
+27,Leo Substation_161kV,Tumu,5.49,location only
+28,Lome Substation_161kV,LomeAflao,5.08,name + location
+29,GRIDCo Prestea Substation_161kV,Prestea,0.22,name + location
+30,Aboso Substation 1_161kV,Tarkwa,7.23,location only
+31,Bui Hydro Substation_161kV,Bui,0.33,location only
+32,Aflao Sub Station_161kV,Aflao,0.04,name + location
+33,Elmina Substation_161kV,CapeCoast,11.14,location only
+34,Saltpond Substation_161kV,CapeCoast,23.69,location only
+35,Mamponteng Substation 1_161kV,K2BSP,7.45,location only
+36,Aburi Substation_161kV,JNSunonAsogli,10.25,location only
+37,Tema Substation 2_161kV,Volta,5.27,location only
+38,Yendi Substation_161kV,Yendi,0.03,name + location
+39,Winneba Substation_161kV,Winneba,0.04,name + location
+40,Takoradi Sub-Station_161kV,Takoradi,0.88,name + location
+41,Aboadze Substation_330kV,Aboadze,0.14,name + location
+42,Aboadze Substation_161kV,Aboadze,0.14,name + location
+43,Medina Estates Substation 1_161kV,A3BSP,0.04,location only
+44,Gbawe Substation_161kV,Mallam,0.02,location only
+45,Bawku Substation_161kV,Bawku,0.04,name + location
+46,Nkawkaw Substation_161kV,Nkawkaw,0.01,name + location
+47,Prestea Substation_161kV,Bogoso,8.22,location only
+48,Tarkwa Substation 2_161kV,Tarkwa,3.32,name + location
+49,Cape Coast Substation 1_161kV,CapeCoast,0.02,name + location
+50,Mafere Substation_225kV,Elubo,0.0,location only
+51,Essiama Substation_161kV,Essiama,0.01,name + location
+52,Tema Substation 3_330kV,SunonAsogli,0.05,location only
+53,Tema Substation 3_161kV,SunonAsogli,0.05,location only
+54,Tema Substation 4_161kV,EnclavedPower,0.05,location only
+55,Bolgatanga II Substation_330kV,Bolgatanga2,0.08,name + location
+56,Bolgatanga II Substation_225kV,Bolgatanga2,0.08,name + location
+57,Bolgatanga II Substation_161kV,Bolgatanga2,0.08,name + location
+58,Smelter 2_161kV,SmelterII,0.09,name + location
+59,Tamale Substation_330kV,NewTamale,0.09,location; tie with Adubuliyili
+60,Tamale Substation_161kV,NewTamale,0.09,location; tie with Adubuliyili
+61,ECG Substation_161kV,Kumasi,4.49,location; tie with K3BSP
+62,Mamponteng Substation 2_330kV,K2BSP,0.1,location only
+63,Mamponteng Substation 2_161kV,K2BSP,0.1,location only
+64,Shama Junction Substation_330kV,Aboadze,0.67,location only
+65,Tema Substation 5_161kV,SmelterII,0.55,"location; tie with NewTema, SmelterI"
+66,Mim Substation_161kV,Mim,0.04,location only
+67,Berekum Substation_161kV,Berekum,0.04,name + location
+68,Juabeso Substation_161kV,Juabeso,0.04,name + location
+69,Kpone_161kV,Volta,4.51,location; tie with EnclavedPower
+70,Kasoa_161kV,Kasoa,0.04,name + location
+71,Kpeve Substation_161kV,Kpevee,0.02,name + location
+72,Navrongo Substation_161kV,Nayagnia,4.18,location; tie with Bolgatanga2
+73,Medina Estates Substation 2_161kV,Achimota,6.06,location only
+74,Kasoa Substation_161kV,Kasoa,8.0,name + location
+75,Cape Coast Substation 2_161kV,CapeCoast,10.86,name + location
+76,Bibiani Substation_161kV,Asawinso,17.29,location only
+77,Savelugu Substation 1_161kV,Tamale,15.07,location only
+78,Savelugu Substation 2_161kV,[unmatched] Savelugu Substation 2,28.9,nearest baseline substation is Tamale at 28.9 km
+79,Asiekpe Substaion_161kV,Asiekpe,0.03,name + location
+80,Tema Substation 6_161kV,JNSunonAsogli,4.9,location only
+81,Kintampo Substation_161kV,Savannah,0.02,location; tie with Buipe
+82,Akyempim_161kV,Akyempim,0.13,name + location
+83,Aboso Substation 2_161kV,Akyempim,15.57,location only
+84,Duayaw Nkwanta Substation_161kV,Sunyani,16.48,location only
+85,Lome Substation_330kV,LomeAflao,5.08,name + location
+86,GRIDCo Prestea Substation_225kV,Prestea,0.22,name + location
+87,Bui Hydro Substation_330kV,Bui,0.33,location only
+88,Tema Substation 2_330kV,Volta,5.27,location only
+89,Aboadze Substation_330kV,Aboadze,0.14,name + location
+90,Tema Substation 4_330kV,EnclavedPower,0.05,location only
+91,ECG Substation_330kV,Kumasi,4.49,location; tie with K3BSP
+92,Navrongo Substation_330kV,Nayagnia,4.18,location; tie with Bolgatanga2
+93,Savelugu Substation 1_330kV,Tamale,15.07,location only
+94,Kintampo Substation_330kV,Savannah,0.02,location; tie with Buipe

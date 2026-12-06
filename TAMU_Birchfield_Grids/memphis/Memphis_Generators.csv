@@ -1,0 +1,190 @@
+Gen
+BusNum,BusName,ID,Status,FuelType,MvarMax,MW,Mvar,MWMin,MWMax,AGC,AVR,RegBusNum,VoltSet,MvarMin,EnforceMWLimit,PartFact,CostModel
+808,Greers Ferry Lake_G_1,1,Closed,WAT (Water),18.40,48.00,-2.40,15.00,48.00,YES,NO,808,1.04000,-2.40,YES,48.00,Cubic
+809,Greers Ferry Lake_G_2,2,Closed,WAT (Water),18.40,48.00,-2.40,15.00,48.00,YES,NO,809,1.04000,-2.40,YES,48.00,Cubic
+810,Marion_G_1,1,Closed,BIT (Bituminous Coal),15.40,33.00,15.40,30.00,33.00,YES,YES,4,1.04000,-4.00,YES,33.00,Cubic
+811,Marion_G_2,2,Closed,BIT (Bituminous Coal),15.40,33.00,15.40,30.00,33.00,YES,YES,4,1.04000,-4.00,YES,33.00,Cubic
+812,Marion_G_3,3,Closed,BIT (Bituminous Coal),15.40,33.00,15.40,30.00,33.00,YES,YES,4,1.04000,-4.00,YES,33.00,Cubic
+813,Marion_G_4,4,Closed,NG (Natural Gas),38.20,75.00,28.89,40.00,75.00,YES,YES,4,1.04000,-8.30,YES,75.00,Cubic
+814,Marion_G_5,5,Closed,NG (Natural Gas),38.20,75.00,28.89,40.00,75.00,YES,YES,4,1.04000,-8.30,YES,75.00,Cubic
+815,Barkley_G_1,1,Closed,WAT (Water),12.50,32.50,12.50,32.50,32.50,YES,YES,6,1.04000,-1.60,YES,32.50,Cubic
+816,Barkley_G_2,2,Closed,WAT (Water),12.50,32.50,12.50,32.50,32.50,YES,YES,6,1.04000,-1.60,YES,32.50,Cubic
+817,Barkley_G_3,3,Closed,WAT (Water),12.50,32.50,12.50,32.50,32.50,YES,YES,6,1.04000,-1.60,YES,32.50,Cubic
+818,Barkley_G_4,4,Closed,WAT (Water),12.50,32.50,12.50,32.50,32.50,YES,YES,6,1.04000,-1.60,YES,32.50,Cubic
+819,Kentucky Dam_G_1,1,Closed,WAT (Water),17.10,44.60,0.25,18.90,44.60,YES,YES,8,1.04000,-2.20,YES,44.60,Cubic
+820,Kentucky Dam_G_2,2,Closed,WAT (Water),16.30,42.40,0.25,18.90,42.40,YES,YES,8,1.04000,-2.10,YES,42.40,Cubic
+821,Kentucky Dam_G_3,3,Closed,WAT (Water),16.30,42.40,0.25,18.90,42.40,YES,YES,8,1.04000,-2.10,YES,42.40,Cubic
+822,Kentucky Dam_G_4,4,Closed,WAT (Water),17.10,44.60,0.25,18.90,44.60,YES,YES,8,1.04000,-2.20,YES,44.60,Cubic
+823,Kentucky Dam_G_5,5,Closed,WAT (Water),17.10,44.60,0.25,18.90,44.60,YES,YES,8,1.04000,-2.20,YES,44.60,Cubic
+824,Shawnee_G_1,1,Closed,BIT (Bituminous Coal),81.60,51.00,-15.15,51.00,175.00,YES,YES,11,1.04000,-21.30,YES,175.00,Cubic
+825,Shawnee_G_2,2,Closed,BIT (Bituminous Coal),81.60,51.00,-15.15,51.00,175.00,YES,YES,11,1.04000,-21.30,YES,175.00,Cubic
+826,Shawnee_G_3,3,Closed,BIT (Bituminous Coal),81.60,51.00,-15.15,51.00,175.00,YES,YES,11,1.04000,-21.30,YES,175.00,Cubic
+827,Shawnee_G_4,4,Closed,BIT (Bituminous Coal),81.60,51.00,-15.15,51.00,175.00,YES,YES,11,1.04000,-21.30,YES,175.00,Cubic
+828,Shawnee_G_5,5,Closed,BIT (Bituminous Coal),81.60,51.00,-15.15,51.00,175.00,YES,YES,11,1.04000,-21.30,YES,175.00,Cubic
+829,Shawnee_G_6,6,Closed,BIT (Bituminous Coal),81.60,51.00,-15.15,51.00,175.00,YES,YES,11,1.04000,-21.30,YES,175.00,Cubic
+830,Shawnee_G_7,7,Closed,BIT (Bituminous Coal),81.60,51.00,-15.15,51.00,175.00,YES,YES,11,1.04000,-21.30,YES,175.00,Cubic
+831,Shawnee_G_8,8,Closed,BIT (Bituminous Coal),81.60,51.00,-15.15,51.00,175.00,YES,YES,11,1.04000,-21.30,YES,175.00,Cubic
+832,Shawnee_G_9,9,Closed,BIT (Bituminous Coal),81.60,51.00,-15.15,51.00,175.00,YES,YES,11,1.04000,-21.30,YES,175.00,Cubic
+833,L L Wilkins_G_1,1,Closed,NG (Natural Gas),3.10,5.00,-0.70,5.00,6.00,YES,YES,14,1.04000,-0.70,YES,6.00,Cubic
+834,L L Wilkins_G_2,2,Closed,NG (Natural Gas),3.80,5.00,-0.80,5.00,7.50,YES,YES,14,1.04000,-0.80,YES,7.50,Cubic
+835,L L Wilkins_G_3,3,Closed,NG (Natural Gas),8.20,5.00,-1.80,5.00,16.20,YES,YES,14,1.04000,-1.80,YES,16.20,Cubic
+836,L L Wilkins_G_4,4,Closed,NG (Natural Gas),13.00,11.00,-2.80,11.00,25.50,YES,YES,14,1.04000,-2.80,YES,25.50,Cubic
+837,Taum Sauk_G_1,1,Closed,WAT (Water),93.12,204.00,38.12,165.00,204.00,YES,NO,837,1.04000,-10.00,YES,204.00,Cubic
+838,Taum Sauk_G_2,2,Closed,WAT (Water),93.12,204.00,38.12,165.00,204.00,YES,NO,838,1.04000,-10.00,YES,204.00,Cubic
+839,Jackson (MO)_G_1,1,Closed,DFO (Distillate Fuel Oil),3.20,6.80,3.20,2.50,6.80,YES,NO,20,1.04000,-0.80,YES,6.80,Cubic
+840,Jackson (MO)_G_2,2,Closed,DFO (Distillate Fuel Oil),3.20,6.80,3.20,2.50,6.80,YES,NO,20,1.04000,-0.80,YES,6.80,Cubic
+841,Kennett_G_1,1,Closed,DFO (Distillate Fuel Oil),2.90,6.20,2.90,5.00,6.20,YES,YES,21,1.04000,-0.80,YES,6.20,Cubic
+842,Kennett_G_2,2,Closed,DFO (Distillate Fuel Oil),2.90,6.20,2.90,5.00,6.20,YES,YES,21,1.04000,-0.80,YES,6.20,Cubic
+843,Kennett_G_3,3,Closed,NG (Natural Gas),3.30,6.40,3.30,5.10,6.40,YES,YES,21,1.04000,-0.70,YES,6.40,Cubic
+844,Kennett_G_4,4,Closed,NG (Natural Gas),3.30,6.40,3.30,5.10,6.40,YES,YES,21,1.04000,-0.70,YES,6.40,Cubic
+845,Kennett_G_5,5,Closed,DFO (Distillate Fuel Oil),2.90,6.20,2.90,5.00,6.20,YES,YES,21,1.04000,-0.80,YES,6.20,Cubic
+846,New Madrid_G_1,1,Closed,BIT (Bituminous Coal),302.90,170.00,-34.70,170.00,650.00,YES,YES,22,1.04000,-79.30,YES,650.00,Cubic
+847,New Madrid_G_2,2,Closed,BIT (Bituminous Coal),302.90,170.00,-34.70,170.00,650.00,YES,YES,22,1.04000,-79.30,YES,650.00,Cubic
+848,Allen_G_1,1,Closed,NG (Natural Gas),176.60,7.10,4.64,0.00,347.00,YES,YES,25,1.05000,-38.50,YES,347.00,Cubic
+849,Allen_G_2,2,Closed,NG (Natural Gas),176.60,69.40,4.65,0.00,347.00,YES,YES,25,1.05000,-38.50,YES,347.00,Cubic
+850,Allen_G_3,3,Closed,DFO (Distillate Fuel Oil),11.10,5.00,4.62,5.00,23.90,YES,YES,25,1.05000,-2.90,YES,23.90,Cubic
+851,Allen_G_4,4,Closed,DFO (Distillate Fuel Oil),11.10,5.00,4.62,5.00,23.90,YES,YES,25,1.05000,-2.90,YES,23.90,Cubic
+852,Allen_G_5,5,Closed,DFO (Distillate Fuel Oil),11.10,5.00,4.62,5.00,23.90,YES,YES,25,1.05000,-2.90,YES,23.90,Cubic
+853,Allen_G_6,6,Closed,DFO (Distillate Fuel Oil),11.10,5.00,4.62,5.00,23.90,YES,YES,25,1.05000,-2.90,YES,23.90,Cubic
+854,Allen_G_7,7,Closed,DFO (Distillate Fuel Oil),11.10,5.00,4.62,5.00,23.90,YES,YES,25,1.05000,-2.90,YES,23.90,Cubic
+855,Allen_G_8,8,Closed,DFO (Distillate Fuel Oil),11.10,5.00,4.62,5.00,23.90,YES,YES,25,1.05000,-2.90,YES,23.90,Cubic
+856,Allen_G_9,9,Closed,DFO (Distillate Fuel Oil),11.10,5.00,4.62,5.00,23.90,YES,YES,25,1.05000,-2.90,YES,23.90,Cubic
+857,Allen_G_10,10,Closed,DFO (Distillate Fuel Oil),27.80,10.00,4.62,10.00,59.60,YES,YES,25,1.05000,-7.30,YES,59.60,Cubic
+858,Allen_G_11,11,Closed,DFO (Distillate Fuel Oil),27.80,10.00,4.62,10.00,59.60,YES,YES,25,1.05000,-7.30,YES,59.60,Cubic
+859,Allen_G_12,12,Closed,DFO (Distillate Fuel Oil),27.80,10.00,4.62,10.00,59.60,YES,YES,25,1.05000,-7.30,YES,59.60,Cubic
+860,Allen_G_13,13,Closed,DFO (Distillate Fuel Oil),27.80,10.00,4.62,10.00,59.60,YES,YES,25,1.05000,-7.30,YES,59.60,Cubic
+861,Allen_G_14,14,Closed,DFO (Distillate Fuel Oil),11.10,5.00,4.62,5.00,23.90,YES,YES,25,1.05000,-2.90,YES,23.90,Cubic
+862,Allen_G_15,15,Closed,DFO (Distillate Fuel Oil),11.10,5.00,4.62,5.00,23.90,YES,YES,25,1.05000,-2.90,YES,23.90,Cubic
+863,Allen_G_16,16,Closed,DFO (Distillate Fuel Oil),11.10,5.00,4.62,5.00,23.90,YES,YES,25,1.05000,-2.90,YES,23.90,Cubic
+864,Allen_G_17,17,Closed,DFO (Distillate Fuel Oil),11.10,5.00,4.62,5.00,23.90,YES,YES,25,1.05000,-2.90,YES,23.90,Cubic
+865,Allen_G_18,18,Closed,DFO (Distillate Fuel Oil),11.10,5.00,4.62,5.00,23.90,YES,YES,25,1.05000,-2.90,YES,23.90,Cubic
+866,Allen_G_19,19,Closed,DFO (Distillate Fuel Oil),11.10,5.00,4.62,5.00,23.90,YES,YES,25,1.05000,-2.90,YES,23.90,Cubic
+867,Allen_G_20,20,Closed,DFO (Distillate Fuel Oil),11.10,5.00,4.62,5.00,23.90,YES,YES,25,1.05000,-2.90,YES,23.90,Cubic
+868,Allen_G_21,21,Closed,DFO (Distillate Fuel Oil),11.10,5.00,4.62,5.00,23.90,YES,YES,25,1.05000,-2.90,YES,23.90,Cubic
+869,Allen_G_22,22,Closed,DFO (Distillate Fuel Oil),11.10,5.00,4.62,5.00,23.90,YES,YES,25,1.05000,-2.90,YES,23.90,Cubic
+870,Allen_G_23,23,Closed,NG (Natural Gas),242.70,0.00,4.62,0.00,476.90,YES,YES,25,1.05000,-52.90,YES,476.90,Cubic
+871,Pickwick Landing Dam_G_1,1,Closed,WAT (Water),15.40,40.00,15.40,32.70,40.00,YES,YES,28,1.04000,-2.00,YES,40.00,Cubic
+872,Pickwick Landing Dam_G_2,2,Closed,WAT (Water),15.40,40.00,15.40,32.70,40.00,YES,YES,28,1.04000,-2.00,YES,40.00,Cubic
+873,Pickwick Landing Dam_G_3,3,Closed,WAT (Water),15.40,40.00,15.40,32.70,40.00,YES,YES,28,1.04000,-2.00,YES,40.00,Cubic
+874,Pickwick Landing Dam_G_4,4,Closed,WAT (Water),15.40,40.00,15.40,32.70,40.00,YES,YES,28,1.04000,-2.00,YES,40.00,Cubic
+875,Pickwick Landing Dam_G_5,5,Closed,WAT (Water),15.40,40.00,15.40,30.80,40.00,YES,YES,28,1.04000,-2.00,YES,40.00,Cubic
+876,Pickwick Landing Dam_G_6,6,Closed,WAT (Water),15.40,40.00,15.40,30.80,40.00,YES,YES,28,1.04000,-2.00,YES,40.00,Cubic
+877,Independence Steam Electric Station_G_1,1,Closed,BIT (Bituminous Coal),419.40,900.00,137.88,220.00,900.00,NO,YES,30,1.06000,-109.80,YES,900.00,Cubic
+878,Independence Steam Electric Station_G_2,2,Closed,BIT (Bituminous Coal),419.40,900.00,137.88,220.00,900.00,NO,YES,30,1.06000,-109.80,YES,900.00,Cubic
+879,Sikeston Power Station_G_1,1,Closed,BIT (Bituminous Coal),121.60,108.20,-31.80,70.00,261.00,YES,YES,33,1.04000,-31.80,YES,261.00,Cubic
+880,Poplar Bluff Generating Station_G_1,1,Closed,NG (Natural Gas),3.60,7.00,3.60,3.00,7.00,YES,YES,35,1.04000,-0.80,YES,7.00,Cubic
+881,Poplar Bluff Generating Station_G_2,2,Closed,NG (Natural Gas),3.60,7.00,3.60,3.00,7.00,YES,YES,35,1.04000,-0.80,YES,7.00,Cubic
+882,Poplar Bluff Generating Station_G_3,3,Closed,DFO (Distillate Fuel Oil),3.10,6.70,3.10,3.00,6.70,YES,YES,35,1.04000,-0.80,YES,6.70,Cubic
+883,Poplar Bluff Generating Station_G_4,4,Closed,NG (Natural Gas),3.40,6.70,3.40,3.00,6.70,YES,YES,35,1.04000,-0.70,YES,6.70,Cubic
+884,Poplar Bluff Generating Station_G_5,5,Closed,NG (Natural Gas),3.40,6.70,3.40,3.00,6.70,YES,YES,35,1.04000,-0.70,YES,6.70,Cubic
+885,St Francis Energy Facility_G_1,1,Closed,NG (Natural Gas),128.90,183.00,-28.10,183.00,253.30,YES,YES,36,1.04000,-28.10,YES,253.30,Cubic
+886,St Francis Energy Facility_G_2,2,Closed,NG (Natural Gas),128.90,183.00,-28.10,183.00,253.30,YES,YES,36,1.04000,-28.10,YES,253.30,Cubic
+887,Essex_G_1,1,Closed,NG (Natural Gas),61.70,86.00,-13.50,86.00,121.20,YES,YES,39,1.04000,-13.50,YES,121.20,Cubic
+888,Lagoon Creek_G_1,1,Closed,NG (Natural Gas),88.30,78.20,-19.20,78.20,173.40,YES,YES,42,1.04000,-19.20,YES,173.40,Cubic
+889,Lagoon Creek_G_2,2,Closed,NG (Natural Gas),88.30,78.20,-19.20,78.20,173.40,YES,YES,42,1.04000,-19.20,YES,173.40,Cubic
+890,Lagoon Creek_G_3,3,Closed,NG (Natural Gas),43.00,60.00,-9.40,60.00,84.50,YES,YES,42,1.04000,-9.40,YES,84.50,Cubic
+891,Lagoon Creek_G_4,4,Closed,NG (Natural Gas),43.90,65.24,-9.60,60.00,86.20,YES,YES,42,1.04000,-9.60,YES,86.20,Cubic
+892,Lagoon Creek_G_5,5,Closed,NG (Natural Gas),43.90,60.00,-9.60,60.00,86.20,YES,YES,42,1.04000,-9.60,YES,86.20,Cubic
+893,Lagoon Creek_G_6,6,Closed,NG (Natural Gas),43.90,60.00,-9.60,60.00,86.20,YES,YES,42,1.04000,-9.60,YES,86.20,Cubic
+894,Lagoon Creek_G_7,7,Closed,NG (Natural Gas),43.00,60.00,-9.40,60.00,84.50,YES,YES,42,1.04000,-9.40,YES,84.50,Cubic
+895,Lagoon Creek_G_8,8,Closed,NG (Natural Gas),43.00,60.00,-9.40,60.00,84.50,YES,YES,42,1.04000,-9.40,YES,84.50,Cubic
+896,Lagoon Creek_G_9,9,Closed,NG (Natural Gas),43.00,60.00,-9.40,60.00,84.50,YES,YES,42,1.04000,-9.40,YES,84.50,Cubic
+897,Lagoon Creek_G_10,10,Closed,NG (Natural Gas),43.00,60.00,-9.40,60.00,84.50,YES,YES,42,1.04000,-9.40,YES,84.50,Cubic
+898,Lagoon Creek_G_11,11,Closed,NG (Natural Gas),43.00,60.00,-9.40,60.00,84.50,YES,YES,42,1.04000,-9.40,YES,84.50,Cubic
+899,Lagoon Creek_G_12,12,Closed,NG (Natural Gas),43.00,60.00,-9.40,60.00,84.50,YES,YES,42,1.04000,-9.40,YES,84.50,Cubic
+900,Lagoon Creek_G_13,13,Closed,NG (Natural Gas),43.00,60.00,-9.40,60.00,84.50,YES,YES,42,1.04000,-9.40,YES,84.50,Cubic
+901,Lagoon Creek_G_14,14,Closed,NG (Natural Gas),43.90,60.00,-9.60,60.00,86.20,YES,YES,42,1.04000,-9.60,YES,86.20,Cubic
+902,Lagoon Creek_G_15,15,Closed,NG (Natural Gas),131.10,96.80,-28.60,96.80,257.60,YES,YES,42,1.04000,-28.60,YES,257.60,Cubic
+903,Paragould Reciprocating_G_1,1,Closed,NG (Natural Gas),3.30,6.00,3.30,6.00,6.40,YES,NO,45,1.04000,-0.70,YES,6.40,Cubic
+904,Paragould Reciprocating_G_2,2,Closed,NG (Natural Gas),3.30,6.00,3.30,6.00,6.40,YES,NO,45,1.04000,-0.70,YES,6.40,Cubic
+905,Paragould Reciprocating_G_3,3,Closed,NG (Natural Gas),3.30,6.00,3.30,6.00,6.40,YES,NO,45,1.04000,-0.70,YES,6.40,Cubic
+906,Pine Bluff Mill_G_1,1,Closed,OBL (Other Biomass Liquids),0.00,10.00,0.00,10.00,40.00,YES,YES,46,1.04000,0.00,YES,40.00,Cubic
+907,Pine Bluff Mill_G_2,2,Closed,OBL (Other Biomass Liquids),0.00,9.29,0.00,7.00,20.00,YES,YES,46,1.04000,0.00,YES,20.00,Cubic
+908,Pine Bluff Mill_G_3,3,Closed,OBL (Other Biomass Liquids),0.00,7.00,0.00,7.00,25.00,YES,YES,46,1.04000,0.00,YES,25.00,Cubic
+909,Packaging Corp of America_G_1,1,Closed,OBL (Other Biomass Liquids),0.00,50.00,0.00,2.00,50.00,YES,YES,48,1.04000,0.00,YES,50.00,Cubic
+910,Packaging Corp of America_G_2,2,Closed,OBL (Other Biomass Liquids),0.00,22.50,0.00,2.00,22.50,YES,YES,48,1.04000,0.00,YES,22.50,Cubic
+911,Batesville Generation Facility_G_1,1,Closed,NG (Natural Gas),93.90,115.00,8.64,115.00,184.50,YES,YES,51,1.04000,-20.50,YES,184.50,Cubic
+912,Batesville Generation Facility_G_2,2,Closed,NG (Natural Gas),93.90,120.29,8.64,115.00,184.50,YES,YES,51,1.04000,-20.50,YES,184.50,Cubic
+913,Batesville Generation Facility_G_3,3,Closed,NG (Natural Gas),93.90,128.90,8.64,115.00,184.50,YES,YES,51,1.04000,-20.50,YES,184.50,Cubic
+914,Batesville Generation Facility_G_4,4,Closed,NG (Natural Gas),57.30,112.50,8.64,40.00,112.50,YES,YES,51,1.04000,-12.50,YES,112.50,Cubic
+915,Batesville Generation Facility_G_5,5,Closed,NG (Natural Gas),57.30,112.50,8.64,40.00,112.50,YES,YES,51,1.04000,-12.50,YES,112.50,Cubic
+916,Batesville Generation Facility_G_6,6,Closed,NG (Natural Gas),57.30,112.50,8.64,40.00,112.50,YES,YES,51,1.04000,-12.50,YES,112.50,Cubic
+917,Pine Bluff Energy Center_G_1,1,Closed,NG (Natural Gas),91.60,100.00,-20.00,100.00,180.00,YES,YES,54,1.04000,-20.00,YES,180.00,Cubic
+918,Pine Bluff Energy Center_G_2,2,Closed,NG (Natural Gas),25.70,12.00,-5.60,12.00,50.40,YES,YES,54,1.04000,-5.60,YES,50.40,Cubic
+919,Brownsville Peaking Power_G_1,1,Closed,NG (Natural Gas),105.29,75.00,-12.40,75.00,112.00,YES,YES,57,1.04000,-12.40,YES,112.00,Cubic
+920,Brownsville Peaking Power_G_2,2,Closed,NG (Natural Gas),105.29,75.00,-12.40,75.00,112.00,YES,YES,57,1.04000,-12.40,YES,112.00,Cubic
+921,Brownsville Peaking Power_G_3,3,Closed,NG (Natural Gas),105.29,84.00,-13.10,84.00,118.00,YES,YES,57,1.04000,-13.10,YES,118.00,Cubic
+922,Brownsville Peaking Power_G_4,4,Closed,NG (Natural Gas),105.29,84.00,-13.10,84.00,118.00,YES,YES,57,1.04000,-13.10,YES,118.00,Cubic
+923,Marshall Energy Facility_G_1,1,Closed,NG (Natural Gas),43.80,45.00,-1.66,45.00,86.00,YES,YES,60,1.04000,-9.50,YES,86.00,Cubic
+924,Marshall Energy Facility_G_2,2,Closed,NG (Natural Gas),43.80,53.20,-1.66,45.00,86.00,YES,YES,60,1.04000,-9.50,YES,86.00,Cubic
+925,Marshall Energy Facility_G_3,3,Closed,NG (Natural Gas),43.80,53.20,-1.64,45.00,86.00,YES,YES,60,1.04000,-9.50,YES,86.00,Cubic
+926,Marshall Energy Facility_G_4,4,Closed,NG (Natural Gas),43.80,53.20,-1.64,45.00,86.00,YES,YES,60,1.04000,-9.50,YES,86.00,Cubic
+927,Marshall Energy Facility_G_5,5,Closed,NG (Natural Gas),43.80,45.00,-1.66,45.00,86.00,YES,YES,60,1.04000,-9.50,YES,86.00,Cubic
+928,Marshall Energy Facility_G_6,6,Closed,NG (Natural Gas),43.80,53.20,-1.66,45.00,86.00,YES,YES,60,1.04000,-9.50,YES,86.00,Cubic
+929,Marshall Energy Facility_G_7,7,Closed,NG (Natural Gas),43.80,53.00,-1.62,45.00,86.00,YES,YES,60,1.04000,-9.50,YES,86.00,Cubic
+930,Marshall Energy Facility_G_8,8,Closed,NG (Natural Gas),43.80,45.00,-1.66,45.00,86.00,YES,YES,60,1.04000,-9.50,YES,86.00,Cubic
+931,Gleason Generating Facility_G_1,1,Closed,NG (Natural Gas),94.40,70.00,-2.07,70.00,185.40,YES,YES,63,1.04000,-20.60,YES,185.40,Cubic
+932,Gleason Generating Facility_G_2,2,Closed,NG (Natural Gas),97.30,70.00,-2.07,70.00,191.20,YES,YES,63,1.04000,-21.20,YES,191.20,Cubic
+933,Gleason Generating Facility_G_3,3,Closed,NG (Natural Gas),97.30,70.00,-2.07,70.00,191.20,YES,YES,63,1.04000,-21.20,YES,191.20,Cubic
+934,TVA Southaven Combined Cycle_G_1,1,Closed,NG (Natural Gas),91.30,129.10,58.58,129.10,179.30,YES,YES,66,1.05200,-19.90,YES,179.30,Cubic
+935,TVA Southaven Combined Cycle_G_2,2,Closed,NG (Natural Gas),91.30,129.10,58.58,129.10,179.30,YES,YES,66,1.05200,-19.90,YES,179.30,Cubic
+936,TVA Southaven Combined Cycle_G_3,3,Closed,NG (Natural Gas),91.30,129.10,58.58,129.10,179.30,YES,YES,66,1.05200,-19.90,YES,179.30,Cubic
+937,TVA Southaven Combined Cycle_G_4,4,Closed,NG (Natural Gas),64.01,85.12,58.59,75.90,122.00,YES,YES,66,1.05200,-13.50,YES,122.00,Cubic
+938,TVA Southaven Combined Cycle_G_5,5,Closed,NG (Natural Gas),64.01,75.90,58.58,75.90,122.00,YES,YES,66,1.05200,-13.50,YES,122.00,Cubic
+939,TVA Southaven Combined Cycle_G_6,6,Closed,NG (Natural Gas),64.01,94.34,58.59,75.90,122.00,YES,YES,66,1.05200,-13.50,YES,122.00,Cubic
+940,Calvert City_G_1,1,Closed,NG (Natural Gas),13.60,12.62,13.60,3.00,26.70,YES,YES,69,1.04000,-3.00,YES,26.70,Cubic
+941,Dell Power Station_G_1,1,Closed,NG (Natural Gas),101.40,100.00,-22.10,100.00,199.30,YES,YES,70,1.04000,-22.10,YES,199.30,Cubic
+942,Dell Power Station_G_2,2,Closed,NG (Natural Gas),101.40,100.00,-22.10,100.00,199.30,YES,YES,70,1.04000,-22.10,YES,199.30,Cubic
+943,Dell Power Station_G_3,3,Closed,NG (Natural Gas),142.80,62.00,-31.10,62.00,280.50,YES,YES,70,1.04000,-31.10,YES,280.50,Cubic
+944,Crossroads Energy Center_G_1,1,Closed,NG (Natural Gas),39.00,50.00,-8.50,50.00,76.60,YES,YES,73,1.04000,-8.50,YES,76.60,Cubic
+945,Crossroads Energy Center_G_2,2,Closed,NG (Natural Gas),39.00,50.00,-8.50,50.00,76.60,YES,YES,73,1.04000,-8.50,YES,76.60,Cubic
+946,Crossroads Energy Center_G_3,3,Closed,NG (Natural Gas),39.00,50.00,-8.50,50.00,76.60,YES,YES,73,1.04000,-8.50,YES,76.60,Cubic
+947,Crossroads Energy Center_G_4,4,Closed,NG (Natural Gas),39.00,50.00,-8.50,50.00,76.60,YES,YES,73,1.04000,-8.50,YES,76.60,Cubic
+948,Magnolia Power Plant_G_1,1,Closed,NG (Natural Gas),90.90,178.50,-10.21,82.40,178.50,YES,YES,76,1.04000,-19.80,YES,178.50,Cubic
+949,Magnolia Power Plant_G_2,2,Closed,NG (Natural Gas),90.90,178.50,-10.21,82.40,178.50,YES,YES,76,1.04000,-19.80,YES,178.50,Cubic
+950,Magnolia Power Plant_G_3,3,Closed,NG (Natural Gas),90.90,178.50,-10.21,82.40,178.50,YES,YES,76,1.04000,-19.80,YES,178.50,Cubic
+951,Magnolia Power Plant_G_4,4,Closed,NG (Natural Gas),79.40,156.00,-10.21,67.60,156.00,YES,YES,76,1.04000,-17.30,YES,156.00,Cubic
+952,Magnolia Power Plant_G_5,5,Closed,NG (Natural Gas),79.40,156.00,-10.21,67.60,156.00,YES,YES,76,1.04000,-17.30,YES,156.00,Cubic
+953,Magnolia Power Plant_G_6,6,Closed,NG (Natural Gas),79.40,156.00,-10.21,67.60,156.00,YES,YES,76,1.04000,-17.30,YES,156.00,Cubic
+954,Plum Point Energy Station_G_1,1,Closed,BIT (Bituminous Coal),335.50,285.00,-48.83,285.00,720.00,YES,YES,79,1.04000,-87.80,YES,720.00,Cubic
+955,Jonesboro City Water & Light Plant_G_1,1,Closed,NG (Natural Gas),12.50,10.00,12.50,10.00,24.50,YES,YES,82,1.04000,-2.70,YES,24.50,Cubic
+956,Jonesboro City Water & Light Plant_G_2,2,Closed,NG (Natural Gas),10.90,10.00,10.90,10.00,21.40,YES,YES,82,1.04000,-2.40,YES,21.40,Cubic
+957,Jonesboro City Water & Light Plant_G_3,3,Closed,NG (Natural Gas),30.80,15.00,26.16,15.00,60.50,YES,YES,82,1.04000,-6.70,YES,60.50,Cubic
+958,Jonesboro City Water & Light Plant_G_4,4,Closed,NG (Natural Gas),29.20,15.00,26.16,15.00,57.40,YES,YES,82,1.04000,-6.40,YES,57.40,Cubic
+959,Jonesboro City Water & Light Plant_G_5,5,Closed,NG (Natural Gas),30.80,15.00,26.16,15.00,60.50,YES,YES,82,1.04000,-6.70,YES,60.50,Cubic
+960,PPS Power Plant No 1_G_1,1,Closed,NG (Natural Gas),30.50,60.00,30.50,15.00,60.00,YES,YES,84,1.04000,-6.70,YES,60.00,Cubic
+961,PPS Power Plant No 1_G_2,2,Closed,NG (Natural Gas),30.50,60.00,30.50,15.00,60.00,YES,YES,84,1.04000,-6.70,YES,60.00,Cubic
+962,Smithland Hydroelectric Plant_G_1,1,Closed,WAT (Water),9.70,2.93,9.70,1.00,25.30,YES,YES,86,1.04000,-1.20,YES,25.30,Cubic
+963,Smithland Hydroelectric Plant_G_2,2,Closed,WAT (Water),9.70,25.30,9.70,1.00,25.30,YES,YES,86,1.04000,-1.20,YES,25.30,Cubic
+964,Smithland Hydroelectric Plant_G_3,3,Closed,WAT (Water),9.70,25.30,9.70,1.00,25.30,YES,YES,86,1.04000,-1.20,YES,25.30,Cubic
+965,Fredericktown Energy Center_G_1,1,Closed,NG (Natural Gas),7.00,13.80,7.00,9.00,13.80,YES,NO,88,1.04000,-1.50,YES,13.80,Cubic
+966,Fredericktown Energy Center_G_2,2,Closed,NG (Natural Gas),7.00,13.80,7.00,9.00,13.80,YES,NO,88,1.04000,-1.50,YES,13.80,Cubic
+967,Mulberry Farm LLC_G_1,1,Closed,SUN (Solar),3.50,15.80,3.50,0.00,15.80,YES,YES,89,1.04000,-3.20,YES,15.80,Cubic
+968,Selmer Farm LLC_G_1,1,Closed,SUN (Solar),3.50,15.80,3.50,0.00,15.80,YES,YES,90,1.04000,-3.20,YES,15.80,Cubic
+969,City of West Plains Power Station_G_1,1,Closed,NG (Natural Gas),13.00,25.60,13.00,5.00,25.60,YES,YES,92,1.04000,-2.80,YES,25.60,Cubic
+970,City of West Plains Power Station_G_2,2,Closed,NG (Natural Gas),11.10,16.12,11.10,5.00,21.80,YES,YES,92,1.04000,-2.40,YES,21.80,Cubic
+971,Providence Solar_G_1,1,Closed,SUN (Solar),3.50,16.00,3.50,0.00,16.00,YES,YES,94,1.04000,-3.20,YES,16.00,Cubic
+972,Selmer I_G_1,1,Closed,SUN (Solar),3.50,16.00,3.50,0.00,16.00,YES,YES,95,1.04000,-3.20,YES,16.00,Cubic
+973,Selmer II_G_1,1,Closed,SUN (Solar),1.80,8.00,1.80,0.00,8.00,YES,YES,96,1.04000,-1.60,YES,8.00,Cubic
+974,Millington Solar Farm_G_1,1,Closed,SUN (Solar),11.70,53.00,-3.52,0.00,53.00,YES,YES,97,1.04000,-10.60,YES,53.00,Cubic
+975,Stuttgart Solar_G_1,1,Closed,SUN (Solar),17.80,0.00,17.80,0.00,81.00,YES,YES,99,1.04000,-16.20,YES,81.00,Cubic
+976,Latitude Solar Center_G_1,1,Closed,SUN (Solar),3.30,15.00,3.30,0.00,15.00,YES,YES,101,1.04000,-3.00,YES,15.00,Cubic
+977,Searcy Solar Hybrid_G_1,1,Closed,MWH (Electricity use for Energy Storage),0.00,0.10,0.00,0.10,10.00,YES,YES,103,1.04000,0.00,YES,10.00,Cubic
+978,Searcy Solar Hybrid_G_2,2,Closed,SUN (Solar),22.00,77.64,22.00,1.00,100.00,YES,YES,103,1.04000,-20.00,YES,100.00,Cubic
+979,Wildberry_G_1,1,Closed,SUN (Solar),3.30,15.00,3.30,0.00,15.00,YES,YES,105,1.04000,-3.00,YES,15.00,Cubic
+980,Happy Solar 1_G_1,1,Closed,SUN (Solar),20.90,47.20,20.90,0.00,95.00,YES,YES,107,1.04000,-19.00,YES,95.00,Cubic
+981,OETN1_G_1,1,Closed,SUN (Solar),22.00,100.00,22.00,0.00,100.00,YES,YES,109,1.04000,-20.00,YES,100.00,Cubic
+982,West Plains Solar I_G_1,1,Closed,SUN (Solar),1.80,6.56,1.80,0.00,8.00,YES,YES,111,1.04000,-1.60,YES,8.00,Cubic
+983,West Memphis Solar Station_G_1,1,Closed,SUN (Solar),39.60,41.23,39.60,0.00,180.00,YES,YES,112,1.04000,-36.00,YES,180.00,Cubic
+984,Big Cypress Solar  LLC_G_1,1,Closed,SUN (Solar),39.60,0.00,39.60,0.00,180.00,YES,YES,114,1.04000,-36.00,YES,180.00,Cubic
+985,SR McKellar_G_1,1,Closed,SUN (Solar),15.40,70.00,15.40,0.00,70.00,YES,YES,116,1.04000,-14.00,YES,70.00,Cubic
+986,SR Paris_G_1,1,Closed,SUN (Solar),1.50,6.80,1.50,0.00,6.80,YES,YES,118,1.04000,-1.40,YES,6.80,Cubic
+987,Driver Solar_G_1,1,Closed,SUN (Solar),33.00,126.00,33.00,0.00,150.00,YES,YES,119,1.04000,-30.00,YES,150.00,Cubic
+988,Delta Wind Farm (MS)_G_1,1,Closed,WND (Wind),39.30,184.50,-26.60,0.00,184.50,YES,YES,121,1.04000,-26.60,YES,184.50,Cubic
+989,Newport Solar Project_G_1,1,Closed,SUN (Solar),39.60,0.00,36.55,0.00,180.00,YES,YES,123,1.04000,-36.00,YES,180.00,Cubic
+990,Crooked Lake Solar  LLC_G_1,1,Closed,SUN (Solar),38.50,144.14,30.08,0.00,175.00,YES,YES,125,1.04000,-35.00,YES,175.00,Cubic
+991,Woodruff County Solar_G_1,1,Closed,SUN (Solar),26.80,4.30,26.80,4.30,122.00,YES,YES,127,1.04000,-24.40,YES,122.00,Cubic
+992,Wildflower Solar  LLC (MS)_G_1,1,Closed,SUN (Solar),22.00,100.00,-20.00,0.00,100.00,YES,YES,129,1.04000,-20.00,YES,100.00,Cubic
+993,SR Canadaville  LLC_G_1,1,Closed,SUN (Solar),3.50,16.00,3.50,0.00,16.00,YES,YES,132,1.04000,-3.20,YES,16.00,Cubic
+994,Jonesboro CWL Solar Park_G_1,1,Closed,SUN (Solar),2.20,0.00,2.20,0.00,10.00,YES,YES,134,1.04000,-2.00,YES,10.00,Cubic
+995,Walnut Bend Solar Station PV_G_1,1,Closed,SUN (Solar),22.00,67.86,22.00,0.00,100.00,YES,YES,135,1.04000,-20.00,YES,100.00,Cubic

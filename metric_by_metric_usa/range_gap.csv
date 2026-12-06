@@ -1,0 +1,23 @@
+metric,label,grids,checks,exp_low,exp_high,rec_min,rec_min_at,rec_max,rec_max_at,low_gap,high_gap,shift,min_vs_low_edge_pct,max_vs_high_edge_pct,below_band_pct,above_band_pct,overlap_pct_of_expected,outside_pct_of_recorded,n_below,n_above
+1,Buses per substation,11,11,1.7,3.5,1.324,Florida,2.7,Northeastern,-0.376,-0.8,-0.588,-22.092,-22.855,22.092,0.0,55.56,27.301,4,0
+2a,Substations with a bus below 200 kV,11,11,85.0,100.0,98.75,Eastern,100.0,Illinois,13.75,0.0,6.875,16.176,0.0,0.0,0.0,8.333,0.0,0,0
+2b,Substations with a bus at or above 201 kV,11,11,7.0,25.0,5.08,Memphis,15.32,Illinois,-1.92,-9.68,-5.8,-27.429,-38.72,27.429,0.0,46.222,18.75,3,0
+3,Substations with load,11,11,75.0,90.0,83.08,Midwest,97.4,Florida,8.08,7.4,7.74,10.773,8.222,0.0,8.222,46.133,51.676,0,6
+4,Load per bus,11,11,6.0,18.0,4.39,Midwest,15.09,Western,-1.61,-2.91,-2.26,-26.833,-16.167,26.833,0.0,75.75,15.047,1,0
+5,Generator capacity / load,11,11,1.2,1.6,1.297,Northeastern,3.099,Midwest,0.097,1.499,0.798,8.083,93.688,0.0,93.688,75.75,83.185,0,4
+6,Substations with generators,11,11,5.0,25.0,2.46,Florida,17.83,Western,-2.54,-7.17,-4.855,-50.8,-28.68,50.8,0.0,64.15,16.526,1,0
+7a,Generators 25-200 MW,11,11,40.0,100.0,23.67,Midwest,63.92,Florida,-16.33,-36.08,-26.205,-40.825,-36.08,40.825,0.0,39.867,40.571,6,0
+7b,Generators > 200 MW,11,11,5.0,20.0,5.75,Midwest,20.52,Texas,0.75,0.52,0.635,15.0,2.6,0.0,2.6,95.0,3.521,0,1
+8,Committed generators,11,11,60.0,80.0,66.67,South Carolina,100.0,Florida,6.67,20.0,13.335,11.117,25.0,0.0,25.0,66.65,60.006,0,5
+9,Dispatched generators,11,11,50.0,100.0,1.26,Midwest,97.13,Eastern,-48.74,-2.87,-25.805,-97.48,-2.87,97.48,0.0,94.26,50.84,3,0
+10,Generators with Q/P in range,11,11,70.0,100.0,27.85,Florida,85.71,Illinois,-42.15,-14.29,-28.22,-60.214,-14.29,60.214,0.0,52.367,72.848,7,0
+11,Transformers with X in range,10,54,80.0,100.0,41.74,Eastern @ 69 kV,100.0,Florida @ 138 kV,-38.26,0.0,-19.13,-47.825,0.0,47.825,0.0,100.0,65.671,19,0
+13,Lines with X per km in range,10,41,70.0,100.0,71.43,Illinois @ 230 kV,100.0,Florida @ 138 kV,1.43,0.0,0.715,2.043,0.0,0.0,0.0,95.233,0.0,0,0
+14a,Lines with X/R in range,10,41,70.0,100.0,0.0,South Carolina @ 138 kV,100.0,Illinois @ 115 kV,-70.0,0.0,-35.0,-100.0,0.0,100.0,0.0,100.0,70.0,1,0
+14b,Lines with MVA limit in range,10,41,70.0,100.0,32.65,Florida @ 500 kV,100.0,Illinois @ 115 kV,-37.35,0.0,-18.675,-53.357,0.0,53.357,0.0,100.0,55.457,1,0
+15,Lines per substation,11,52,1.1,1.4,1.15,Eastern @ 500 kV,2.03,Midwest @ 500 kV,0.05,0.63,0.34,4.545,45.0,0.0,45.0,83.333,71.591,0,5
+16,Lines on the MST,11,64,45.0,55.0,46.85,Western @ 230 kV,76.64,Midwest @ 138 kV,1.85,21.64,11.745,4.111,39.345,0.0,39.345,81.5,72.642,0,16
+17a,Lines to 1st Delaunay neighbors,11,64,65.0,80.0,64.59,EastWest @ 138 kV,97.79,Midwest @ 500 kV,-0.41,17.79,8.69,-0.631,22.238,0.631,22.238,100.0,54.819,2,29
+17b,Lines to 2nd Delaunay neighbors,11,64,15.0,25.0,1.1,Midwest @ 500 kV,25.64,South Carolina @ 345 kV,-13.9,0.64,-6.63,-92.667,2.56,92.667,2.56,100.0,59.25,26,1
+17c,Lines to 3rd+ Delaunay neighbors,11,64,3.0,10.0,0.63,Midwest @ 345 kV,22.4,EastWest @ 138 kV,-2.37,12.4,5.015,-79.0,124.0,79.0,124.0,100.0,67.846,7,7
+18,Line length / MST length,11,56,1.2,2.2,1.38,Eastern @ 765 kV,2.74,Midwest @ 500 kV,0.18,0.54,0.36,15.0,24.545,0.0,24.545,82.0,39.706,0,2

@@ -1,0 +1,15 @@
+﻿area,area_name_kor,area_name_eng,note
+1,서울 북부,Seoul North,
+2,서울 남부,Seoul South,
+3,인천,Incheon,
+4,경기 북부,Gyeonggi North,
+5,경기 남부,Gyeonggi South,
+6,강원,Gangwon,
+7,충북,Chungbuk,
+8,대전·세종·충남,Daejeon-Sejong-Chungnam,
+9,전북,Jeonbuk,
+10,광주·전남,Gwangju-Jeonnam,제주는 광주전남 처리 (제주 연계선 조류는 143·144·145 모선 수요에 포함)
+11,대구·경북 남부,Daegu-Gyeongbuk South,
+12,경북 북부,Gyeongbuk North,
+13,부산·울산,Busan-Ulsan,
+14,경남,Gyeongnam,

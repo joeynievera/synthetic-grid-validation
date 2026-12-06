@@ -1,0 +1,817 @@
+import json
+import re
+import pandas as pd
+import powerio as pio
+import numpy as np
+import networkx as nx
+from scipy.spatial import Delaunay, cKDTree
+from types import SimpleNamespace
+from scipy.sparse import coo_matrix
+from scipy.sparse.csgraph import connected_components
+
+auxFileUnparsed = "CaliforniaTestSystem.aux"
+busFileUnparsed = "CATS_buses.csv"
+genFileUnparsed = "CATS_gens.csv"
+linesFileUnparsed = "CATS_lines.json"
+
+
+# Reads data tables from PowerWorld .AUX file into individual dataframe - Claude helped with this
+def read_aux_table(path, table):
+    with open(path, newline='') as f:
+        text = f.read()
+    m = re.search(r'^DATA\s*\(\s*' + table + r'\s*,\s*\[(.*?)\]\s*\)\s*\{(.*?)^\}', text, re.S | re.M)
+    fields = [s.strip() for s in m.group(1).replace('\r', '').replace('\n', '').split(',')]
+    rows = []
+    for line in m.group(2).splitlines():
+        line = line.strip()
+        if not line:
+            continue
+        rows.append([t.strip('"') for t in re.findall(r'"[^"]*"|\S+', line)])
+    df = pd.DataFrame(rows, columns=fields)
+    for col in df.columns:
+        try:
+            df[col] = pd.to_numeric(df[col])
+        except ValueError:
+            pass
+    return df
+ 
+ 
+auxLoad = read_aux_table(auxFileUnparsed, "Load")
+auxGen = read_aux_table(auxFileUnparsed, "Gen")
+with open(auxFileUnparsed) as f:
+    baseMVA = float(re.search(r'baseMVA\s+([0-9.]+)', f.read()).group(1))
+
+
+# branches from json lines file matching the powerio format
+with open(linesFileUnparsed) as f:
+    lineProperties = [feat['properties'] for feat in json.load(f)['features']]
+
+
+# buses from csv, there's no substation table in CATS but buses have coordinates
+# using nearby (within 15m) bus endings to find substation nodes
+busCSV = pd.read_csv(busFileUnparsed)
+loadByBus = auxLoad[auxLoad['LoadStatus'] == 'Closed'].groupby('BusNum')['LoadMW'].sum()
+
+busNums = busCSV['bus_i'].to_numpy()
+busIndex = {n: i for i, n in enumerate(busNums)}
+latRad, lonRad = np.radians(busCSV['Lat'].to_numpy()), np.radians(busCSV['Lon'].to_numpy())
+busXYZ = 6371008.8 * np.c_[np.cos(latRad) * np.cos(lonRad), np.cos(latRad) * np.sin(lonRad), np.sin(latRad)]
+linkPairs = [(busIndex[p['f_bus']], busIndex[p['t_bus']]) for p in lineProperties if p['transformer']]
+linkPairs += list(cKDTree(busXYZ).query_pairs(15))
+linkArr = np.array(linkPairs)
+nBuses = len(busNums)
+linkGraph = coo_matrix((np.ones(len(linkArr)), (linkArr[:, 0], linkArr[:, 1])), shape=(nBuses, nBuses))
+_, groupLabel = connected_components(linkGraph, directed=False)
+subNumOfGroup = pd.Series(busNums).groupby(groupLabel).min()
+
+busFile = pd.DataFrame({
+    'Number': busNums,
+    'Nom kV': busCSV['kV'],
+    'Sub Num': subNumOfGroup.reindex(groupLabel).to_numpy(),
+    'Lat': busCSV['Lat'],
+    'Lon': busCSV['Lon'],
+    'Load MW': busCSV['bus_i'].map(loadByBus).fillna(0.0),
+})
+# one row per substation, location is correlated bus coordinate average
+substationFile = busFile.groupby('Sub Num').agg(LoadMW=('Load MW', 'sum'), Lat=('Lat', 'mean'), Lon=('Lon', 'mean')).reset_index().rename(columns={'Sub Num': 'Number'})
+
+
+
+# generators mostly from csv, slightly from aux table for status for criteria 8
+genCSV = pd.read_csv(genFileUnparsed)
+assert len(genCSV) == len(auxGen) and (genCSV['bus'].to_numpy() == auxGen['BusNum'].to_numpy()).all() \
+    and np.allclose(genCSV['Pmax'], auxGen['GenMWMax']), "CATS_gens.csv and the aux Gen table do not line up"
+generatorFile = pd.DataFrame({
+    'BusNum': genCSV['bus'],
+    'MW': genCSV['Pg'],
+    'MWMax': genCSV['Pmax'],
+    'MvarMax': genCSV['Qmax'],
+    'Status': auxGen['GenStatus'],
+})
+
+# branches continued, file stores rate of a in per unit so it's multiplied by base MVA
+network = SimpleNamespace(
+    base_mva=baseMVA,
+    buses=[{'id': int(n), 'base_kv': float(k)} for n, k in zip(busFile['Number'], busFile['Nom kV'])],
+    branches=[{'from_id': int(p['f_bus']), 'to_id': int(p['t_bus']), 'r': float(p['br_r']),
+               'x': float(p['br_x']), 'rate_a': float(p['rate_a']) * baseMVA} for p in lineProperties],
+)
+
+
+# Debug Print Statements:
+# print(busFile.info(show_counts=True, memory_usage=True, verbose=True))
+# print(generatorFile.columns.tolist())
+
+# global variables for the validation criteria
+criteriaMet = 0
+criteriaNotMet = 0
+
+
+# Setup for the topology and kV level based criteria (13, 15-18)
+# These are checked separately at every line voltage level, and a criteria is
+# only met if every voltage level meets it.
+voltageLevels = [66, 115, 230, 500]  # California test case, four possible line levels
+
+R = 6371  # earth radius (km)
+
+# bus/substation lookups
+bus_kv_map = dict(zip(busFile['Number'], busFile['Nom kV']))
+bus_sub_map = dict(zip(busFile['Number'], busFile['Sub Num']))
+
+# coordinates of each node, Sub Num is the bus number because substations don't have coordinates inherently in CATS
+sub_lat_map = dict(zip(busFile['Number'], busFile['Lat']))
+sub_lon_map = dict(zip(busFile['Number'], busFile['Lon']))
+bus_lat_map = {b: sub_lat_map.get(s, np.nan) for b, s in bus_sub_map.items()}
+bus_lon_map = {b: sub_lon_map.get(s, np.nan) for b, s in bus_sub_map.items()}
+
+# transmission lines, branches
+fromBus = [br['from_id'] for br in network.branches] # start and end locations
+toBus = [br['to_id'] for br in network.branches]
+branchX = np.array([br['x'] for br in network.branches], dtype=float)
+
+# Helps return coordinates to pair with kV/substation data
+def lookup(mapping, keys):
+    # dict lookup that returns NaN for anything missing (e.g. no coordinates)
+    return np.array([mapping.get(k, np.nan) for k in keys], dtype=float)
+
+fromKV = lookup(bus_kv_map, fromBus)
+toKV = lookup(bus_kv_map, toBus)
+fromSub = lookup(bus_sub_map, fromBus)
+toSub = lookup(bus_sub_map, toBus)
+
+lat1 = lookup(bus_lat_map, fromBus)
+lon1 = lookup(bus_lon_map, fromBus)
+lat2 = lookup(bus_lat_map, toBus)
+lon2 = lookup(bus_lon_map, toBus)
+
+# conversion of coordinates to distance with Haversine formula
+def haversine_km(lat1, lon1, lat2, lon2):
+    dLat = np.deg2rad(lat2 - lat1)
+    dLon = np.deg2rad(lon2 - lon1)
+    a = np.sin(dLat / 2) ** 2 + np.cos(np.deg2rad(lat1)) * np.cos(np.deg2rad(lat2)) * np.sin(dLon / 2) ** 2
+    c = 2 * np.arctan2(np.sqrt(a), np.sqrt(1 - a))
+    return R * c
+
+actualDistance_km = haversine_km(lat1, lon1, lat2, lon2)
+
+allBusKV = busFile['Nom kV'].to_numpy(dtype=float)
+allBusSub = busFile['Sub Num'].to_numpy(dtype=float)
+
+# Calculates the values used by Validation Criteria 13 and 15-18 at one
+# voltage level. A branch is a line at that voltage if both of its buses are
+# at that voltage and they are in different substations (branches inside one
+# substation are bus ties, not lines).
+def kVTopology(v):
+    # substations that have at least one bus at that voltage level
+    subsAtV = np.unique(allBusSub[allBusKV == v])
+    voltageLat = np.array([sub_lat_map.get(s, np.nan) for s in subsAtV], dtype=float)
+    voltageLon = np.array([sub_lon_map.get(s, np.nan) for s in subsAtV], dtype=float)
+    hasCoords = ~np.isnan(voltageLat) & ~np.isnan(voltageLon)
+    voltageBuses = subsAtV[hasCoords] # substation IDs
+    voltageLat = voltageLat[hasCoords]
+    voltageLon = voltageLon[hasCoords]
+    nNodes = len(voltageBuses)
+ 
+    actualLineMask = (fromKV == v) & (toKV == v) & (fromSub != toSub) & ~np.isnan(actualDistance_km)
+    actualFrom = fromSub[actualLineMask] # substation IDs
+    actualTo = toSub[actualLineMask]
+    actualLengths = actualDistance_km[actualLineMask]
+    nActualLines = len(actualFrom)
+ 
+    # minimum spanning tree on the complete graph (Prim's algorithm, computing
+    # distances on the fly so the full distance matrix / complete graph is never stored)
+    mstPairs = []
+    MST_length_km = 0.0
+    inTree = np.zeros(nNodes, dtype=bool)
+    bestDist = np.full(nNodes, np.inf)
+    bestFrom = np.zeros(nNodes, dtype=int)
+    current = 0
+    inTree[0] = True
+    for _ in range(nNodes - 1):
+        d = haversine_km(voltageLat[current], voltageLon[current], voltageLat, voltageLon)
+        closer = (d < bestDist) & ~inTree
+        bestDist[closer] = d[closer]
+        bestFrom[closer] = current
+        nxt = int(np.argmin(np.where(inTree, np.inf, bestDist)))
+        mstPairs.append((bestFrom[nxt], nxt))
+        MST_length_km += bestDist[nxt]
+        inTree[nxt] = True
+        current = nxt
+ 
+    MST_edges = {tuple(sorted((voltageBuses[i], voltageBuses[j]))) for i, j in mstPairs}
+    actual_edges = [tuple(sorted(e)) for e in zip(actualFrom, actualTo)]
+    isOnMST = np.array([e in MST_edges for e in actual_edges], dtype=bool)
+ 
+    # Delaunay on unique substation points
+    DT = Delaunay(np.column_stack((voltageLat, voltageLon)))
+    GD = nx.Graph()
+    GD.add_nodes_from(range(nNodes))
+    for simplex in DT.simplices:
+        for p, q in ((0, 1), (1, 2), (0, 2)):
+            GD.add_edge(int(simplex[p]), int(simplex[q]))
+ 
+    subToLocal = {s: i for i, s in enumerate(voltageBuses)}
+    actualFromLocal = [subToLocal[s] for s in actualFrom]
+    actualToLocal = [subToLocal[s] for s in actualTo]
+ 
+    # number of Delaunay hops between the two ends of each actual line. Only 1, 2 and
+    # 3-or-more matter, so each search stops at 2 hops (anything further is inf = 3+).
+    delaunayNeighborOrder = np.full(nActualLines, np.inf)
+    linesFromNode = {}
+    for k, (f, t) in enumerate(zip(actualFromLocal, actualToLocal)):
+        linesFromNode.setdefault(f, []).append((k, t))
+    for f, lineList in linesFromNode.items():
+        reach = nx.single_source_shortest_path_length(GD, f, cutoff=2)
+        for k, t in lineList:
+            delaunayNeighborOrder[k] = reach.get(t, np.inf)
+ 
+    # line p.u. X per km
+    with np.errstate(divide='ignore', invalid='ignore'):
+        Xpu_per_km = branchX / actualDistance_km
+    vals13 = Xpu_per_km[(fromKV == v) & (toKV == v) & (actualDistance_km > 0)]
+    # hazen method is the same thing as prctile in matlab
+    p13 = np.percentile(vals13, [10, 90], method='hazen')
+    withinRange = (vals13 >= p13[0]) & (vals13 <= p13[1])
+ 
+    return {
+        'linesPerSub': nActualLines / nNodes,
+        'MST_percent': 100 * isOnMST.sum() / nActualLines,
+        'percentFirst': 100 * np.sum(delaunayNeighborOrder == 1) / nActualLines,
+        'percentSecond': 100 * np.sum(delaunayNeighborOrder == 2) / nActualLines,
+        'percentThird': 100 * np.sum(delaunayNeighborOrder >= 3) / nActualLines,
+        'lengthRatio': actualLengths.sum() / MST_length_km,
+        'pctWithin': 100 * withinRange.sum() / len(vals13),
+    }
+
+
+topology = {v: kVTopology(v) for v in voltageLevels}
+
+
+# Calculates Validation Criteria 1:
+# If the average number of buses per substation is between 
+# 1.7 and 3.5, then the validation criteria is met. Otherwise, 
+# it is not met.
+def busesPerSubstation(busFile):
+    global criteriaMet
+    global criteriaNotMet
+    count = 0
+    substation_dict = {}
+    for value in busFile['Sub Num']:
+        if value in substation_dict:
+            substation_dict[value] += 1
+        else:
+            substation_dict[value] = 1
+    for key, value in substation_dict.items():
+        count += value
+    final = count/len(substation_dict)
+    if final >= 1.7 and final <= 3.5:
+        criteriaMet += 1
+        return "1. Buses per substation --> met "
+    else:
+        criteriaNotMet += 1
+        return "1. Buses per substation --> not met"
+
+
+
+# Calculates Validation Criteria 2:
+# If the number of buses with a nominal voltage below 200 kV is greater than 
+# 85% of the total number of buses, and the number of buses with a nominal voltage 
+# above 201 kV is less than 25% of the total number of buses, then the validation 
+# criteria is met. Otherwise, it is not met.
+def busesNomKV(busFile):
+    global criteriaMet
+    global criteriaNotMet
+    below200 = 0
+    above201 = 0
+    for value in busFile['Nom kV']:
+        if value < 200:
+            below200 += 1
+        else:
+            above201 += 1
+    if below200 > (below200 + above201) * 0.85 and (below200 + above201) * 0.07 < above201 < (below200 + above201) * 0.25:
+        criteriaMet += 1
+        return "2. Buses Nom KV --> met (below200 and above201)"
+    elif below200 > (below200 + above201) * 0.85:
+        criteriaNotMet += 1 # marked as not met because not 100% of criteria was met, so overall still a mark against
+        return "2. Buses Nom KV --> met (below200), not met (above201)"
+    elif above201 < (below200 + above201) * 0.25:
+        criteriaNotMet += 1
+        return "2. Buses Nom KV --> not met (below200), met (above201)"
+    else:
+        criteriaNotMet += 1
+        return "2. Buses Nom KV --> not met"
+
+
+# Calculates Validation Criteria 3:
+# If the number of substations with a load greater than 0 MW is between
+# 75% and 90% of the total number of substations, then the validation
+# criteria is met. Otherwise, it is not met.
+def substationsWithLoad(substationFile):
+    global criteriaMet
+    global criteriaNotMet
+    count = 0
+    total = 0
+    for value in substationFile['LoadMW']:
+        total += 1
+        if value > 0:
+            count += 1
+    if round(count / total, 2) >= 0.75 and round(count / total , 2) <= 0.90:
+        criteriaMet += 1
+        return "3. Substations with load --> met "
+    else:
+        criteriaNotMet += 1
+        return "3. Substations with load --> not met"
+
+
+# Calculates Validation Criteria 4:
+# If the average load per bus is between 6 MW and 10 MW, then the validation
+# criteria is met. Otherwise, it is not met.
+def loadPerBus(busFile):
+    global criteriaMet
+    global criteriaNotMet
+    avg = busFile['Load MW'].fillna(0).mean()
+    if avg >= 6 and avg <= 18:
+        criteriaMet += 1
+        return "4. Load per bus --> met "
+    else:
+        criteriaNotMet += 1
+        return "4. Load per bus --> not met"
+
+# Calculates Validation Criteria 5:
+# If the ratio of the sum of the maximum generator capacity to the sum of 
+# the actual generator capacity is between 1.2 and 1.6, then the validation 
+# criteria is met. Otherwise, it is not met.
+def generatorCapacityvLoad(generatorFile):
+    global criteriaMet
+    global criteriaNotMet
+    result = generatorFile['MWMax'].sum() / generatorFile['MW'].sum()
+    rounded_result = round(result, 1)
+    if rounded_result >= 1.2 and rounded_result <= 1.6:
+        criteriaMet += 1
+        return "5. Generator capacity vs load --> met "
+    else:
+        criteriaNotMet += 1
+        return "5. Generator capacity vs load --> not met"
+
+
+# Calculates Validation Criteria 6:
+# If the number of substations with at least one generator is between 5% and 25% 
+# of the total number of substations, then the validation criteria is met. 
+# Otherwise, it is not met.
+def substationsWithGenerators(substationFile, generatorFile):
+    global criteriaMet
+    global criteriaNotMet
+    bus_substation_dict = dict(zip(busFile['Number'], busFile['Sub Num']))
+    substations_with_gens = set()
+    for busNum in generatorFile['BusNum']:
+        if busNum in bus_substation_dict:
+            substations_with_gens.add(bus_substation_dict[busNum])
+    count = len(substations_with_gens)
+    if count / substationFile['Number'].count() >= .05 and count / substationFile['Number'].count() <= .25:
+        criteriaMet += 1
+        return "6. Substations with generators --> met "
+    else:
+        criteriaNotMet += 1
+        return "6. Substations with generators --> not met"
+
+
+# Calculates Validation Criteria 7:
+# If the number of generators with a maximum capacity greater than 25 MW is at least 40% 
+# of the total number of generators, and the number of generators with a maximum capacity 
+# greater than 200 MW is less than 20% of the total number of generators, and the number
+# of generators with a maximum capacity greater than 200 MW is at least 5% of the total
+# number of generators, then the validation criteria is met. Otherwise, it is not met.
+def generatorCapacities(generatorFile):
+    global criteriaMet
+    global criteriaNotMet
+    above25 = 0
+    above200 = 0
+    outofRange = 0
+    for capacity in generatorFile['MWMax']:
+        if capacity > 200:
+            above200 += 1
+        if capacity > 25:
+            above25 += 1
+        else:
+            outofRange += 1
+    if above25 / (above25 + above200 + outofRange) >= .40 and above200 / (above25 + above200 + outofRange) <= .20 and above200 / (above25 + above200 + outofRange) >= .05:
+        criteriaMet += 1
+        return "7. Generator capacities --> met (25-200MV and above 200MV)"
+    elif above25 / (above25 + above200 + outofRange) >= .40:
+        criteriaNotMet += 1
+        return "7. Generator capacities --> met (25-200MV), not met (above 200MV)"
+    elif above200 / (above25 + above200 + outofRange) <= .20 and above200 / (above25 + above200 + outofRange) >= .05:
+        criteriaNotMet += 1
+        return "7. Generator capacities --> not met (25-200MV), met (above 200MV)"
+    else:
+        criteriaNotMet += 1
+        return "7. Generator capacities --> not met"
+
+# Calculates Validation Criteria 8:
+# This method needs to be debugged.
+def commitedGenerators(generatorFile):
+    global criteriaMet
+    global criteriaNotMet
+    count = 0
+    for status in generatorFile['Status']:
+        if status == "Closed":
+            count += 1
+    if count / generatorFile['Status'].count() >= .6 and count / generatorFile['Status'].count() <= .8:
+        criteriaMet += 1
+        return "8. Committed generators --> met "
+    else:
+        criteriaNotMet += 1
+        return "8. Committed generators --> not met"
+
+
+# Calculates Validation Criteria 9:
+def dispatchedGenerators(generatorFile):
+    global criteriaMet
+    global criteriaNotMet
+    count = 0
+    committed = 0
+    # Only committed (Closed) generators count; Open units are offline with MW = 0
+    for status, setPoint, value in zip(generatorFile['Status'], generatorFile['MW'], generatorFile['MWMax']):
+        if status == "Closed":
+            committed += 1
+            if value != 0:
+                if setPoint / value >= .80:
+                    count += 1
+    if count / committed >= .5:
+        criteriaMet += 1
+        return "9. Dispatched generators --> met "
+    else:
+        criteriaNotMet += 1
+        return "9. Dispatched generators --> not met"
+
+# Calculates Validation Criteria 10:
+def generatorPQ(generatorFile):
+    global criteriaMet
+    global criteriaNotMet
+    inRange = 0
+    total = 0
+    for maxP, maxQ in zip(generatorFile['MWMax'], generatorFile['MvarMax']):
+        if pd.isna(maxP) or pd.isna(maxQ) or maxP == 0:
+            continue
+        total += 1
+        if maxQ/maxP >= 0.4 and maxQ/maxP <= .55:
+            inRange += 1
+    if total > 0 and inRange / total >= .7:
+        criteriaMet += 1
+        return "10. Generator PQ --> met "
+    else:
+        criteriaNotMet += 1
+        return "10. Generator PQ --> not met"
+
+# Calculates Validation Criteria 11:
+# powerio reads each branch's x on the system base (100 MVA), so it is
+# converted to the transformer's own base using its MVA rating:
+# x * rate_a / system base. A branch is a transformer if its two
+# buses have different nominal voltages. If at least 80% of transformers have
+# a per unit X between 0.05 and 0.2, then the validation criteria is met.
+# Otherwise, it is not met.
+def transformerX(network):
+    global criteriaMet
+    global criteriaNotMet
+    total = 0
+    inRange = 0
+    busKV = {bus['id']: bus['base_kv'] for bus in network.buses}
+    transformerkVLevel = {
+        66: {'total':0, 'inRange':0},
+        115: {'total':0, 'inRange':0},
+        230: {'total':0, 'inRange':0},
+        500: {'total':0, 'inRange':0}
+    }
+    
+    for branch in network.branches:
+        from_kV=busKV[branch['from_id']]
+        to_kV=busKV[branch['to_id']]
+        if from_kV == to_kV:
+            continue
+        
+        if from_kV in transformerkVLevel:
+            voltage = from_kV
+        elif to_kV in transformerkVLevel:
+            voltage = to_kV
+        else:
+            continue
+        transformerkVLevel[voltage]['total'] += 1
+        x = branch['x'] * branch['rate_a'] / network.base_mva
+        if x >= 0.05 and x <= 0.2:
+            transformerkVLevel[voltage]['inRange'] += 1
+
+    results = []
+    for voltage in [66, 115, 230, 500]:
+        total = transformerkVLevel[voltage]['total']
+        inRange = transformerkVLevel[voltage]['inRange']
+        if total > 0 and inRange / total >= .8:
+            criteriaMet += 1
+            results.append(f"11. Transformer X --> met ({voltage} kV)")
+        else:
+            criteriaNotMet += 1
+            results.append(f"11. Transformer X --> met ({voltage} kV)")
+
+    return "\n".join(results)
+
+# Transformer MVA limit and X/R ratio statistics by high voltage level (kV)
+# for the Eastern Interconnection (EI) and WECC, from Birchfield et al.
+# kV: (MVA 10%, MVA median, MVA 90%, X/R 10%, X/R median, X/R 90%)
+transformerEI = {
+    69: (10, 42, 115, 10, 20, 50),
+    115: (22, 53, 140, 16, 25, 48),
+    138: (39, 83, 239, 19, 30, 54),
+    161: (48, 100, 276, 18, 32, 68),
+    230: (63, 203, 470, 25, 44, 84),
+    345: (200, 444, 702, 35, 60, 157),
+    500: (215, 812, 1383, 44, 70, 119),
+}
+transformerWECC = {
+    69: (7, 26, 83, 10, 20, 37),
+    115: (17, 37, 118, 15, 25, 50),
+    138: (15, 35, 90, 18, 25, 38),
+    161: (30, 63, 125, 19, 27, 46),
+    230: (50, 162, 304, 21, 37, 79),
+    345: (160, 336, 672, 33, 59, 139),
+    500: (150, 600, 1233, 32, 70, 140),
+}
+
+# Checks a list of (value, 10th percentile, median, 90th percentile). Returns
+# True if at least 80% of values are within the 10th and 90th percentiles and
+# at least 40% are above and 40% are below the median.
+def percentileCheck(checks):
+    total = len(checks)
+    within = 0
+    above = 0
+    below = 0
+    for value, low, median, high in checks:
+        if value >= low and value <= high:
+            within += 1
+        if value > median:
+            above += 1
+        if value < median:
+            below += 1
+    return total > 0 and within / total >= .8 and above / total >= .4 and below / total >= .4
+
+# Calculates Validation Criteria 12:
+# A branch is a transformer if its two buses have different nominal voltages,
+# and its voltage level is its high side kV. At each voltage level, the
+# transformers' MVA limits and X/R ratios are compared to the 10th percentile,
+# median, and 90th percentile for that level. If at least 80% of transformers
+# are within the 10th and 90th percentiles, and at least 40% are above and 40%
+# are below the median, for both MVA limit and X/R ratio at every voltage
+# level, then the validation criteria is met. Otherwise, it is not met. The
+# less constrained of the EI and WECC values is used, so each one passes if it
+# passes with either. Transformers with a voltage level not in the table are
+# skipped, and transformers with R = 0 are skipped for X/R ratio.
+def transformerMVAandXR(network):
+    global criteriaMet
+    global criteriaNotMet
+    busKV = {bus['id']: bus['base_kv'] for bus in network.buses}
+    # group the transformers by high side voltage level
+    transformers = {66: [], 115: [], 230: [], 500: []}
+    for branch in network.branches:
+        fromkV=busKV[branch['from_id']]
+        tokV=busKV[branch['to_id']]
+        if fromkV == tokV:
+            continue
+        highkV = round(max(tokV, fromkV))
+        if highkV in transformers:
+            transformers[highkV].append(branch)
+
+    results = []
+    for highkV in [66, 115, 230, 500]:
+        branches = transformers[highkV]
+        mvaMet=False
+        xrMet=False
+
+        if len(branches) > 0:
+            for table in (transformerEI, transformerWECC):
+                mva10, mvaMedian, mva90, xr10, xrMedian, xr90 = table[highkV]
+                mvaChecks = []
+                xrChecks = []
+                for branch in branches:
+                    mvaChecks.append((branch['rate_a'], mva10, mvaMedian, mva90))
+                    if branch['r'] > 0:
+                        xrChecks.append((branch['x'] / branch['r'], xr10, xrMedian, xr90))
+
+                if percentileCheck(mvaChecks):
+                    mvaMet = True
+                if percentileCheck(xrChecks):
+                    xrMet = True
+
+            
+        if mvaMet and xrMet:
+            criteriaMet += 1
+            results.append(f"12. Transformer MVA and X/R --> met ({highkV} kV)")
+        else:
+            criteriaNotMet += 1
+            results.append(f"12. Transformer MVA and X/R --> not met ({highkV} kV)")
+
+    results.append(f"Criteria 12 needs more testing/verification")
+    return "\n".join(results)
+
+
+# Calculates Validation Criteria 13:
+# If at least 80% of lines have a p.u. reactance per km between the 10th and
+# 90th percentile at every voltage level, then the validation criteria is met.
+# Otherwise, it is not met.
+def lineReactancePerKm(topology):
+    global criteriaMet
+    global criteriaNotMet
+    results = []
+    for kV in [66, 115, 230, 500]:
+        values = topology[kV]
+        if values['pctWithin'] >= 80:
+            criteriaMet += 1
+            results.append(f"13. Line reactance per km --> met ({kV} kV)")
+        else:
+            criteriaMet -= 1
+            results.append(f"13. Line reactance per km --> met ({kV} kV)")
+
+    return "\n".join(results)
+
+
+# Transmission line X/R ratio and MVA limit statistics by voltage level (kV)
+# for the Eastern Interconnection (EI), from Birchfield et al.
+# kV: (X/R 10%, X/R median, X/R 90%, MVA 10%, MVA median, MVA 90%)
+lineEI = {
+    115: (2.5, 4.6, 8.3, 92, 160, 255),
+    138: (3.0, 5.7, 9.1, 141, 223, 344),
+    161: (4.1, 6.0, 10.0, 176, 265, 410),
+    230: (6.4, 9.0, 12.5, 327, 541, 797),
+    345: (9.0, 12.0, 16.0, 897, 1195, 1494),
+    500: (11.0, 17.0, 26.0, 1732, 2598, 3464),
+}
+
+# Calculates Validation Criteria 14:
+# A branch is a line at a voltage level if both of its buses are at that
+# voltage and they are in different substations. If at least 70% of lines have
+# an X/R ratio between the 10th and 90th percentile, and at least 70% have an
+# MVA limit between the 10th and 90th percentile, at every voltage level, then
+# the validation criteria is met. Otherwise, it is not met. Lines at a voltage
+# level not in the table are skipped, and lines with R = 0 or an MVA limit of 0
+# are skipped since their values are not given.
+def lineXRandMVA(network):
+    global criteriaMet
+    global criteriaNotMet
+    busKV = {bus['id']: bus['base_kv'] for bus in network.buses}
+    results = []
+    for kV in [66, 115, 230, 500]:
+        if kV not in lineEI:
+            results.append(f"14. Line X/R and MVA --> data not available ({kV} kV)")
+            continue
+        
+        xr10, xrMedian, xr90, mva10, mvaMedian, mva90=lineEI[kV]
+        xrTotal = 0
+        xrWithin = 0
+        mvaTotal = 0
+        mvaWithin = 0
+        
+        for branch in network.branches:
+            fromBus = branch['from_id']
+            toBus = branch['to_id']
+            if round(busKV[fromBus]) != kV or round(busKV[toBus]) != kV:
+                continue
+            if bus_sub_map[fromBus] == bus_sub_map[toBus]:
+                continue
+            if branch['r'] > 0:
+                xrTotal += 1
+                if branch['x'] / branch['r'] >= xr10 and branch['x'] / branch['r'] <= xr90:
+                    xrWithin += 1
+            if branch['rate_a'] > 0:
+                mvaTotal += 1
+                if branch['rate_a'] >= mva10 and branch['rate_a'] <= mva90:
+                    mvaWithin += 1
+
+        xrPass = xrTotal > 0 and xrWithin / xrTotal >= .7
+        mvaPass = xrTotal > 0 and xrWithin / xrTotal >= .7
+
+        if xrPass and mvaPass:
+            criteriaMet += 1
+            results.append(f"14. Line X/R and MVA --> met ({kV} kV)")
+        else:
+            criteriaNotMet += 1
+            results.append(f"14. Line X/R and MVA --> not met ({kV} kV)")
+
+    return "\n".join(results)
+
+
+# Calculates Validation Criteria 15:
+# If the number of lines divided by the number of substations is between
+# 1.1 and 1.4 at every voltage level, then the validation criteria is met.
+# Otherwise, it is not met.
+def linesPerSubstationByKV(topology):
+    global criteriaMet
+    global criteriaNotMet
+    results = []
+    for kV in [66, 115, 230, 500]:
+        values = topology[kV]
+        
+        if 1.1 <= values['linesPerSub'] <= 1.4:
+            criteriaMet += 1
+            results.append(f"15. Lines per substation by kV --> met ({kV} kV)")
+        else:
+            criteriaNotMet += 1
+            results.append(f"15. Lines per substation by kV --> not met ({kV} kV)")
+
+    return "\n".join(results)
+
+# Calculates Validation Criteria 16:
+# If between 45% and 55% of lines are on the minimum spanning tree of the
+# substations at every voltage level, then the validation criteria is met.
+# Otherwise, it is not met.
+def linesOnMST(topology):
+    global criteriaMet
+    global criteriaNotMet
+    results = []
+    for kV in [66, 115, 230, 500]:
+        values = topology[kV]
+        if 45 <= values['MST_percent'] <= 55:
+            criteriaMet += 1
+            results.append(f"16. Lines on MST --> met ({kV} kV)")
+        else:
+            criteriaNotMet += 1
+            results.append(f"16. Lines on MST --> not met ({kV} kV)")
+
+    return "\n".join(results)
+
+
+# Calculates Validation Criteria 17:
+# If 65% to 80% of lines connect 1st Delaunay neighbors, 15% to 25% connect
+# 2nd neighbors, and 3% to 10% connect 3rd or further neighbors at every
+# voltage level, then the validation criteria is met. Otherwise, it is not met.
+def delaunayNeighbors(topology):
+    global criteriaMet
+    global criteriaNotMet
+    results = []
+    for kV in [66, 115, 230, 500]:
+        values = topology[kV]
+    
+        firstMet = (65 <= values['percentFirst'] <= 80)
+        secondMet = (15 <= values['percentSecond'] <= 25)
+        thirdMet = (3 <= values['percentThird'] <= 10)
+            
+        if firstMet:
+            results.append(f"17. Delaunay neighbors (1st neighbor) --> met ({kV} kV)")
+        else:
+            results.append(f"17. Delaunay neighbors (1st neighbor) --> not met ({kV} kV)")
+
+        if secondMet:
+            results.append(f"17. Delaunay neighbors (2nd neighbor) --> met ({kV} kV)")
+        else:
+            results.append(f"17. Delaunay neighbors (2nd neighbor) --> not met ({kV} kV)")
+
+        if thirdMet:
+            results.append(f"17. Delaunay neighbors (3rd neighbor) --> met ({kV} kV)")
+        else:
+            results.append(f"17. Delaunay neighbors (3rd neighbor) --> not met ({kV} kV)")
+
+        if firstMet and secondMet and thirdMet:
+            criteriaMet += 1
+        else:
+            criteriaNotMet +=1
+
+
+    return "\n".join(results)
+
+# Calculates Validation Criteria 18:
+# If the total line length divided by the minimum spanning tree length is
+# between 1.2 and 2.2 at every voltage level, then the validation criteria is
+# met. Otherwise, it is not met.
+def lineLengthVsMST(topology):
+    global criteriaMet
+    global criteriaNotMet
+    results = []
+    for kV in [66, 115, 230, 500]:
+        values = topology[kV]
+        if 1.2 <= values['lengthRatio'] <= 2.2:
+            criteriaMet += 1
+            results.append(f"18. Line length vs MST --> met ({kV} kV)")
+        else:
+            criteriaNotMet += 1
+            results.append(f"18. Line length vs MST --> not met ({kV} kV)")
+
+    return "\n".join(results)
+
+
+
+
+print(busesPerSubstation(busFile))
+print(busesNomKV(busFile))
+print(substationsWithLoad(substationFile))
+print(loadPerBus(busFile))
+print(generatorCapacityvLoad(generatorFile))
+print(substationsWithGenerators(substationFile, generatorFile))
+print(generatorCapacities(generatorFile))
+print(commitedGenerators(generatorFile))
+print(dispatchedGenerators(generatorFile))
+print(generatorPQ(generatorFile))
+print(transformerX(network))
+print(transformerMVAandXR(network))
+print(lineReactancePerKm(topology))
+print(lineXRandMVA(network))
+print("criteria 15-18 data not available (topology)")
+print(linesPerSubstationByKV(topology))
+print(linesOnMST(topology))
+print(delaunayNeighbors(topology))
+print(lineLengthVsMST(topology))

@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-settings.json",
+  "permissions": {
+    "allow": [
+      "Bash(python check_config.py *)",
+      "Bash(python run_all.py *)",
+      "Bash(python levels/run_levels.py *)",
+      "Bash(python levels/level_0/level_0.py *)",
+      "Bash(python levels/level_1/level_1.py *)",
+      "Bash(python birchfield_metrics.py *)",
+      "Bash(python element_comparison.py *)",
+      "Bash(python plot_grid_comparison.py *)",
+      "Bash(venv/Scripts/python.exe *)",
+      "PowerShell(python *)",
+      "PowerShell(venv/Scripts/python.exe *)"
+    ],
+    "deny": [
+      "Read(./venv/**)",
+      "Read(./**/__pycache__/**)",
+      "Read(./outputs/**/*.html)",
+      "Edit(./inputs/**)",
+      "Write(./inputs/**)"
+    ]
+  }
+}

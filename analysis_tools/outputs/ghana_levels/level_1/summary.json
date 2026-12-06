@@ -1,0 +1,115 @@
+{
+  "level": 1,
+  "title": "Geometry and topology",
+  "status": "done",
+  "note": "",
+  "scores": [
+    {
+      "name": "Generated substations matched",
+      "value": "99%",
+      "band": "high",
+      "meaning": "generated sites within 25 km of a baseline site"
+    },
+    {
+      "name": "Baseline substations covered",
+      "value": "76%",
+      "band": "moderate",
+      "meaning": "baseline sites at >= 161 kV inside the generated grid's area that some generated site was matched to (10 more lie outside that area)"
+    },
+    {
+      "name": "Matches at the same spot",
+      "value": "67%",
+      "band": "moderate",
+      "meaning": "matched sites within 1 km (median distance 0.1 km)"
+    },
+    {
+      "name": "Baseline corridors reproduced",
+      "value": "50%",
+      "band": "moderate",
+      "meaning": "50 of 100 baseline corridors (>= 161 kV, inside the generated grid's area) also in the generated grid"
+    },
+    {
+      "name": "Generated corridors that exist in baseline",
+      "value": "60%",
+      "band": "moderate",
+      "meaning": "50 of 83 generated corridors"
+    },
+    {
+      "name": "Baseline corridors reproduced or bypassed",
+      "value": "62%",
+      "band": "moderate",
+      "meaning": "as above, also counting missing corridors whose two ends are 2 corridors apart in the generated grid"
+    },
+    {
+      "name": "Total line length (generated / baseline)",
+      "value": "0.66",
+      "band": "low",
+      "meaning": "6,596 km vs 9,929 km, straight-line"
+    },
+    {
+      "name": "Load in the same substations",
+      "value": "49%",
+      "band": "low",
+      "meaning": "overlap of each grid's load shares, substation by substation"
+    },
+    {
+      "name": "Load in the same regions",
+      "value": "61%",
+      "band": "moderate",
+      "meaning": "same, using 1-degree squares instead of substations"
+    },
+    {
+      "name": "Generation in the same substations",
+      "value": "30%",
+      "band": "low",
+      "meaning": "overlap of each grid's capacity shares, substation by substation"
+    },
+    {
+      "name": "Generated capacity near a same-fuel baseline plant",
+      "value": "64%",
+      "band": "moderate",
+      "meaning": "MW within 25 km of a baseline site with that fuel"
+    },
+    {
+      "name": "Connection counts agree (rank correlation)",
+      "value": "0.47",
+      "band": "moderate",
+      "meaning": "Spearman rho of corridors per site, over 56 matched sites"
+    },
+    {
+      "name": "Top-5 hubs in common",
+      "value": "3 of 5",
+      "band": "moderate",
+      "meaning": "sites that the most paths pass through (betweenness), after matching"
+    }
+  ],
+  "details": {
+    "comparable_kv": 161.0,
+    "matching": {
+      "max_km": 25.0,
+      "tie_km": 1.0,
+      "name_slack_km": 5.0,
+      "name_stopwords": [],
+      "site_matches": {}
+    },
+    "sites": {
+      "n_gen": 77,
+      "n_matched": 76,
+      "n_base": 90,
+      "n_comparable": 74,
+      "n_covered": 56,
+      "median_km": 0.0862440203291531
+    },
+    "corridors": {
+      "baseline": 100,
+      "generated": 83,
+      "shared": 50,
+      "bypassed": 12,
+      "all_voltages": {
+        "base": 117,
+        "gen": 83,
+        "shared": 51
+      }
+    }
+  }
+}

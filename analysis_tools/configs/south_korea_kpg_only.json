@@ -1,0 +1,43 @@
+{
+  "country": "South Korea",
+  "output_prefix": "south_korea_kpg",
+  "output_dir": "../outputs",
+  "grids": {
+    "baseline": {
+      "label": "KPG 193 (2025)",
+      "case": "../inputs/kpg193_v2_0_0_2025.m",
+      "bus_csv": {
+        "path": "../inputs/korea_bus_metadata_2025.csv",
+        "name": "name_English",
+        "area_names": {
+          "path": "../inputs/korea_bus_area_codes_2025.csv",
+          "code": "area",
+          "name": "area_name_eng"
+        }
+      },
+      "generator_csv": {
+        "path": "../inputs/korea_generator_metadata_2025.csv",
+        "bus": "bus_id",
+        "fuel": "gen_type",
+        "name": [
+          "plant_name_kor",
+          "unit_name"
+        ]
+      },
+      "extra_capacity_csvs": [
+        {
+          "path": "../inputs/korea_solar_generators_2025.csv",
+          "fuel_column": "Type"
+        },
+        {
+          "path": "../inputs/korea_wind_generators_2025.csv",
+          "fuel_column": "Type"
+        },
+        {
+          "path": "../inputs/korea_hydropower_generators_2025.csv",
+          "fuel_column": "Type"
+        }
+      ]
+    }
+  }
+}

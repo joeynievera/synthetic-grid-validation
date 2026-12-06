@@ -1,0 +1,134 @@
+site_a,site_b,status,baseline_circuits,baseline_kV,generated_circuits,generated_kV
+A3BSP,Achimota,in both,3,161,4,161
+A3BSP,NewTema,generated only,0,,1,161
+A3BSP,Volta,in both,4,161,2,161
+A4BSP,Mallam,baseline only,1,161,0,
+Aboadze,CapeCoast,in both,2,161,3,161
+Aboadze,K2BSP,generated only,0,,1,330
+Aboadze,Karpower,baseline only,1,330,0,
+Aboadze,PP330,baseline only,2,330,0,
+Aboadze,Takoradi,in both,2,161,1,161
+Aboadze,Tarkwa,baseline only (bypassed within 2 corridors),1,161,0,
+Aboadze,Volta,in both,1,330,1,330
+Aboadze,Winneba,baseline only (bypassed within 2 corridors),1,161,0,
+Achimota,Kpong,baseline only,1,161,0,
+Achimota,Mallam,baseline only,2,161,0,
+Achimota,Winneba,baseline only,1,161,0,
+Adubuliyili,Nayagnia,baseline only,1,161,0,
+Aflao,Asiekpe,in both,2,161,1,161
+Aflao,LomeAflao,in both,2,161,2,161
+Akosombo,Asiekpe,in both,2,161,1,161
+Akosombo,Kpong,in both,4,161,7,161
+Akosombo,KpongGS,baseline only,1,161,0,
+Akosombo,Kumasi,baseline only,1,161,0,
+Akosombo,Tafo,in both,2,161,2,161
+Akosombo,Volta,baseline only (bypassed within 2 corridors),4,161,0,
+Akwatia,NewObuasi,baseline only,1,161,0,
+Akwatia,Obuasi,generated only,0,,1,161
+Akwatia,Tafo,in both,1,161,2,161
+Akyempim,Bogoso,in both,1,161,1,161
+Akyempim,Tarkwa,generated only,0,,2,161
+Asawinso,Ayanfuri,baseline only (bypassed within 2 corridors),1,161,0,
+Asawinso,Bibiani,generated only,0,,1,161
+Asawinso,Dunkwa,generated only,0,,1,161
+Asawinso,ESAyanfuri,baseline only,1,161,0,
+Asawinso,Juabeso,in both,1,161,1,161
+Asiekpe,Kpevee,generated only,0,,1,161
+Ayanfuri,Dunkwa,in both,1,161,2,161
+Ayanfuri,ESAyanfuri,baseline only,2,161,0,
+BRElubo,Elubo,baseline only,1,161,0,
+BRElubo,Essiama,baseline only,1,161,0,
+Bawku,Zebilla,in both,1,161,3,161
+Berekum,Sunyani,in both,1,161,1,161
+Bogoso,Dunkwa,in both,1,161,1,161
+Bogoso,Prestea,in both,1,161,1,161
+Bolgatanga,Bolgatanga2,generated only,0,,1,161
+Bolgatanga,Navrongo,baseline only (bypassed within 2 corridors),1,161,0,
+Bolgatanga,Tamale,in both,1,161,1,161
+Bolgatanga,Zebilla,in both,1,161,1,161
+Bolgatanga2,Navrongo,generated only,0,,2,161/330
+Bolgatanga2,NewTamale,in both,1,330,1,330
+Bolgatanga2,Tumu,generated only,0,,1,161
+Bui,K2BSP,generated only,0,,1,330
+Bui,Kintampo,baseline only,1,161,0,
+Bui,Savannah,generated only,0,,1,330
+Bui,Sawla,in both,1,161,1,161
+Bui,Sunyani,in both,1,161,1,161
+Bui,Techiman,in both,1,161,2,161
+Buipe,Kintampo,baseline only,1,161,0,
+Buipe,NewTamale,generated only,0,,1,161
+Buipe,Savannah,in both,1,161,1,161
+Buipe,Tamale,baseline only (bypassed within 2 corridors),1,161,0,
+Buipe,Techiman,generated only,0,,1,161
+CapeCoast,Mallam,baseline only,1,161,0,
+CapeCoast,Winneba,in both,2,161,7,161
+Davie,JNSunonAsogli,baseline only,1,330,0,
+Dunkwa,ESAyanfuri,baseline only,1,161,0,
+Dunkwa,NewObuasi,baseline only,1,161,0,
+Dunkwa,Obuasi,generated only,0,,5,161
+Dunkwa,Prestea,generated only,0,,1,161
+Dunkwa2,PP330,baseline only,2,330,0,
+ESKenyase,Kenyase,baseline only,2,161,0,
+ESKenyase,Kumasi,baseline only,2,161,0,
+ESKenyase,NewObuasi,baseline only,1,161,0,
+ESKenyase,Obuasi,baseline only,1,161,0,
+Elubo,Prestea,in both,1,225,1,225
+EnclavedPower,NewTema,generated only,0,,1,161
+EnclavedPower,SmelterII,in both,2,161,1,161
+EnclavedPower,Volta,generated only,0,,19,161/330
+Essiama,Prestea,generated only,0,,2,161
+Essiama,Takoradi,in both,1,161,1,161
+Industry,Mallam,generated only,0,,3,161
+Industry,SmelterII,baseline only,1,161,0,
+JNSunonAsogli,Kpong,generated only,0,,3,161
+JNSunonAsogli,SunonAsogli,baseline only (bypassed within 2 corridors),2,330,0,
+JNSunonAsogli,Tafo,generated only,0,,1,161
+JNSunonAsogli,Volta,generated only,0,,5,161
+Juabeso,Mim,in both,1,161,1,161
+K2BSP,Kintampo,baseline only,1,330,0,
+K2BSP,Konongo,in both,1,161,1,161
+K2BSP,Kumasi,in both,1,161,2,161/330
+K2BSP,Nkawkaw,generated only,0,,1,161
+K2BSP,Yendi,baseline only,1,330,0,
+KarPower,SmelterII,baseline only,2,161,0,
+Kasoa,Mallam,generated only,0,,2,161
+Kasoa,Nkawkaw,baseline only,1,161,0,
+Kasoa,Winneba,generated only,0,,5,161
+Kenyase,Kumasi,in both,1,161,1,161
+Kenyase,Mim,generated only,0,,2,161
+Kenyase,Obuasi,baseline only (bypassed within 2 corridors),1,161,0,
+Kenyase,Sunyani,in both,1,161,1,161
+Kintampo,NewTamale,baseline only,1,330,0,
+Kintampo,Techiman,baseline only,1,161,0,
+Konongo,Kumasi,baseline only (bypassed within 2 corridors),1,161,0,
+Konongo,Nkawkaw,in both,1,161,2,161
+Kpong,Tafo,generated only,0,,1,161
+Kpong,Volta,in both,4,161,1,161
+KpongGS,Volta,baseline only,1,161,0,
+Kumasi,Obuasi,generated only,0,,2,161
+Kumasi,Techiman,in both,1,161,1,161
+LomeAflao,SunonAsogli,generated only,0,,1,330
+Mallam,Winneba,baseline only (bypassed within 2 corridors),2,161,0,
+Mim,Sunyani,in both,1,161,1,161
+Navrongo,Tumu,baseline only (bypassed within 2 corridors),1,161,0,
+NewAbirem,Nkawkaw,baseline only,1,161,0,
+NewObuasi,Obuasi,baseline only,1,161,0,
+NewTamale,Savannah,in both,1,161,1,330
+NewTamale,Tamale,in both,2,161,2,161/330
+NewTarkwa,Prestea,baseline only,1,161,0,
+NewTarkwa,Tarkwa,baseline only,1,161,0,
+NewTema,SmelterII,generated only,0,,17,161
+NewTema,SunonAsogli,generated only,0,,3,161
+NewTema,Volta,in both,2,161,3,161/330
+Nkawkaw,Tafo,in both,1,161,4,161
+Obuasi,Prestea,baseline only (bypassed within 2 corridors),1,161,0,
+Prestea,Tarkwa,in both,1,161,1,161
+Sawla,Wa,in both,1,161,2,161
+SmelterI,SmelterII,baseline only,6,161,0,
+SmelterII,Volta,in both,6,161,6,161
+SunonAsogli,Volta,in both,3,161/330,1,330
+Sunyani,Techiman,in both,1,161,2,161
+Takoradi,Tarkwa,in both,1,161,1,161
+Tamale,Yendi,in both,2,161/330,1,161
+Tamale,[unmatched] Savelugu Substation 2,generated only,0,,1,161
+Tumu,Wa,in both,1,161,1,161

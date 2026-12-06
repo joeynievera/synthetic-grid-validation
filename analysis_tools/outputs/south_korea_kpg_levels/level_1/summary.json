@@ -1,0 +1,8 @@
+{
+  "level": 1,
+  "title": "Geometry and topology",
+  "status": "skipped",
+  "note": "Needs a generated grid; this config has a baseline only.",
+  "scores": [],
+  "details": {}
+}

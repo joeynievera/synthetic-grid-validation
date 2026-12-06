@@ -1,0 +1,787 @@
+grid,metric,metric_label,criterion,kv,value,low,high,status,position_vs_range
+Eastern,1,Buses per substation,1,,2.0,1.7,3.5,Met,in range
+Eastern,2a,Substations with a bus below 200 kV,2,,98.75,85.0,100.0,Met,in range
+Eastern,2b,Substations with a bus at or above 201 kV,2,,8.95,7.0,25.0,Met,in range
+Eastern,3,Substations with load,3,,90.89,75.0,90.0,Not Met,above
+Eastern,4,Load per bus,4,,8.5,6.0,18.0,Met,in range
+Eastern,5,Generator capacity / load,5,,1.35,1.2,1.6,Met,in range
+Eastern,6,Substations with generators,6,,10.15,5.0,25.0,Met,in range
+Eastern,7a,Generators 25-200 MW,7,,28.84,40.0,inf,Not Met,below
+Eastern,7b,Generators > 200 MW,7,,11.41,5.0,20.0,Not Met,in range
+Eastern,8,Committed generators,8,,78.02,60.0,80.0,Met,in range
+Eastern,9,Dispatched generators,9,,97.13,50.0,inf,Met,in range
+Eastern,10,Generators with Q/P in range,10,,66.17,70.0,inf,Not Met,below
+Eastern,11,Transformers with X in range,11,69.0,41.74,80.0,inf,Not Met,below
+Eastern,11,Transformers with X in range,11,100.0,61.19,80.0,inf,Not Met,below
+Eastern,11,Transformers with X in range,11,115.0,56.04,80.0,inf,Not Met,below
+Eastern,11,Transformers with X in range,11,138.0,74.28,80.0,inf,Not Met,below
+Eastern,11,Transformers with X in range,11,161.0,77.96,80.0,inf,Not Met,below
+Eastern,11,Transformers with X in range,11,230.0,82.89,80.0,inf,Met,in range
+Eastern,11,Transformers with X in range,11,345.0,89.56,80.0,inf,Met,in range
+Eastern,11,Transformers with X in range,11,500.0,92.72,80.0,inf,Met,in range
+Eastern,11,Transformers with X in range,11,765.0,95.34,80.0,inf,Met,in range
+Eastern,12,Transformer MVA and X/R (status only),12,69.0,,,,Not Met,
+Eastern,12,Transformer MVA and X/R (status only),12,115.0,,,,Not Met,
+Eastern,12,Transformer MVA and X/R (status only),12,138.0,,,,Not Met,
+Eastern,12,Transformer MVA and X/R (status only),12,161.0,,,,Not Met,
+Eastern,12,Transformer MVA and X/R (status only),12,230.0,,,,Not Met,
+Eastern,12,Transformer MVA and X/R (status only),12,345.0,,,,Met,
+Eastern,12,Transformer MVA and X/R (status only),12,500.0,,,,Met,
+Eastern,13,Lines with X per km in range,13,69.0,,,,Not Applicable,
+Eastern,13,Lines with X per km in range,13,100.0,,,,Not Applicable,
+Eastern,13,Lines with X per km in range,13,115.0,98.27,70.0,inf,Met,in range
+Eastern,13,Lines with X per km in range,13,138.0,99.72,70.0,inf,Met,in range
+Eastern,13,Lines with X per km in range,13,161.0,99.06,70.0,inf,Met,in range
+Eastern,13,Lines with X per km in range,13,230.0,97.57,70.0,inf,Met,in range
+Eastern,13,Lines with X per km in range,13,345.0,97.51,70.0,inf,Met,in range
+Eastern,13,Lines with X per km in range,13,500.0,97.63,70.0,inf,Met,in range
+Eastern,13,Lines with X per km in range,13,765.0,,,,Not Applicable,
+Eastern,14a,Lines with X/R in range,14,115.0,99.81,70.0,inf,Met,in range
+Eastern,14b,Lines with MVA limit in range,14,115.0,99.94,70.0,inf,Met,in range
+Eastern,14a,Lines with X/R in range,14,138.0,99.89,70.0,inf,Met,in range
+Eastern,14b,Lines with MVA limit in range,14,138.0,99.8,70.0,inf,Met,in range
+Eastern,14a,Lines with X/R in range,14,161.0,99.92,70.0,inf,Met,in range
+Eastern,14b,Lines with MVA limit in range,14,161.0,99.87,70.0,inf,Met,in range
+Eastern,14a,Lines with X/R in range,14,230.0,99.88,70.0,inf,Met,in range
+Eastern,14b,Lines with MVA limit in range,14,230.0,99.88,70.0,inf,Met,in range
+Eastern,14a,Lines with X/R in range,14,345.0,99.59,70.0,inf,Met,in range
+Eastern,14b,Lines with MVA limit in range,14,345.0,99.23,70.0,inf,Met,in range
+Eastern,14a,Lines with X/R in range,14,500.0,99.91,70.0,inf,Met,in range
+Eastern,14b,Lines with MVA limit in range,14,500.0,99.64,70.0,inf,Met,in range
+Eastern,15,Lines per substation,15,69.0,,,,Not Applicable,
+Eastern,15,Lines per substation,15,100.0,,,,Not Applicable,
+Eastern,15,Lines per substation,15,115.0,1.2,1.1,1.4,Met,in range
+Eastern,15,Lines per substation,15,138.0,1.27,1.1,1.4,Met,in range
+Eastern,15,Lines per substation,15,161.0,1.19,1.1,1.4,Met,in range
+Eastern,15,Lines per substation,15,230.0,1.21,1.1,1.4,Met,in range
+Eastern,15,Lines per substation,15,345.0,1.31,1.1,1.4,Met,in range
+Eastern,15,Lines per substation,15,500.0,1.15,1.1,1.4,Met,in range
+Eastern,15,Lines per substation,15,765.0,1.16,1.1,1.4,Met,in range
+Eastern,16,Lines on the MST,16,69.0,54.83,45.0,55.0,Met,in range
+Eastern,16,Lines on the MST,16,100.0,55.58,45.0,55.0,Not Met,above
+Eastern,16,Lines on the MST,16,115.0,54.86,45.0,55.0,Met,in range
+Eastern,16,Lines on the MST,16,138.0,54.67,45.0,55.0,Met,in range
+Eastern,16,Lines on the MST,16,161.0,54.28,45.0,55.0,Met,in range
+Eastern,16,Lines on the MST,16,230.0,52.43,45.0,55.0,Met,in range
+Eastern,16,Lines on the MST,16,345.0,53.44,45.0,55.0,Met,in range
+Eastern,16,Lines on the MST,16,500.0,55.37,45.0,55.0,Not Met,above
+Eastern,16,Lines on the MST,16,765.0,54.0,45.0,55.0,Met,in range
+Eastern,17a,Lines to 1st Delaunay neighbors,17,69.0,81.78,65.0,80.0,Not Met,above
+Eastern,17b,Lines to 2nd Delaunay neighbors,17,69.0,15.03,15.0,25.0,Met,in range
+Eastern,17c,Lines to 3rd+ Delaunay neighbors,17,69.0,3.19,3.0,10.0,Met,in range
+Eastern,17a,Lines to 1st Delaunay neighbors,17,100.0,82.1,65.0,80.0,Not Met,above
+Eastern,17b,Lines to 2nd Delaunay neighbors,17,100.0,14.8,15.0,25.0,Not Met,below
+Eastern,17c,Lines to 3rd+ Delaunay neighbors,17,100.0,3.1,3.0,10.0,Met,in range
+Eastern,17a,Lines to 1st Delaunay neighbors,17,115.0,78.98,65.0,80.0,Met,in range
+Eastern,17b,Lines to 2nd Delaunay neighbors,17,115.0,15.37,15.0,25.0,Met,in range
+Eastern,17c,Lines to 3rd+ Delaunay neighbors,17,115.0,5.65,3.0,10.0,Met,in range
+Eastern,17a,Lines to 1st Delaunay neighbors,17,138.0,77.72,65.0,80.0,Met,in range
+Eastern,17b,Lines to 2nd Delaunay neighbors,17,138.0,15.2,15.0,25.0,Met,in range
+Eastern,17c,Lines to 3rd+ Delaunay neighbors,17,138.0,7.08,3.0,10.0,Met,in range
+Eastern,17a,Lines to 1st Delaunay neighbors,17,161.0,79.06,65.0,80.0,Met,in range
+Eastern,17b,Lines to 2nd Delaunay neighbors,17,161.0,15.16,15.0,25.0,Met,in range
+Eastern,17c,Lines to 3rd+ Delaunay neighbors,17,161.0,5.78,3.0,10.0,Met,in range
+Eastern,17a,Lines to 1st Delaunay neighbors,17,230.0,80.37,65.0,80.0,Not Met,above
+Eastern,17b,Lines to 2nd Delaunay neighbors,17,230.0,15.9,15.0,25.0,Met,in range
+Eastern,17c,Lines to 3rd+ Delaunay neighbors,17,230.0,3.74,3.0,10.0,Met,in range
+Eastern,17a,Lines to 1st Delaunay neighbors,17,345.0,81.61,65.0,80.0,Not Met,above
+Eastern,17b,Lines to 2nd Delaunay neighbors,17,345.0,15.42,15.0,25.0,Met,in range
+Eastern,17c,Lines to 3rd+ Delaunay neighbors,17,345.0,2.97,3.0,10.0,Not Met,below
+Eastern,17a,Lines to 1st Delaunay neighbors,17,500.0,82.06,65.0,80.0,Not Met,above
+Eastern,17b,Lines to 2nd Delaunay neighbors,17,500.0,15.3,15.0,25.0,Met,in range
+Eastern,17c,Lines to 3rd+ Delaunay neighbors,17,500.0,2.64,3.0,10.0,Not Met,below
+Eastern,17a,Lines to 1st Delaunay neighbors,17,765.0,79.0,65.0,80.0,Met,in range
+Eastern,17b,Lines to 2nd Delaunay neighbors,17,765.0,16.0,15.0,25.0,Met,in range
+Eastern,17c,Lines to 3rd+ Delaunay neighbors,17,765.0,5.0,3.0,10.0,Met,in range
+Eastern,18,Line length / MST length,18,69.0,,,,Not Applicable,
+Eastern,18,Line length / MST length,18,100.0,1.88,1.2,2.2,Met,in range
+Eastern,18,Line length / MST length,18,115.0,1.73,1.2,2.2,Met,in range
+Eastern,18,Line length / MST length,18,138.0,2.02,1.2,2.2,Met,in range
+Eastern,18,Line length / MST length,18,161.0,1.63,1.2,2.2,Met,in range
+Eastern,18,Line length / MST length,18,230.0,1.6,1.2,2.2,Met,in range
+Eastern,18,Line length / MST length,18,345.0,1.85,1.2,2.2,Met,in range
+Eastern,18,Line length / MST length,18,500.0,1.5,1.2,2.2,Met,in range
+Eastern,18,Line length / MST length,18,765.0,1.38,1.2,2.2,Met,in range
+EastWest,1,Buses per substation,1,,2.011971228811428,1.7,3.5,Met,in range
+EastWest,2a,Substations with a bus below 200 kV,2,,98.9,85.0,100.0,Met,in range
+EastWest,2b,Substations with a bus at or above 201 kV,2,,9.59,7.0,25.0,Met,in range
+EastWest,3,Substations with load,3,,90.28,75.0,90.0,Met,in range
+EastWest,4,Load per bus,4,,9.32,6.0,18.0,Met,in range
+EastWest,5,Generator capacity / load,5,,1.374,1.2,1.6,Met,in range
+EastWest,6,Substations with generators,6,,11.07,5.0,25.0,Met,in range
+EastWest,7a,Generators 25-200 MW,7,,33.52,40.0,inf,Not Met,below
+EastWest,7b,Generators > 200 MW,7,,11.67,5.0,20.0,Not Met,in range
+EastWest,8,Committed generators,8,,77.97,60.0,80.0,Met,in range
+EastWest,9,Dispatched generators,9,,91.32,50.0,inf,Met,in range
+EastWest,10,Generators with Q/P in range,10,,62.17,70.0,inf,Not Met,below
+EastWest,15,Lines per substation,15,69.0,,,,Not Applicable,
+EastWest,15,Lines per substation,15,100.0,,,,Not Applicable,
+EastWest,15,Lines per substation,15,115.0,1.24,1.1,1.4,Met,in range
+EastWest,15,Lines per substation,15,138.0,1.27,1.1,1.4,Met,in range
+EastWest,15,Lines per substation,15,161.0,1.19,1.1,1.4,Met,in range
+EastWest,15,Lines per substation,15,230.0,1.21,1.1,1.4,Met,in range
+EastWest,15,Lines per substation,15,345.0,1.28,1.1,1.4,Met,in range
+EastWest,15,Lines per substation,15,500.0,1.17,1.1,1.4,Met,in range
+EastWest,15,Lines per substation,15,765.0,1.21,1.1,1.4,Met,in range
+EastWest,16,Lines on the MST,16,69.0,54.82,45.0,55.0,Met,in range
+EastWest,16,Lines on the MST,16,100.0,55.58,45.0,55.0,Not Met,above
+EastWest,16,Lines on the MST,16,115.0,50.4,45.0,55.0,Met,in range
+EastWest,16,Lines on the MST,16,138.0,47.85,45.0,55.0,Met,in range
+EastWest,16,Lines on the MST,16,161.0,52.42,45.0,55.0,Met,in range
+EastWest,16,Lines on the MST,16,230.0,51.81,45.0,55.0,Met,in range
+EastWest,16,Lines on the MST,16,345.0,52.1,45.0,55.0,Met,in range
+EastWest,16,Lines on the MST,16,500.0,54.73,45.0,55.0,Met,in range
+EastWest,16,Lines on the MST,16,765.0,53.65,45.0,55.0,Met,in range
+EastWest,17a,Lines to 1st Delaunay neighbors,17,69.0,81.73,65.0,80.0,Not Met,above
+EastWest,17b,Lines to 2nd Delaunay neighbors,17,69.0,15.03,15.0,25.0,Met,in range
+EastWest,17c,Lines to 3rd+ Delaunay neighbors,17,69.0,3.24,3.0,10.0,Met,in range
+EastWest,17a,Lines to 1st Delaunay neighbors,17,100.0,82.1,65.0,80.0,Not Met,above
+EastWest,17b,Lines to 2nd Delaunay neighbors,17,100.0,14.79,15.0,25.0,Not Met,below
+EastWest,17c,Lines to 3rd+ Delaunay neighbors,17,100.0,3.1,3.0,10.0,Met,in range
+EastWest,17a,Lines to 1st Delaunay neighbors,17,115.0,69.85,65.0,80.0,Met,in range
+EastWest,17b,Lines to 2nd Delaunay neighbors,17,115.0,13.38,15.0,25.0,Not Met,below
+EastWest,17c,Lines to 3rd+ Delaunay neighbors,17,115.0,16.77,3.0,10.0,Not Met,above
+EastWest,17a,Lines to 1st Delaunay neighbors,17,138.0,64.59,65.0,80.0,Not Met,below
+EastWest,17b,Lines to 2nd Delaunay neighbors,17,138.0,13.01,15.0,25.0,Not Met,below
+EastWest,17c,Lines to 3rd+ Delaunay neighbors,17,138.0,22.4,3.0,10.0,Not Met,above
+EastWest,17a,Lines to 1st Delaunay neighbors,17,161.0,75.28,65.0,80.0,Met,in range
+EastWest,17b,Lines to 2nd Delaunay neighbors,17,161.0,14.52,15.0,25.0,Not Met,below
+EastWest,17c,Lines to 3rd+ Delaunay neighbors,17,161.0,10.2,3.0,10.0,Not Met,above
+EastWest,17a,Lines to 1st Delaunay neighbors,17,230.0,79.52,65.0,80.0,Met,in range
+EastWest,17b,Lines to 2nd Delaunay neighbors,17,230.0,16.3,15.0,25.0,Met,in range
+EastWest,17c,Lines to 3rd+ Delaunay neighbors,17,230.0,4.17,3.0,10.0,Met,in range
+EastWest,17a,Lines to 1st Delaunay neighbors,17,345.0,78.38,65.0,80.0,Met,in range
+EastWest,17b,Lines to 2nd Delaunay neighbors,17,345.0,14.83,15.0,25.0,Not Met,below
+EastWest,17c,Lines to 3rd+ Delaunay neighbors,17,345.0,6.79,3.0,10.0,Met,in range
+EastWest,17a,Lines to 1st Delaunay neighbors,17,500.0,80.91,65.0,80.0,Not Met,above
+EastWest,17b,Lines to 2nd Delaunay neighbors,17,500.0,15.46,15.0,25.0,Met,in range
+EastWest,17c,Lines to 3rd+ Delaunay neighbors,17,500.0,3.63,3.0,10.0,Met,in range
+EastWest,17a,Lines to 1st Delaunay neighbors,17,765.0,78.54,65.0,80.0,Met,in range
+EastWest,17b,Lines to 2nd Delaunay neighbors,17,765.0,15.88,15.0,25.0,Met,in range
+EastWest,17c,Lines to 3rd+ Delaunay neighbors,17,765.0,5.58,3.0,10.0,Met,in range
+EastWest,18,Line length / MST length,18,69.0,,,,Not Applicable,
+EastWest,18,Line length / MST length,18,100.0,1.88,1.2,2.2,Met,in range
+EastWest,18,Line length / MST length,18,115.0,1.79,1.2,2.2,Met,in range
+EastWest,18,Line length / MST length,18,138.0,2.05,1.2,2.2,Met,in range
+EastWest,18,Line length / MST length,18,161.0,1.64,1.2,2.2,Met,in range
+EastWest,18,Line length / MST length,18,230.0,1.54,1.2,2.2,Met,in range
+EastWest,18,Line length / MST length,18,345.0,1.77,1.2,2.2,Met,in range
+EastWest,18,Line length / MST length,18,500.0,1.53,1.2,2.2,Met,in range
+EastWest,18,Line length / MST length,18,765.0,1.51,1.2,2.2,Met,in range
+Florida,1,Buses per substation,1,,1.324438202247191,1.7,3.5,Not Met,below
+Florida,2a,Substations with a bus below 200 kV,2,,99.3,85.0,100.0,Not Met,in range
+Florida,2b,Substations with a bus at or above 201 kV,2,,6.65,7.0,25.0,Not Met,below
+Florida,3,Substations with load,3,,97.4,75.0,90.0,Not Met,above
+Florida,4,Load per bus,4,,7.49,6.0,18.0,Met,in range
+Florida,5,Generator capacity / load,5,,1.574,1.2,1.6,Met,in range
+Florida,6,Substations with generators,6,,2.46,5.0,25.0,Not Met,below
+Florida,7a,Generators 25-200 MW,7,,63.92,40.0,inf,Met,in range
+Florida,7b,Generators > 200 MW,7,,17.72,5.0,20.0,Met,in range
+Florida,8,Committed generators,8,,100.0,60.0,80.0,Not Met,above
+Florida,9,Dispatched generators,9,,20.46,50.0,inf,Not Met,below
+Florida,10,Generators with Q/P in range,10,,27.85,70.0,inf,Not Met,below
+Florida,11,Transformers with X in range,11,69.0,,,,Not Met,
+Florida,11,Transformers with X in range,11,138.0,100.0,80.0,inf,Met,in range
+Florida,11,Transformers with X in range,11,230.0,100.0,80.0,inf,Met,in range
+Florida,11,Transformers with X in range,11,500.0,100.0,80.0,inf,Met,in range
+Florida,12,Transformer MVA and X/R (status only),12,69.0,,,,Not Met,
+Florida,12,Transformer MVA and X/R (status only),12,138.0,,,,Not Met,
+Florida,12,Transformer MVA and X/R (status only),12,230.0,,,,Not Met,
+Florida,12,Transformer MVA and X/R (status only),12,500.0,,,,Not Met,
+Florida,13,Lines with X per km in range,13,69.0,,,,Not Applicable,
+Florida,13,Lines with X per km in range,13,138.0,100.0,70.0,inf,Met,in range
+Florida,13,Lines with X per km in range,13,230.0,99.32,70.0,inf,Met,in range
+Florida,13,Lines with X per km in range,13,500.0,94.85,70.0,inf,Met,in range
+Florida,14a,Lines with X/R in range,14,138.0,77.71,70.0,inf,Met,in range
+Florida,14b,Lines with MVA limit in range,14,138.0,80.57,70.0,inf,Met,in range
+Florida,14a,Lines with X/R in range,14,230.0,79.19,70.0,inf,Met,in range
+Florida,14b,Lines with MVA limit in range,14,230.0,88.93,70.0,inf,Met,in range
+Florida,14a,Lines with X/R in range,14,500.0,94.9,70.0,inf,Not Met,in range
+Florida,14b,Lines with MVA limit in range,14,500.0,32.65,70.0,inf,Not Met,below
+Florida,15,Lines per substation,15,69.0,,,,Not Applicable,
+Florida,15,Lines per substation,15,138.0,1.18,1.1,1.4,Met,in range
+Florida,15,Lines per substation,15,230.0,1.19,1.1,1.4,Met,in range
+Florida,15,Lines per substation,15,500.0,1.18,1.1,1.4,Met,in range
+Florida,16,Lines on the MST,16,69.0,50.82,45.0,55.0,Met,in range
+Florida,16,Lines on the MST,16,138.0,60.3,45.0,55.0,Not Met,above
+Florida,16,Lines on the MST,16,230.0,68.79,45.0,55.0,Not Met,above
+Florida,16,Lines on the MST,16,500.0,62.24,45.0,55.0,Not Met,above
+Florida,17a,Lines to 1st Delaunay neighbors,17,69.0,76.91,65.0,80.0,Met,in range
+Florida,17b,Lines to 2nd Delaunay neighbors,17,69.0,11.44,15.0,25.0,Not Met,below
+Florida,17c,Lines to 3rd+ Delaunay neighbors,17,69.0,11.64,3.0,10.0,Not Met,above
+Florida,17a,Lines to 1st Delaunay neighbors,17,138.0,83.67,65.0,80.0,Not Met,above
+Florida,17b,Lines to 2nd Delaunay neighbors,17,138.0,9.35,15.0,25.0,Not Met,below
+Florida,17c,Lines to 3rd+ Delaunay neighbors,17,138.0,6.98,3.0,10.0,Met,in range
+Florida,17a,Lines to 1st Delaunay neighbors,17,230.0,86.58,65.0,80.0,Not Met,above
+Florida,17b,Lines to 2nd Delaunay neighbors,17,230.0,9.4,15.0,25.0,Not Met,below
+Florida,17c,Lines to 3rd+ Delaunay neighbors,17,230.0,4.03,3.0,10.0,Met,in range
+Florida,17a,Lines to 1st Delaunay neighbors,17,500.0,86.73,65.0,80.0,Not Met,above
+Florida,17b,Lines to 2nd Delaunay neighbors,17,500.0,10.2,15.0,25.0,Not Met,below
+Florida,17c,Lines to 3rd+ Delaunay neighbors,17,500.0,3.06,3.0,10.0,Met,in range
+Florida,18,Line length / MST length,18,69.0,,,,Not Applicable,
+Florida,18,Line length / MST length,18,138.0,1.9,1.2,2.2,Met,in range
+Florida,18,Line length / MST length,18,230.0,1.69,1.2,2.2,Met,in range
+Florida,18,Line length / MST length,18,500.0,1.52,1.2,2.2,Met,in range
+Hawaii,1,Buses per substation,1,,1.1935483870967742,1.7,3.5,Not Met,below
+Hawaii,2a,Substations with a bus below 200 kV,2,,100.0,85.0,100.0,Not Met,in range
+Hawaii,2b,Substations with a bus at or above 201 kV,2,,0.0,7.0,25.0,Not Met,below
+Hawaii,3,Substations with load,3,,87.1,75.0,90.0,Met,in range
+Hawaii,4,Load per bus,4,,30.71,6.0,18.0,Not Met,above
+Hawaii,5,Generator capacity / load,5,,1.782,1.2,1.6,Not Met,above
+Hawaii,6,Substations with generators,6,,32.26,5.0,25.0,Not Met,above
+Hawaii,7a,Generators 25-200 MW,7,,60.0,40.0,inf,Not Met,in range
+Hawaii,7b,Generators > 200 MW,7,,0.0,5.0,20.0,Not Met,below
+Hawaii,8,Committed generators,8,,86.67,60.0,80.0,Not Met,above
+Hawaii,9,Dispatched generators,9,,71.79,50.0,inf,Met,in range
+Hawaii,10,Generators with Q/P in range,10,,0.0,70.0,inf,Not Met,below
+Hawaii,11,Transformers with X in range,11,69.0,,,,Not Met,
+Hawaii,11,Transformers with X in range,11,138.0,91.67,80.0,inf,Met,in range
+Hawaii,12,Transformer MVA and X/R (status only),12,69.0,,,,Not Met,
+Hawaii,12,Transformer MVA and X/R (status only),12,138.0,,,,Not Met,
+Hawaii,13,Lines with X per km in range,13,69.0,,,,Not Applicable,
+Hawaii,13,Lines with X per km in range,13,138.0,100.0,70.0,inf,Met,in range
+Hawaii,14a,Lines with X/R in range,14,138.0,100.0,70.0,inf,Met,in range
+Hawaii,14b,Lines with MVA limit in range,14,138.0,100.0,70.0,inf,Met,in range
+Hawaii,15,Lines per substation,15,,,,,Not Applicable,
+Hawaii,16,Lines on the MST,16,69.0,48.33,45.0,55.0,Met,in range
+Hawaii,16,Lines on the MST,16,138.0,58.82,45.0,55.0,Not Met,above
+Hawaii,17a,Lines to 1st Delaunay neighbors,17,69.0,78.33,65.0,80.0,Met,in range
+Hawaii,17b,Lines to 2nd Delaunay neighbors,17,69.0,21.67,15.0,25.0,Met,in range
+Hawaii,17c,Lines to 3rd+ Delaunay neighbors,17,69.0,0.0,3.0,10.0,Not Met,below
+Hawaii,17a,Lines to 1st Delaunay neighbors,17,138.0,100.0,65.0,80.0,Not Met,above
+Hawaii,17b,Lines to 2nd Delaunay neighbors,17,138.0,0.0,15.0,25.0,Not Met,below
+Hawaii,17c,Lines to 3rd+ Delaunay neighbors,17,138.0,0.0,3.0,10.0,Not Met,below
+Hawaii,18,Line length / MST length,18,,,,,Not Applicable,
+Illinois,1,Buses per substation,1,,1.8018018018018018,1.7,3.5,Met,in range
+Illinois,2a,Substations with a bus below 200 kV,2,,100.0,85.0,100.0,Met,in range
+Illinois,2b,Substations with a bus at or above 201 kV,2,,15.32,7.0,25.0,Met,in range
+Illinois,3,Substations with load,3,,90.09,75.0,90.0,Met,in range
+Illinois,4,Load per bus,4,,10.89,6.0,18.0,Met,in range
+Illinois,5,Generator capacity / load,5,,1.654,1.2,1.6,Not Met,above
+Illinois,6,Substations with generators,6,,15.32,5.0,25.0,Met,in range
+Illinois,7a,Generators 25-200 MW,7,,46.94,40.0,inf,Met,in range
+Illinois,7b,Generators > 200 MW,7,,6.12,5.0,20.0,Met,in range
+Illinois,8,Committed generators,8,,81.63,60.0,80.0,Not Met,above
+Illinois,9,Dispatched generators,9,,60.0,50.0,inf,Met,in range
+Illinois,10,Generators with Q/P in range,10,,85.71,70.0,inf,Met,in range
+Illinois,11,Transformers with X in range,11,115.0,94.12,80.0,inf,Met,in range
+Illinois,11,Transformers with X in range,11,230.0,96.88,80.0,inf,Met,in range
+Illinois,12,Transformer MVA and X/R (status only),12,115.0,,,,Met,
+Illinois,12,Transformer MVA and X/R (status only),12,230.0,,,,Met,
+Illinois,13,Lines with X per km in range,13,115.0,91.91,70.0,inf,Met,in range
+Illinois,13,Lines with X per km in range,13,230.0,71.43,70.0,inf,Met,in range
+Illinois,14a,Lines with X/R in range,14,115.0,100.0,70.0,inf,Met,in range
+Illinois,14b,Lines with MVA limit in range,14,115.0,100.0,70.0,inf,Met,in range
+Illinois,14a,Lines with X/R in range,14,230.0,100.0,70.0,inf,Met,in range
+Illinois,14b,Lines with MVA limit in range,14,230.0,100.0,70.0,inf,Met,in range
+Illinois,15,Lines per substation,15,115.0,1.23,1.1,1.4,Met,in range
+Illinois,15,Lines per substation,15,230.0,1.24,1.1,1.4,Met,in range
+Illinois,16,Lines on the MST,16,115.0,49.26,45.0,55.0,Met,in range
+Illinois,16,Lines on the MST,16,230.0,52.38,45.0,55.0,Met,in range
+Illinois,17a,Lines to 1st Delaunay neighbors,17,115.0,69.85,65.0,80.0,Met,in range
+Illinois,17b,Lines to 2nd Delaunay neighbors,17,115.0,25.0,15.0,25.0,Met,in range
+Illinois,17c,Lines to 3rd+ Delaunay neighbors,17,115.0,5.15,3.0,10.0,Met,in range
+Illinois,17a,Lines to 1st Delaunay neighbors,17,230.0,71.43,65.0,80.0,Met,in range
+Illinois,17b,Lines to 2nd Delaunay neighbors,17,230.0,23.81,15.0,25.0,Met,in range
+Illinois,17c,Lines to 3rd+ Delaunay neighbors,17,230.0,4.76,3.0,10.0,Met,in range
+Illinois,18,Line length / MST length,18,115.0,1.82,1.2,2.2,Met,in range
+Illinois,18,Line length / MST length,18,230.0,1.49,1.2,2.2,Met,in range
+Memphis,1,Buses per substation,1,,1.6802030456852792,1.7,3.5,Not Met,below
+Memphis,2a,Substations with a bus below 200 kV,2,,100.0,85.0,100.0,Not Met,in range
+Memphis,2b,Substations with a bus at or above 201 kV,2,,5.08,7.0,25.0,Not Met,below
+Memphis,3,Substations with load,3,,89.34,75.0,90.0,Met,in range
+Memphis,4,Load per bus,4,,11.27,6.0,18.0,Met,in range
+Memphis,5,Generator capacity / load,5,,1.755,1.2,1.6,Not Met,above
+Memphis,6,Substations with generators,6,,10.66,5.0,25.0,Met,in range
+Memphis,7a,Generators 25-200 MW,7,,63.83,40.0,inf,Met,in range
+Memphis,7b,Generators > 200 MW,7,,7.98,5.0,20.0,Met,in range
+Memphis,8,Committed generators,8,,97.34,60.0,80.0,Not Met,above
+Memphis,9,Dispatched generators,9,,40.96,50.0,inf,Not Met,below
+Memphis,10,Generators with Q/P in range,10,,70.21,70.0,inf,Met,in range
+Memphis,11,Transformers with X in range,11,69.0,80.0,80.0,inf,Met,in range
+Memphis,11,Transformers with X in range,11,138.0,62.34,80.0,inf,Not Met,below
+Memphis,11,Transformers with X in range,11,345.0,61.54,80.0,inf,Not Met,below
+Memphis,12,Transformer MVA and X/R (status only),12,69.0,,,,Not Met,
+Memphis,12,Transformer MVA and X/R (status only),12,138.0,,,,Not Met,
+Memphis,12,Transformer MVA and X/R (status only),12,345.0,,,,Not Met,
+Memphis,13,Lines with X per km in range,13,69.0,,,,Not Applicable,
+Memphis,13,Lines with X per km in range,13,138.0,97.79,70.0,inf,Met,in range
+Memphis,13,Lines with X per km in range,13,345.0,87.8,70.0,inf,Met,in range
+Memphis,14a,Lines with X/R in range,14,138.0,100.0,70.0,inf,Met,in range
+Memphis,14b,Lines with MVA limit in range,14,138.0,100.0,70.0,inf,Met,in range
+Memphis,14a,Lines with X/R in range,14,345.0,100.0,70.0,inf,Met,in range
+Memphis,14b,Lines with MVA limit in range,14,345.0,100.0,70.0,inf,Met,in range
+Memphis,15,Lines per substation,15,69.0,,,,Not Applicable,
+Memphis,15,Lines per substation,15,138.0,1.23,1.1,1.4,Met,in range
+Memphis,15,Lines per substation,15,345.0,1.37,1.1,1.4,Met,in range
+Memphis,16,Lines on the MST,16,69.0,61.1,45.0,55.0,Not Met,above
+Memphis,16,Lines on the MST,16,138.0,52.21,45.0,55.0,Met,in range
+Memphis,16,Lines on the MST,16,345.0,51.22,45.0,55.0,Met,in range
+Memphis,17a,Lines to 1st Delaunay neighbors,17,69.0,83.88,65.0,80.0,Not Met,above
+Memphis,17b,Lines to 2nd Delaunay neighbors,17,69.0,11.03,15.0,25.0,Not Met,below
+Memphis,17c,Lines to 3rd+ Delaunay neighbors,17,69.0,5.09,3.0,10.0,Met,in range
+Memphis,17a,Lines to 1st Delaunay neighbors,17,138.0,76.11,65.0,80.0,Met,in range
+Memphis,17b,Lines to 2nd Delaunay neighbors,17,138.0,13.27,15.0,25.0,Not Met,below
+Memphis,17c,Lines to 3rd+ Delaunay neighbors,17,138.0,10.62,3.0,10.0,Not Met,above
+Memphis,17a,Lines to 1st Delaunay neighbors,17,345.0,82.93,65.0,80.0,Not Met,above
+Memphis,17b,Lines to 2nd Delaunay neighbors,17,345.0,14.63,15.0,25.0,Not Met,below
+Memphis,17c,Lines to 3rd+ Delaunay neighbors,17,345.0,2.44,3.0,10.0,Not Met,below
+Memphis,18,Line length / MST length,18,69.0,,,,Not Applicable,
+Memphis,18,Line length / MST length,18,138.0,1.9,1.2,2.2,Met,in range
+Memphis,18,Line length / MST length,18,345.0,1.71,1.2,2.2,Met,in range
+Midwest,1,Buses per substation,1,,1.680503234060701,1.7,3.5,Not Met,below
+Midwest,2a,Substations with a bus below 200 kV,2,,100.0,85.0,100.0,Met,in range
+Midwest,2b,Substations with a bus at or above 201 kV,2,,11.5,7.0,25.0,Met,in range
+Midwest,3,Substations with load,3,,83.08,75.0,90.0,Met,in range
+Midwest,4,Load per bus,4,,4.39,6.0,18.0,Not Met,below
+Midwest,5,Generator capacity / load,5,,3.099,1.2,1.6,Not Met,above
+Midwest,6,Substations with generators,6,,16.9,5.0,25.0,Met,in range
+Midwest,7a,Generators 25-200 MW,7,,23.67,40.0,inf,Not Met,below
+Midwest,7b,Generators > 200 MW,7,,5.75,5.0,20.0,Not Met,in range
+Midwest,8,Committed generators,8,,89.99,60.0,80.0,Not Met,above
+Midwest,9,Dispatched generators,9,,1.26,50.0,inf,Not Met,below
+Midwest,10,Generators with Q/P in range,10,,73.76,70.0,inf,Met,in range
+Midwest,11,Transformers with X in range,11,69.0,90.73,80.0,inf,Met,in range
+Midwest,11,Transformers with X in range,11,115.0,84.53,80.0,inf,Met,in range
+Midwest,11,Transformers with X in range,11,138.0,87.45,80.0,inf,Met,in range
+Midwest,11,Transformers with X in range,11,161.0,91.27,80.0,inf,Met,in range
+Midwest,11,Transformers with X in range,11,230.0,90.27,80.0,inf,Met,in range
+Midwest,11,Transformers with X in range,11,345.0,95.09,80.0,inf,Met,in range
+Midwest,11,Transformers with X in range,11,500.0,93.85,80.0,inf,Met,in range
+Midwest,12,Transformer MVA and X/R (status only),12,69.0,,,,Not Met,
+Midwest,12,Transformer MVA and X/R (status only),12,115.0,,,,Not Met,
+Midwest,12,Transformer MVA and X/R (status only),12,138.0,,,,Not Met,
+Midwest,12,Transformer MVA and X/R (status only),12,161.0,,,,Not Met,
+Midwest,12,Transformer MVA and X/R (status only),12,230.0,,,,Met,
+Midwest,12,Transformer MVA and X/R (status only),12,345.0,,,,Met,
+Midwest,12,Transformer MVA and X/R (status only),12,500.0,,,,Met,
+Midwest,13,Lines with X per km in range,13,69.0,,,,Not Applicable,
+Midwest,13,Lines with X per km in range,13,115.0,96.75,70.0,inf,Met,in range
+Midwest,13,Lines with X per km in range,13,138.0,99.87,70.0,inf,Met,in range
+Midwest,13,Lines with X per km in range,13,161.0,99.07,70.0,inf,Met,in range
+Midwest,13,Lines with X per km in range,13,230.0,97.55,70.0,inf,Met,in range
+Midwest,13,Lines with X per km in range,13,345.0,96.12,70.0,inf,Met,in range
+Midwest,13,Lines with X per km in range,13,500.0,99.45,70.0,inf,Met,in range
+Midwest,14a,Lines with X/R in range,14,115.0,99.84,70.0,inf,Met,in range
+Midwest,14b,Lines with MVA limit in range,14,115.0,96.88,70.0,inf,Met,in range
+Midwest,14a,Lines with X/R in range,14,138.0,99.83,70.0,inf,Met,in range
+Midwest,14b,Lines with MVA limit in range,14,138.0,89.21,70.0,inf,Met,in range
+Midwest,14a,Lines with X/R in range,14,161.0,99.91,70.0,inf,Met,in range
+Midwest,14b,Lines with MVA limit in range,14,161.0,97.61,70.0,inf,Met,in range
+Midwest,14a,Lines with X/R in range,14,230.0,99.88,70.0,inf,Met,in range
+Midwest,14b,Lines with MVA limit in range,14,230.0,96.21,70.0,inf,Met,in range
+Midwest,14a,Lines with X/R in range,14,345.0,99.94,70.0,inf,Met,in range
+Midwest,14b,Lines with MVA limit in range,14,345.0,91.61,70.0,inf,Met,in range
+Midwest,14a,Lines with X/R in range,14,500.0,100.0,70.0,inf,Met,in range
+Midwest,14b,Lines with MVA limit in range,14,500.0,100.0,70.0,inf,Met,in range
+Midwest,15,Lines per substation,15,69.0,,,,Not Applicable,
+Midwest,15,Lines per substation,15,115.0,1.39,1.1,1.4,Met,in range
+Midwest,15,Lines per substation,15,138.0,1.32,1.1,1.4,Met,in range
+Midwest,15,Lines per substation,15,161.0,1.38,1.1,1.4,Met,in range
+Midwest,15,Lines per substation,15,230.0,1.37,1.1,1.4,Met,in range
+Midwest,15,Lines per substation,15,345.0,1.38,1.1,1.4,Met,in range
+Midwest,15,Lines per substation,15,500.0,2.03,1.1,1.4,Not Met,above
+Midwest,16,Lines on the MST,16,69.0,73.08,45.0,55.0,Not Met,above
+Midwest,16,Lines on the MST,16,115.0,72.47,45.0,55.0,Not Met,above
+Midwest,16,Lines on the MST,16,138.0,76.64,45.0,55.0,Not Met,above
+Midwest,16,Lines on the MST,16,161.0,73.87,45.0,55.0,Not Met,above
+Midwest,16,Lines on the MST,16,230.0,72.34,45.0,55.0,Not Met,above
+Midwest,16,Lines on the MST,16,345.0,73.58,45.0,55.0,Not Met,above
+Midwest,16,Lines on the MST,16,500.0,74.59,45.0,55.0,Not Met,above
+Midwest,17a,Lines to 1st Delaunay neighbors,17,69.0,91.82,65.0,80.0,Not Met,above
+Midwest,17b,Lines to 2nd Delaunay neighbors,17,69.0,1.63,15.0,25.0,Not Met,below
+Midwest,17c,Lines to 3rd+ Delaunay neighbors,17,69.0,6.55,3.0,10.0,Met,in range
+Midwest,17a,Lines to 1st Delaunay neighbors,17,115.0,89.02,65.0,80.0,Not Met,above
+Midwest,17b,Lines to 2nd Delaunay neighbors,17,115.0,1.64,15.0,25.0,Not Met,below
+Midwest,17c,Lines to 3rd+ Delaunay neighbors,17,115.0,9.34,3.0,10.0,Met,in range
+Midwest,17a,Lines to 1st Delaunay neighbors,17,138.0,97.75,65.0,80.0,Not Met,above
+Midwest,17b,Lines to 2nd Delaunay neighbors,17,138.0,1.42,15.0,25.0,Not Met,below
+Midwest,17c,Lines to 3rd+ Delaunay neighbors,17,138.0,0.84,3.0,10.0,Not Met,below
+Midwest,17a,Lines to 1st Delaunay neighbors,17,161.0,92.53,65.0,80.0,Not Met,above
+Midwest,17b,Lines to 2nd Delaunay neighbors,17,161.0,1.48,15.0,25.0,Not Met,below
+Midwest,17c,Lines to 3rd+ Delaunay neighbors,17,161.0,5.99,3.0,10.0,Met,in range
+Midwest,17a,Lines to 1st Delaunay neighbors,17,230.0,97.43,65.0,80.0,Not Met,above
+Midwest,17b,Lines to 2nd Delaunay neighbors,17,230.0,1.84,15.0,25.0,Not Met,below
+Midwest,17c,Lines to 3rd+ Delaunay neighbors,17,230.0,0.73,3.0,10.0,Not Met,below
+Midwest,17a,Lines to 1st Delaunay neighbors,17,345.0,97.56,65.0,80.0,Not Met,above
+Midwest,17b,Lines to 2nd Delaunay neighbors,17,345.0,1.82,15.0,25.0,Not Met,below
+Midwest,17c,Lines to 3rd+ Delaunay neighbors,17,345.0,0.63,3.0,10.0,Not Met,below
+Midwest,17a,Lines to 1st Delaunay neighbors,17,500.0,97.79,65.0,80.0,Not Met,above
+Midwest,17b,Lines to 2nd Delaunay neighbors,17,500.0,1.1,15.0,25.0,Not Met,below
+Midwest,17c,Lines to 3rd+ Delaunay neighbors,17,500.0,1.1,3.0,10.0,Not Met,below
+Midwest,18,Line length / MST length,18,69.0,,,,Not Applicable,
+Midwest,18,Line length / MST length,18,115.0,1.78,1.2,2.2,Met,in range
+Midwest,18,Line length / MST length,18,138.0,1.59,1.2,2.2,Met,in range
+Midwest,18,Line length / MST length,18,161.0,1.84,1.2,2.2,Met,in range
+Midwest,18,Line length / MST length,18,230.0,1.73,1.2,2.2,Met,in range
+Midwest,18,Line length / MST length,18,345.0,1.83,1.2,2.2,Met,in range
+Midwest,18,Line length / MST length,18,500.0,2.74,1.2,2.2,Not Met,above
+Northeastern,1,Buses per substation,1,,2.7000756021168595,1.7,3.5,Met,in range
+Northeastern,2a,Substations with a bus below 200 kV,2,,99.56,85.0,100.0,Met,in range
+Northeastern,2b,Substations with a bus at or above 201 kV,2,,12.91,7.0,25.0,Met,in range
+Northeastern,3,Substations with load,3,,84.97,75.0,90.0,Met,in range
+Northeastern,4,Load per bus,4,,9.38,6.0,18.0,Met,in range
+Northeastern,5,Generator capacity / load,5,,1.297,1.2,1.6,Met,in range
+Northeastern,6,Substations with generators,6,,17.62,5.0,25.0,Met,in range
+Northeastern,7a,Generators 25-200 MW,7,,24.68,40.0,inf,Not Met,below
+Northeastern,7b,Generators > 200 MW,7,,9.27,5.0,20.0,Not Met,in range
+Northeastern,8,Committed generators,8,,78.18,60.0,80.0,Met,in range
+Northeastern,9,Dispatched generators,9,,96.77,50.0,inf,Met,in range
+Northeastern,10,Generators with Q/P in range,10,,58.11,70.0,inf,Not Met,below
+Northeastern,11,Transformers with X in range,11,69.0,63.01,80.0,inf,Not Met,below
+Northeastern,11,Transformers with X in range,11,100.0,66.05,80.0,inf,Not Met,below
+Northeastern,11,Transformers with X in range,11,115.0,62.5,80.0,inf,Not Met,below
+Northeastern,11,Transformers with X in range,11,138.0,85.11,80.0,inf,Met,in range
+Northeastern,11,Transformers with X in range,11,161.0,75.98,80.0,inf,Not Met,below
+Northeastern,11,Transformers with X in range,11,230.0,86.1,80.0,inf,Met,in range
+Northeastern,11,Transformers with X in range,11,345.0,94.69,80.0,inf,Met,in range
+Northeastern,11,Transformers with X in range,11,500.0,92.38,80.0,inf,Met,in range
+Northeastern,11,Transformers with X in range,11,765.0,96.2,80.0,inf,Met,in range
+Northeastern,12,Transformer MVA and X/R (status only),12,69.0,,,,Met,
+Northeastern,12,Transformer MVA and X/R (status only),12,115.0,,,,Not Met,
+Northeastern,12,Transformer MVA and X/R (status only),12,138.0,,,,Not Met,
+Northeastern,12,Transformer MVA and X/R (status only),12,161.0,,,,Not Met,
+Northeastern,12,Transformer MVA and X/R (status only),12,230.0,,,,Not Met,
+Northeastern,12,Transformer MVA and X/R (status only),12,345.0,,,,Met,
+Northeastern,12,Transformer MVA and X/R (status only),12,500.0,,,,Met,
+Northeastern,13,Lines with X per km in range,13,69.0,,,,Not Applicable,
+Northeastern,13,Lines with X per km in range,13,100.0,,,,Not Applicable,
+Northeastern,13,Lines with X per km in range,13,115.0,97.85,70.0,inf,Met,in range
+Northeastern,13,Lines with X per km in range,13,138.0,99.26,70.0,inf,Met,in range
+Northeastern,13,Lines with X per km in range,13,161.0,97.07,70.0,inf,Met,in range
+Northeastern,13,Lines with X per km in range,13,230.0,97.67,70.0,inf,Met,in range
+Northeastern,13,Lines with X per km in range,13,345.0,99.34,70.0,inf,Met,in range
+Northeastern,13,Lines with X per km in range,13,500.0,94.34,70.0,inf,Met,in range
+Northeastern,13,Lines with X per km in range,13,765.0,,,,Not Applicable,
+Northeastern,14a,Lines with X/R in range,14,115.0,99.88,70.0,inf,Met,in range
+Northeastern,14b,Lines with MVA limit in range,14,115.0,99.75,70.0,inf,Met,in range
+Northeastern,14a,Lines with X/R in range,14,138.0,99.87,70.0,inf,Met,in range
+Northeastern,14b,Lines with MVA limit in range,14,138.0,98.39,70.0,inf,Met,in range
+Northeastern,14a,Lines with X/R in range,14,161.0,99.54,70.0,inf,Met,in range
+Northeastern,14b,Lines with MVA limit in range,14,161.0,99.18,70.0,inf,Met,in range
+Northeastern,14a,Lines with X/R in range,14,230.0,99.74,70.0,inf,Met,in range
+Northeastern,14b,Lines with MVA limit in range,14,230.0,98.44,70.0,inf,Met,in range
+Northeastern,14a,Lines with X/R in range,14,345.0,100.0,70.0,inf,Met,in range
+Northeastern,14b,Lines with MVA limit in range,14,345.0,96.28,70.0,inf,Met,in range
+Northeastern,14a,Lines with X/R in range,14,500.0,100.0,70.0,inf,Met,in range
+Northeastern,14b,Lines with MVA limit in range,14,500.0,98.94,70.0,inf,Met,in range
+Northeastern,15,Lines per substation,15,69.0,,,,Not Applicable,
+Northeastern,15,Lines per substation,15,100.0,,,,Not Applicable,
+Northeastern,15,Lines per substation,15,115.0,1.23,1.1,1.4,Met,in range
+Northeastern,15,Lines per substation,15,138.0,1.57,1.1,1.4,Not Met,above
+Northeastern,15,Lines per substation,15,161.0,1.2,1.1,1.4,Met,in range
+Northeastern,15,Lines per substation,15,230.0,1.18,1.1,1.4,Met,in range
+Northeastern,15,Lines per substation,15,345.0,1.61,1.1,1.4,Not Met,above
+Northeastern,15,Lines per substation,15,500.0,1.25,1.1,1.4,Met,in range
+Northeastern,15,Lines per substation,15,765.0,1.19,1.1,1.4,Met,in range
+Northeastern,16,Lines on the MST,16,69.0,53.99,45.0,55.0,Met,in range
+Northeastern,16,Lines on the MST,16,100.0,55.31,45.0,55.0,Not Met,above
+Northeastern,16,Lines on the MST,16,115.0,54.34,45.0,55.0,Met,in range
+Northeastern,16,Lines on the MST,16,138.0,51.96,45.0,55.0,Met,in range
+Northeastern,16,Lines on the MST,16,161.0,50.44,45.0,55.0,Met,in range
+Northeastern,16,Lines on the MST,16,230.0,52.27,45.0,55.0,Met,in range
+Northeastern,16,Lines on the MST,16,345.0,51.64,45.0,55.0,Met,in range
+Northeastern,16,Lines on the MST,16,500.0,53.45,45.0,55.0,Met,in range
+Northeastern,16,Lines on the MST,16,765.0,53.53,45.0,55.0,Met,in range
+Northeastern,17a,Lines to 1st Delaunay neighbors,17,69.0,79.66,65.0,80.0,Met,in range
+Northeastern,17b,Lines to 2nd Delaunay neighbors,17,69.0,15.61,15.0,25.0,Met,in range
+Northeastern,17c,Lines to 3rd+ Delaunay neighbors,17,69.0,4.73,3.0,10.0,Met,in range
+Northeastern,17a,Lines to 1st Delaunay neighbors,17,100.0,81.71,65.0,80.0,Not Met,above
+Northeastern,17b,Lines to 2nd Delaunay neighbors,17,100.0,15.11,15.0,25.0,Met,in range
+Northeastern,17c,Lines to 3rd+ Delaunay neighbors,17,100.0,3.18,3.0,10.0,Met,in range
+Northeastern,17a,Lines to 1st Delaunay neighbors,17,115.0,79.64,65.0,80.0,Met,in range
+Northeastern,17b,Lines to 2nd Delaunay neighbors,17,115.0,16.18,15.0,25.0,Met,in range
+Northeastern,17c,Lines to 3rd+ Delaunay neighbors,17,115.0,4.17,3.0,10.0,Met,in range
+Northeastern,17a,Lines to 1st Delaunay neighbors,17,138.0,78.92,65.0,80.0,Met,in range
+Northeastern,17b,Lines to 2nd Delaunay neighbors,17,138.0,17.07,15.0,25.0,Met,in range
+Northeastern,17c,Lines to 3rd+ Delaunay neighbors,17,138.0,4.01,3.0,10.0,Met,in range
+Northeastern,17a,Lines to 1st Delaunay neighbors,17,161.0,76.0,65.0,80.0,Met,in range
+Northeastern,17b,Lines to 2nd Delaunay neighbors,17,161.0,19.84,15.0,25.0,Met,in range
+Northeastern,17c,Lines to 3rd+ Delaunay neighbors,17,161.0,4.17,3.0,10.0,Met,in range
+Northeastern,17a,Lines to 1st Delaunay neighbors,17,230.0,79.38,65.0,80.0,Met,in range
+Northeastern,17b,Lines to 2nd Delaunay neighbors,17,230.0,17.12,15.0,25.0,Met,in range
+Northeastern,17c,Lines to 3rd+ Delaunay neighbors,17,230.0,3.5,3.0,10.0,Met,in range
+Northeastern,17a,Lines to 1st Delaunay neighbors,17,345.0,80.53,65.0,80.0,Not Met,above
+Northeastern,17b,Lines to 2nd Delaunay neighbors,17,345.0,16.19,15.0,25.0,Met,in range
+Northeastern,17c,Lines to 3rd+ Delaunay neighbors,17,345.0,3.28,3.0,10.0,Met,in range
+Northeastern,17a,Lines to 1st Delaunay neighbors,17,500.0,81.06,65.0,80.0,Not Met,above
+Northeastern,17b,Lines to 2nd Delaunay neighbors,17,500.0,15.75,15.0,25.0,Met,in range
+Northeastern,17c,Lines to 3rd+ Delaunay neighbors,17,500.0,3.19,3.0,10.0,Met,in range
+Northeastern,17a,Lines to 1st Delaunay neighbors,17,765.0,80.59,65.0,80.0,Not Met,above
+Northeastern,17b,Lines to 2nd Delaunay neighbors,17,765.0,15.88,15.0,25.0,Met,in range
+Northeastern,17c,Lines to 3rd+ Delaunay neighbors,17,765.0,3.53,3.0,10.0,Met,in range
+Northeastern,18,Line length / MST length,18,69.0,,,,Not Applicable,
+Northeastern,18,Line length / MST length,18,100.0,1.54,1.2,2.2,Met,in range
+Northeastern,18,Line length / MST length,18,115.0,1.64,1.2,2.2,Met,in range
+Northeastern,18,Line length / MST length,18,138.0,2.12,1.2,2.2,Met,in range
+Northeastern,18,Line length / MST length,18,161.0,1.52,1.2,2.2,Met,in range
+Northeastern,18,Line length / MST length,18,230.0,1.52,1.2,2.2,Met,in range
+Northeastern,18,Line length / MST length,18,345.0,2.17,1.2,2.2,Met,in range
+Northeastern,18,Line length / MST length,18,500.0,1.63,1.2,2.2,Met,in range
+Northeastern,18,Line length / MST length,18,765.0,1.38,1.2,2.2,Met,in range
+South Carolina,1,Buses per substation,1,,2.4038461538461537,1.7,3.5,Met,in range
+South Carolina,2a,Substations with a bus below 200 kV,2,,100.0,85.0,100.0,Met,in range
+South Carolina,2b,Substations with a bus at or above 201 kV,2,,14.9,7.0,25.0,Met,in range
+South Carolina,3,Substations with load,3,,89.9,75.0,90.0,Met,in range
+South Carolina,4,Load per bus,4,,10.0,6.0,18.0,Met,in range
+South Carolina,5,Generator capacity / load,5,,1.705,1.2,1.6,Not Met,above
+South Carolina,6,Substations with generators,6,,14.9,5.0,25.0,Met,in range
+South Carolina,7a,Generators 25-200 MW,7,,36.67,40.0,inf,Not Met,below
+South Carolina,7b,Generators > 200 MW,7,,11.11,5.0,20.0,Not Met,in range
+South Carolina,8,Committed generators,8,,66.67,60.0,80.0,Met,in range
+South Carolina,9,Dispatched generators,9,,81.67,50.0,inf,Met,in range
+South Carolina,10,Generators with Q/P in range,10,,50.0,70.0,inf,Not Met,below
+South Carolina,11,Transformers with X in range,11,138.0,87.18,80.0,inf,Met,in range
+South Carolina,11,Transformers with X in range,11,345.0,98.91,80.0,inf,Met,in range
+South Carolina,12,Transformer MVA and X/R (status only),12,138.0,,,,Met,
+South Carolina,12,Transformer MVA and X/R (status only),12,345.0,,,,Met,
+South Carolina,13,Lines with X per km in range,13,138.0,100.0,70.0,inf,Met,in range
+South Carolina,13,Lines with X per km in range,13,345.0,100.0,70.0,inf,Met,in range
+South Carolina,14a,Lines with X/R in range,14,138.0,0.0,70.0,inf,Not Met,below
+South Carolina,14b,Lines with MVA limit in range,14,138.0,96.51,70.0,inf,Not Met,in range
+South Carolina,14a,Lines with X/R in range,14,345.0,100.0,70.0,inf,Met,in range
+South Carolina,14b,Lines with MVA limit in range,14,345.0,100.0,70.0,inf,Met,in range
+South Carolina,15,Lines per substation,15,138.0,1.24,1.1,1.4,Met,in range
+South Carolina,15,Lines per substation,15,345.0,1.26,1.1,1.4,Met,in range
+South Carolina,16,Lines on the MST,16,138.0,48.45,45.0,55.0,Met,in range
+South Carolina,16,Lines on the MST,16,345.0,48.72,45.0,55.0,Met,in range
+South Carolina,17a,Lines to 1st Delaunay neighbors,17,138.0,70.54,65.0,80.0,Met,in range
+South Carolina,17b,Lines to 2nd Delaunay neighbors,17,138.0,24.42,15.0,25.0,Met,in range
+South Carolina,17c,Lines to 3rd+ Delaunay neighbors,17,138.0,5.04,3.0,10.0,Met,in range
+South Carolina,17a,Lines to 1st Delaunay neighbors,17,345.0,69.23,65.0,80.0,Met,in range
+South Carolina,17b,Lines to 2nd Delaunay neighbors,17,345.0,25.64,15.0,25.0,Not Met,above
+South Carolina,17c,Lines to 3rd+ Delaunay neighbors,17,345.0,5.13,3.0,10.0,Met,in range
+South Carolina,18,Line length / MST length,18,138.0,1.87,1.2,2.2,Met,in range
+South Carolina,18,Line length / MST length,18,345.0,1.76,1.2,2.2,Met,in range
+Synthetic USA,1,Buses per substation,1,,1.9994148054228031,1.7,3.5,Met,in range
+Synthetic USA,2a,Substations with a bus below 200 kV,2,,98.93,85.0,100.0,Met,in range
+Synthetic USA,2b,Substations with a bus at or above 201 kV,2,,9.79,7.0,25.0,Met,in range
+Synthetic USA,3,Substations with load,3,,90.27,75.0,90.0,Met,in range
+Synthetic USA,4,Load per bus,4,,9.91,6.0,18.0,Met,in range
+Synthetic USA,5,Generator capacity / load,5,,1.384,1.2,1.6,Met,in range
+Synthetic USA,6,Substations with generators,6,,11.19,5.0,25.0,Met,in range
+Synthetic USA,7a,Generators 25-200 MW,7,,34.38,40.0,inf,Not Met,below
+Synthetic USA,7b,Generators > 200 MW,7,,12.46,5.0,20.0,Not Met,in range
+Synthetic USA,8,Committed generators,8,,78.05,60.0,80.0,Met,in range
+Synthetic USA,9,Dispatched generators,9,,89.86,50.0,inf,Met,in range
+Synthetic USA,10,Generators with Q/P in range,10,,62.68,70.0,inf,Not Met,below
+Synthetic USA,11,Transformers with X in range,11,69.0,41.74,80.0,inf,Not Met,below
+Synthetic USA,11,Transformers with X in range,11,100.0,61.19,80.0,inf,Not Met,below
+Synthetic USA,11,Transformers with X in range,11,115.0,56.59,80.0,inf,Not Met,below
+Synthetic USA,11,Transformers with X in range,11,138.0,70.82,80.0,inf,Not Met,below
+Synthetic USA,11,Transformers with X in range,11,161.0,77.79,80.0,inf,Not Met,below
+Synthetic USA,11,Transformers with X in range,11,230.0,84.95,80.0,inf,Met,in range
+Synthetic USA,11,Transformers with X in range,11,345.0,89.16,80.0,inf,Met,in range
+Synthetic USA,11,Transformers with X in range,11,500.0,93.24,80.0,inf,Met,in range
+Synthetic USA,11,Transformers with X in range,11,765.0,95.81,80.0,inf,Met,in range
+Synthetic USA,12,Transformer MVA and X/R (status only),12,69.0,,,,Not Met,
+Synthetic USA,12,Transformer MVA and X/R (status only),12,115.0,,,,Not Met,
+Synthetic USA,12,Transformer MVA and X/R (status only),12,138.0,,,,Not Met,
+Synthetic USA,12,Transformer MVA and X/R (status only),12,161.0,,,,Not Met,
+Synthetic USA,12,Transformer MVA and X/R (status only),12,230.0,,,,Not Met,
+Synthetic USA,12,Transformer MVA and X/R (status only),12,345.0,,,,Met,
+Synthetic USA,12,Transformer MVA and X/R (status only),12,500.0,,,,Met,
+Synthetic USA,13,Lines with X per km in range,13,69.0,,,,Not Applicable,
+Synthetic USA,13,Lines with X per km in range,13,100.0,,,,Not Applicable,
+Synthetic USA,13,Lines with X per km in range,13,115.0,97.97,70.0,inf,Met,in range
+Synthetic USA,13,Lines with X per km in range,13,138.0,98.52,70.0,inf,Met,in range
+Synthetic USA,13,Lines with X per km in range,13,161.0,98.82,70.0,inf,Met,in range
+Synthetic USA,13,Lines with X per km in range,13,230.0,97.5,70.0,inf,Met,in range
+Synthetic USA,13,Lines with X per km in range,13,345.0,95.75,70.0,inf,Met,in range
+Synthetic USA,13,Lines with X per km in range,13,500.0,95.7,70.0,inf,Met,in range
+Synthetic USA,13,Lines with X per km in range,13,765.0,,,,Not Applicable,
+Synthetic USA,14a,Lines with X/R in range,14,115.0,98.13,70.0,inf,Met,in range
+Synthetic USA,14b,Lines with MVA limit in range,14,115.0,99.41,70.0,inf,Met,in range
+Synthetic USA,14a,Lines with X/R in range,14,138.0,99.88,70.0,inf,Met,in range
+Synthetic USA,14b,Lines with MVA limit in range,14,138.0,99.74,70.0,inf,Met,in range
+Synthetic USA,14a,Lines with X/R in range,14,161.0,99.92,70.0,inf,Met,in range
+Synthetic USA,14b,Lines with MVA limit in range,14,161.0,99.76,70.0,inf,Met,in range
+Synthetic USA,14a,Lines with X/R in range,14,230.0,99.9,70.0,inf,Met,in range
+Synthetic USA,14b,Lines with MVA limit in range,14,230.0,99.35,70.0,inf,Met,in range
+Synthetic USA,14a,Lines with X/R in range,14,345.0,99.65,70.0,inf,Met,in range
+Synthetic USA,14b,Lines with MVA limit in range,14,345.0,99.26,70.0,inf,Met,in range
+Synthetic USA,14a,Lines with X/R in range,14,500.0,99.65,70.0,inf,Met,in range
+Synthetic USA,14b,Lines with MVA limit in range,14,500.0,99.44,70.0,inf,Met,in range
+Synthetic USA,15,Lines per substation,15,69.0,,,,Not Applicable,
+Synthetic USA,15,Lines per substation,15,100.0,,,,Not Applicable,
+Synthetic USA,15,Lines per substation,15,115.0,1.28,1.1,1.4,Met,in range
+Synthetic USA,15,Lines per substation,15,138.0,1.27,1.1,1.4,Met,in range
+Synthetic USA,15,Lines per substation,15,161.0,1.21,1.1,1.4,Met,in range
+Synthetic USA,15,Lines per substation,15,230.0,1.22,1.1,1.4,Met,in range
+Synthetic USA,15,Lines per substation,15,345.0,1.28,1.1,1.4,Met,in range
+Synthetic USA,15,Lines per substation,15,500.0,1.18,1.1,1.4,Met,in range
+Synthetic USA,15,Lines per substation,15,765.0,1.21,1.1,1.4,Met,in range
+Synthetic USA,16,Lines on the MST,16,69.0,54.85,45.0,55.0,Met,in range
+Synthetic USA,16,Lines on the MST,16,100.0,55.58,45.0,55.0,Not Met,above
+Synthetic USA,16,Lines on the MST,16,115.0,50.56,45.0,55.0,Met,in range
+Synthetic USA,16,Lines on the MST,16,138.0,47.85,45.0,55.0,Met,in range
+Synthetic USA,16,Lines on the MST,16,161.0,52.32,45.0,55.0,Met,in range
+Synthetic USA,16,Lines on the MST,16,230.0,51.67,45.0,55.0,Met,in range
+Synthetic USA,16,Lines on the MST,16,345.0,52.1,45.0,55.0,Met,in range
+Synthetic USA,16,Lines on the MST,16,500.0,53.9,45.0,55.0,Met,in range
+Synthetic USA,16,Lines on the MST,16,765.0,53.65,45.0,55.0,Met,in range
+Synthetic USA,17a,Lines to 1st Delaunay neighbors,17,69.0,81.77,65.0,80.0,Not Met,above
+Synthetic USA,17b,Lines to 2nd Delaunay neighbors,17,69.0,15.04,15.0,25.0,Met,in range
+Synthetic USA,17c,Lines to 3rd+ Delaunay neighbors,17,69.0,3.19,3.0,10.0,Met,in range
+Synthetic USA,17a,Lines to 1st Delaunay neighbors,17,100.0,82.1,65.0,80.0,Not Met,above
+Synthetic USA,17b,Lines to 2nd Delaunay neighbors,17,100.0,14.79,15.0,25.0,Not Met,below
+Synthetic USA,17c,Lines to 3rd+ Delaunay neighbors,17,100.0,3.1,3.0,10.0,Met,in range
+Synthetic USA,17a,Lines to 1st Delaunay neighbors,17,115.0,70.99,65.0,80.0,Met,in range
+Synthetic USA,17b,Lines to 2nd Delaunay neighbors,17,115.0,14.08,15.0,25.0,Not Met,below
+Synthetic USA,17c,Lines to 3rd+ Delaunay neighbors,17,115.0,14.94,3.0,10.0,Not Met,above
+Synthetic USA,17a,Lines to 1st Delaunay neighbors,17,138.0,64.59,65.0,80.0,Not Met,below
+Synthetic USA,17b,Lines to 2nd Delaunay neighbors,17,138.0,13.01,15.0,25.0,Not Met,below
+Synthetic USA,17c,Lines to 3rd+ Delaunay neighbors,17,138.0,22.4,3.0,10.0,Not Met,above
+Synthetic USA,17a,Lines to 1st Delaunay neighbors,17,161.0,75.39,65.0,80.0,Met,in range
+Synthetic USA,17b,Lines to 2nd Delaunay neighbors,17,161.0,14.87,15.0,25.0,Not Met,below
+Synthetic USA,17c,Lines to 3rd+ Delaunay neighbors,17,161.0,9.74,3.0,10.0,Met,in range
+Synthetic USA,17a,Lines to 1st Delaunay neighbors,17,230.0,79.32,65.0,80.0,Met,in range
+Synthetic USA,17b,Lines to 2nd Delaunay neighbors,17,230.0,16.49,15.0,25.0,Met,in range
+Synthetic USA,17c,Lines to 3rd+ Delaunay neighbors,17,230.0,4.19,3.0,10.0,Met,in range
+Synthetic USA,17a,Lines to 1st Delaunay neighbors,17,345.0,78.38,65.0,80.0,Met,in range
+Synthetic USA,17b,Lines to 2nd Delaunay neighbors,17,345.0,14.83,15.0,25.0,Not Met,below
+Synthetic USA,17c,Lines to 3rd+ Delaunay neighbors,17,345.0,6.79,3.0,10.0,Met,in range
+Synthetic USA,17a,Lines to 1st Delaunay neighbors,17,500.0,80.18,65.0,80.0,Not Met,above
+Synthetic USA,17b,Lines to 2nd Delaunay neighbors,17,500.0,16.16,15.0,25.0,Met,in range
+Synthetic USA,17c,Lines to 3rd+ Delaunay neighbors,17,500.0,3.65,3.0,10.0,Met,in range
+Synthetic USA,17a,Lines to 1st Delaunay neighbors,17,765.0,78.54,65.0,80.0,Met,in range
+Synthetic USA,17b,Lines to 2nd Delaunay neighbors,17,765.0,15.88,15.0,25.0,Met,in range
+Synthetic USA,17c,Lines to 3rd+ Delaunay neighbors,17,765.0,5.58,3.0,10.0,Met,in range
+Synthetic USA,18,Line length / MST length,18,69.0,,,,Not Applicable,
+Synthetic USA,18,Line length / MST length,18,100.0,1.88,1.2,2.2,Met,in range
+Synthetic USA,18,Line length / MST length,18,115.0,1.81,1.2,2.2,Met,in range
+Synthetic USA,18,Line length / MST length,18,138.0,2.05,1.2,2.2,Met,in range
+Synthetic USA,18,Line length / MST length,18,161.0,1.65,1.2,2.2,Met,in range
+Synthetic USA,18,Line length / MST length,18,230.0,1.58,1.2,2.2,Met,in range
+Synthetic USA,18,Line length / MST length,18,345.0,1.77,1.2,2.2,Met,in range
+Synthetic USA,18,Line length / MST length,18,500.0,1.58,1.2,2.2,Met,in range
+Synthetic USA,18,Line length / MST length,18,765.0,1.51,1.2,2.2,Met,in range
+Texas,1,Buses per substation,1,,1.3724969350224765,1.7,3.5,Not Met,below
+Texas,2a,Substations with a bus below 200 kV,2,,100.0,85.0,100.0,Not Met,in range
+Texas,2b,Substations with a bus at or above 201 kV,2,,5.29,7.0,25.0,Not Met,below
+Texas,3,Substations with load,3,,92.15,75.0,90.0,Not Met,above
+Texas,4,Load per bus,4,,11.12,6.0,18.0,Met,in range
+Texas,5,Generator capacity / load,5,,1.405,1.2,1.6,Met,in range
+Texas,6,Substations with generators,6,,6.68,5.0,25.0,Met,in range
+Texas,7a,Generators 25-200 MW,7,,63.2,40.0,inf,Not Met,in range
+Texas,7b,Generators > 200 MW,7,,20.52,5.0,20.0,Not Met,above
+Texas,8,Committed generators,8,,87.14,60.0,80.0,Not Met,above
+Texas,9,Dispatched generators,9,,69.54,50.0,inf,Met,in range
+Texas,10,Generators with Q/P in range,10,,83.45,70.0,inf,Met,in range
+Texas,11,Transformers with X in range,11,69.0,98.02,80.0,inf,Met,in range
+Texas,11,Transformers with X in range,11,138.0,92.61,80.0,inf,Met,in range
+Texas,11,Transformers with X in range,11,345.0,95.84,80.0,inf,Met,in range
+Texas,12,Transformer MVA and X/R (status only),12,69.0,,,,Not Met,
+Texas,12,Transformer MVA and X/R (status only),12,138.0,,,,Not Met,
+Texas,12,Transformer MVA and X/R (status only),12,345.0,,,,Met,
+Texas,13,Lines with X per km in range,13,69.0,,,,Not Applicable,
+Texas,13,Lines with X per km in range,13,138.0,99.38,70.0,inf,Met,in range
+Texas,13,Lines with X per km in range,13,345.0,93.78,70.0,inf,Met,in range
+Texas,14a,Lines with X/R in range,14,138.0,99.81,70.0,inf,Met,in range
+Texas,14b,Lines with MVA limit in range,14,138.0,96.44,70.0,inf,Met,in range
+Texas,14a,Lines with X/R in range,14,345.0,98.51,70.0,inf,Met,in range
+Texas,14b,Lines with MVA limit in range,14,345.0,95.02,70.0,inf,Met,in range
+Texas,15,Lines per substation,15,69.0,,,,Not Applicable,
+Texas,15,Lines per substation,15,138.0,1.28,1.1,1.4,Met,in range
+Texas,15,Lines per substation,15,345.0,1.55,1.1,1.4,Not Met,above
+Texas,16,Lines on the MST,16,69.0,48.64,45.0,55.0,Met,in range
+Texas,16,Lines on the MST,16,138.0,49.92,45.0,55.0,Met,in range
+Texas,16,Lines on the MST,16,345.0,54.73,45.0,55.0,Met,in range
+Texas,17a,Lines to 1st Delaunay neighbors,17,69.0,73.91,65.0,80.0,Met,in range
+Texas,17b,Lines to 2nd Delaunay neighbors,17,69.0,16.55,15.0,25.0,Met,in range
+Texas,17c,Lines to 3rd+ Delaunay neighbors,17,69.0,9.53,3.0,10.0,Met,in range
+Texas,17a,Lines to 1st Delaunay neighbors,17,138.0,76.07,65.0,80.0,Met,in range
+Texas,17b,Lines to 2nd Delaunay neighbors,17,138.0,16.8,15.0,25.0,Met,in range
+Texas,17c,Lines to 3rd+ Delaunay neighbors,17,138.0,7.13,3.0,10.0,Met,in range
+Texas,17a,Lines to 1st Delaunay neighbors,17,345.0,83.58,65.0,80.0,Not Met,above
+Texas,17b,Lines to 2nd Delaunay neighbors,17,345.0,13.18,15.0,25.0,Not Met,below
+Texas,17c,Lines to 3rd+ Delaunay neighbors,17,345.0,3.23,3.0,10.0,Met,in range
+Texas,18,Line length / MST length,18,69.0,,,,Not Applicable,
+Texas,18,Line length / MST length,18,138.0,2.06,1.2,2.2,Met,in range
+Texas,18,Line length / MST length,18,345.0,2.3,1.2,2.2,Not Met,above
+Western,1,Buses per substation,1,,2.099958000839983,1.7,3.5,Met,in range
+Western,2a,Substations with a bus below 200 kV,2,,100.0,85.0,100.0,Met,in range
+Western,2b,Substations with a bus at or above 201 kV,2,,14.28,7.0,25.0,Met,in range
+Western,3,Substations with load,3,,85.76,75.0,90.0,Met,in range
+Western,4,Load per bus,4,,15.09,6.0,18.0,Met,in range
+Western,5,Generator capacity / load,5,,1.467,1.2,1.6,Met,in range
+Western,6,Substations with generators,6,,17.83,5.0,25.0,Met,in range
+Western,7a,Generators 25-200 MW,7,,53.12,40.0,inf,Met,in range
+Western,7b,Generators > 200 MW,7,,12.76,5.0,20.0,Met,in range
+Western,8,Committed generators,8,,77.95,60.0,80.0,Met,in range
+Western,9,Dispatched generators,9,,67.17,50.0,inf,Met,in range
+Western,10,Generators with Q/P in range,10,,45.47,70.0,inf,Not Met,below
+Western,11,Transformers with X in range,11,115.0,45.05,80.0,inf,Not Met,below
+Western,11,Transformers with X in range,11,138.0,57.85,80.0,inf,Not Met,below
+Western,11,Transformers with X in range,11,161.0,64.0,80.0,inf,Not Met,below
+Western,11,Transformers with X in range,11,230.0,91.11,80.0,inf,Met,in range
+Western,11,Transformers with X in range,11,345.0,88.04,80.0,inf,Met,in range
+Western,11,Transformers with X in range,11,500.0,89.69,80.0,inf,Met,in range
+Western,11,Transformers with X in range,11,765.0,96.11,80.0,inf,Met,in range
+Western,12,Transformer MVA and X/R (status only),12,115.0,,,,Not Met,
+Western,12,Transformer MVA and X/R (status only),12,138.0,,,,Not Met,
+Western,12,Transformer MVA and X/R (status only),12,161.0,,,,Not Met,
+Western,12,Transformer MVA and X/R (status only),12,230.0,,,,Not Met,
+Western,12,Transformer MVA and X/R (status only),12,345.0,,,,Met,
+Western,12,Transformer MVA and X/R (status only),12,500.0,,,,Met,
+Western,13,Lines with X per km in range,13,115.0,96.9,70.0,inf,Met,in range
+Western,13,Lines with X per km in range,13,138.0,98.87,70.0,inf,Met,in range
+Western,13,Lines with X per km in range,13,161.0,98.36,70.0,inf,Met,in range
+Western,13,Lines with X per km in range,13,230.0,100.0,70.0,inf,Met,in range
+Western,13,Lines with X per km in range,13,345.0,96.8,70.0,inf,Met,in range
+Western,13,Lines with X per km in range,13,500.0,94.58,70.0,inf,Met,in range
+Western,13,Lines with X per km in range,13,765.0,,,,Not Applicable,
+Western,14a,Lines with X/R in range,14,115.0,99.63,70.0,inf,Met,in range
+Western,14b,Lines with MVA limit in range,14,115.0,98.64,70.0,inf,Met,in range
+Western,14a,Lines with X/R in range,14,138.0,99.88,70.0,inf,Met,in range
+Western,14b,Lines with MVA limit in range,14,138.0,99.56,70.0,inf,Met,in range
+Western,14a,Lines with X/R in range,14,161.0,99.82,70.0,inf,Met,in range
+Western,14b,Lines with MVA limit in range,14,161.0,99.64,70.0,inf,Met,in range
+Western,14a,Lines with X/R in range,14,230.0,100.0,70.0,inf,Met,in range
+Western,14b,Lines with MVA limit in range,14,230.0,100.0,70.0,inf,Met,in range
+Western,14a,Lines with X/R in range,14,345.0,99.84,70.0,inf,Met,in range
+Western,14b,Lines with MVA limit in range,14,345.0,99.36,70.0,inf,Met,in range
+Western,14a,Lines with X/R in range,14,500.0,99.4,70.0,inf,Met,in range
+Western,14b,Lines with MVA limit in range,14,500.0,100.0,70.0,inf,Met,in range
+Western,15,Lines per substation,15,115.0,1.41,1.1,1.4,Not Met,above
+Western,15,Lines per substation,15,138.0,1.27,1.1,1.4,Met,in range
+Western,15,Lines per substation,15,161.0,1.22,1.1,1.4,Met,in range
+Western,15,Lines per substation,15,230.0,1.23,1.1,1.4,Met,in range
+Western,15,Lines per substation,15,345.0,1.23,1.1,1.4,Met,in range
+Western,15,Lines per substation,15,500.0,1.23,1.1,1.4,Met,in range
+Western,15,Lines per substation,15,765.0,1.25,1.1,1.4,Met,in range
+Western,16,Lines on the MST,16,115.0,51.61,45.0,55.0,Met,in range
+Western,16,Lines on the MST,16,138.0,48.45,45.0,55.0,Met,in range
+Western,16,Lines on the MST,16,161.0,51.09,45.0,55.0,Met,in range
+Western,16,Lines on the MST,16,230.0,46.85,45.0,55.0,Met,in range
+Western,16,Lines on the MST,16,345.0,52.16,45.0,55.0,Met,in range
+Western,16,Lines on the MST,16,500.0,53.61,45.0,55.0,Met,in range
+Western,16,Lines on the MST,16,765.0,54.14,45.0,55.0,Met,in range
+Western,17a,Lines to 1st Delaunay neighbors,17,115.0,75.15,65.0,80.0,Met,in range
+Western,17b,Lines to 2nd Delaunay neighbors,17,115.0,18.53,15.0,25.0,Met,in range
+Western,17c,Lines to 3rd+ Delaunay neighbors,17,115.0,6.32,3.0,10.0,Met,in range
+Western,17a,Lines to 1st Delaunay neighbors,17,138.0,71.79,65.0,80.0,Met,in range
+Western,17b,Lines to 2nd Delaunay neighbors,17,138.0,19.73,15.0,25.0,Met,in range
+Western,17c,Lines to 3rd+ Delaunay neighbors,17,138.0,8.48,3.0,10.0,Met,in range
+Western,17a,Lines to 1st Delaunay neighbors,17,161.0,73.91,65.0,80.0,Met,in range
+Western,17b,Lines to 2nd Delaunay neighbors,17,161.0,18.98,15.0,25.0,Met,in range
+Western,17c,Lines to 3rd+ Delaunay neighbors,17,161.0,7.12,3.0,10.0,Met,in range
+Western,17a,Lines to 1st Delaunay neighbors,17,230.0,74.77,65.0,80.0,Met,in range
+Western,17b,Lines to 2nd Delaunay neighbors,17,230.0,19.82,15.0,25.0,Met,in range
+Western,17c,Lines to 3rd+ Delaunay neighbors,17,230.0,5.41,3.0,10.0,Met,in range
+Western,17a,Lines to 1st Delaunay neighbors,17,345.0,79.2,65.0,80.0,Met,in range
+Western,17b,Lines to 2nd Delaunay neighbors,17,345.0,16.64,15.0,25.0,Met,in range
+Western,17c,Lines to 3rd+ Delaunay neighbors,17,345.0,4.16,3.0,10.0,Met,in range
+Western,17a,Lines to 1st Delaunay neighbors,17,500.0,80.12,65.0,80.0,Not Met,above
+Western,17b,Lines to 2nd Delaunay neighbors,17,500.0,16.27,15.0,25.0,Met,in range
+Western,17c,Lines to 3rd+ Delaunay neighbors,17,500.0,3.61,3.0,10.0,Met,in range
+Western,17a,Lines to 1st Delaunay neighbors,17,765.0,79.7,65.0,80.0,Met,in range
+Western,17b,Lines to 2nd Delaunay neighbors,17,765.0,15.79,15.0,25.0,Met,in range
+Western,17c,Lines to 3rd+ Delaunay neighbors,17,765.0,4.51,3.0,10.0,Met,in range
+Western,18,Line length / MST length,18,115.0,1.81,1.2,2.2,Met,in range
+Western,18,Line length / MST length,18,138.0,2.04,1.2,2.2,Met,in range
+Western,18,Line length / MST length,18,161.0,1.71,1.2,2.2,Met,in range
+Western,18,Line length / MST length,18,230.0,1.55,1.2,2.2,Met,in range
+Western,18,Line length / MST length,18,345.0,1.63,1.2,2.2,Met,in range
+Western,18,Line length / MST length,18,500.0,1.57,1.2,2.2,Met,in range
+Western,18,Line length / MST length,18,765.0,1.75,1.2,2.2,Met,in range

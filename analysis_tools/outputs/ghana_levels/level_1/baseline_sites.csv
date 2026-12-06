@@ -1,0 +1,91 @@
+baseline_site,lat,lon,highest_kV,comparable_voltage,generated_sites_matched,load_MW_baseline,load_MW_generated,capacity_MW_baseline,capacity_MW_generated,corridors_baseline,corridors_generated
+A3BSP,5.65200,-0.10817,161,True,Medina Estates Substation 1,78.9,7.7,0.0,0.0,2,3
+Aboadze,4.97324,-1.66129,330,True,Aboadze Substation; Shama Junction Substation,0.0,47.0,0.0,"1,442.0",7,4
+Abobo,5.38514,-4.00794,161,False,,7.5,0.0,0.0,0.0,0,0
+Achimota,5.60664,-0.20484,161,True,Station D; Medina Estates Substation 2,275.7,15.4,0.0,2.0,4,1
+Aflao,6.16711,1.17402,161,True,Aflao Sub Station,23.3,33.3,0.0,0.0,2,2
+Akosombo,6.29568,0.05685,161,True,Akropong Substation,6.6,14.8,"1,386.7","1,020.0",6,3
+Akwatia,6.01386,-0.82347,161,True,Akwatia Substation,55.0,48.5,0.0,0.0,2,2
+Akyempim,5.48685,-1.71379,161,True,Akyempim; Aboso Substation 2,7.9,46.9,0.0,58.5,1,2
+Asawinso,6.24662,-2.22238,161,True,Asawinso Substation,62.7,94.0,0.0,0.0,3,3
+Asiekpe,6.26026,0.55253,161,True,Asiekpe Substaion,16.2,44.0,0.0,0.0,2,3
+Ayanfuri,5.95821,-1.93140,161,True,GENSER,13.6,38.1,0.0,33.0,3,1
+Bawku,11.05739,-0.23383,161,True,Bawku Substation,20.3,22.1,0.0,0.0,1,1
+Berekum,7.42850,-2.61249,161,True,Berekum Substation,42.8,44.0,0.0,0.0,1,1
+Bibiani,6.46095,-2.30572,30,False,Bibiani Substation,0.0,59.6,0.0,33.0,0,1
+Bingerville,5.35858,-3.93153,330,False,,7.5,0.0,0.0,0.0,0,0
+Bogoso,5.58360,-2.01074,161,True,Prestea Substation,6.8,15.0,0.0,0.0,3,3
+Bolgatanga,10.79478,-0.87016,161,True,Bolgatanga Substation 1; Bolgatanga Substation 2,27.9,52.7,2.5,0.0,3,3
+Bolgatanga2,10.87731,-1.06162,330,True,Bolgatanga II Substation,0.0,14.9,0.0,2.5,1,4
+BRElubo,5.17312,-2.60985,161,True,,0.0,0.0,0.0,0.0,2,0
+Bui,8.27945,-2.23504,161,True,Bui Hydro Substation,0.0,35.3,399.0,455.0,4,5
+Buipe,8.78020,-1.44947,161,True,Buipe Substation,32.1,15.7,0.0,0.0,3,3
+CapeCoast,5.11834,-1.24485,161,True,Elmina Substation; Saltpond Substation; Cape Coast Substation 1; Cape Coast Substation 2,71.6,45.3,0.0,0.0,3,2
+Davie,6.38775,1.20007,330,True,,0.0,0.0,0.0,0.0,1,0
+Dunkwa,5.96310,-1.77959,330,True,Dunkwa,26.4,28.1,0.0,0.0,4,5
+Dunkwa2,5.96850,-1.78179,330,True,,4.5,0.0,0.0,0.0,1,0
+Efasu,5.07942,-3.03816,161,False,,0.0,0.0,0.0,0.0,0,0
+Elubo,5.28899,-2.75224,225,True,Mafere Substation,12.0,63.0,0.0,125.0,2,1
+EnclavedPower,5.69558,0.02143,161,True,Tema Substation 4,0.0,7.7,0.0,370.0,1,3
+ESAyanfuri,5.96347,-1.89284,161,True,,0.0,0.0,0.0,0.0,3,0
+ESKenyase,6.52307,-1.66166,161,True,,0.0,0.0,0.0,0.0,4,0
+Essiama,4.94279,-2.34437,161,True,Essiama Substation,5.9,44.6,0.0,0.0,2,2
+Ho,6.58263,0.48004,69,False,,18.5,0.0,0.0,0.0,0,0
+Industry,5.54605,-0.19839,161,True,Station B Korlebu,0.0,7.7,0.0,0.0,1,1
+JNSunonAsogli,5.83034,-0.02433,330,True,Aburi Substation; Tema Substation 6,0.0,20.7,0.0,0.0,2,3
+Juabeso,6.35307,-2.83238,161,True,Juabeso Substation,23.4,44.0,0.0,0.0,2,2
+K2BSP,6.69331,-1.52031,330,True,Mamponteng Substation 1; Mamponteng Substation 2,100.8,44.7,0.0,2.0,4,5
+KarPower,4.93868,-1.69678,161,True,,0.0,0.0,470.0,0.0,1,0
+Kara,9.52456,1.22288,330,False,,32.8,0.0,0.0,0.0,0,0
+Kenyase,7.02788,-2.34067,161,True,Ahafo Site,23.7,86.6,0.0,0.0,4,3
+Kintampo,8.08842,-1.70671,330,True,,13.3,0.0,0.0,0.0,5,0
+Kodeni,11.11956,-4.32801,225,False,,27.5,0.0,0.0,0.0,0,0
+Konongo,6.63471,-1.21956,161,True,Konongo Substation,35.4,43.6,0.0,0.0,3,2
+Kpandue,6.97500,0.29366,69,False,,66.4,0.0,0.0,0.0,0,0
+Kpevee,6.69263,0.33407,69,False,Kpeve Substation,10.4,44.0,0.0,0.0,0,1
+Kpong,6.17373,0.06283,161,True,Kpong Generating Station; Kpong,20.6,29.7,183.6,160.0,3,4
+KpongGS,6.17067,0.05873,161,True,,15.8,0.0,0.0,0.0,2,0
+Kumasi,6.67833,-1.61585,161,True,Kumasi Substation; ECG Substation,352.6,79.5,0.0,0.0,6,4
+LomeAflao,6.16661,1.20011,161,True,Lome Substation,32.8,66.7,0.0,0.0,1,2
+Mallam,5.58023,-0.28289,161,True,Gbawe Substation,100.0,7.7,904.0,0.0,4,2
+Mim,6.91625,-2.56016,161,True,Mim Substation,24.0,38.5,0.0,0.0,2,3
+Moyassue,5.36672,-3.09189,225,False,,0.0,0.0,0.0,0.0,0,0
+Navrongo,10.92351,-1.05655,161,True,Navrongo Substation,12.5,14.9,0.0,0.0,2,1
+NewAbirem,6.34037,-1.02795,161,True,,22.9,0.0,0.0,0.0,1,0
+NewObuasi,6.19791,-1.66273,161,True,,34.9,0.0,0.0,0.0,4,0
+NewTamale,9.32686,-0.94561,330,True,Tamale Substation,17.7,7.3,0.0,0.0,4,4
+NewTarkwa,4.97775,-2.53144,161,True,,2.2,0.0,0.0,0.0,2,0
+NewTema,5.67580,0.01100,161,True,Tema Substation 2; Tema Substation 5,0.0,15.4,472.1,0.1,1,5
+Nkawkaw,6.56039,-0.77533,161,True,Nkawkaw Substation,43.4,76.1,0.0,0.0,4,3
+Obuasi,6.16480,-1.68832,161,True,Obuasi Substation,38.8,51.3,0.0,0.0,4,3
+OuagaSud,12.34011,-1.49120,225,False,,27.5,0.0,0.0,0.0,0,0
+PP330,5.69519,-0.26606,330,True,,0.0,0.0,0.0,0.0,2,0
+Prestea,5.43594,-2.13885,225,True,GRIDCo Prestea Substation,21.9,14.3,0.0,0.0,5,5
+Riviera,5.36266,-4.00757,225,False,,7.5,0.0,0.0,0.0,0,0
+Savannah,8.78289,-1.45439,161,True,Kintampo Substation,0.0,16.5,0.0,0.0,2,3
+Sawla,9.26039,-2.42389,161,True,Sawla Substation,10.1,45.3,0.0,0.0,2,2
+Sinkasse,11.10853,0.01408,161,False,,0.0,0.0,0.0,0.0,0,0
+SmelterI,5.67010,0.02135,161,True,,0.0,0.0,0.0,0.0,1,0
+SmelterII,5.67575,0.01358,161,True,Smelter 2,0.0,8.0,0.0,302.0,5,3
+Sogakope,6.00963,0.58294,69,False,,18.1,0.0,0.0,0.0,0,0
+SunonAsogli,5.68114,0.04555,330,True,Tema Substation 3,0.0,8.0,0.0,900.0,2,3
+Sunyani,7.33363,-2.31848,161,True,Volta River Authority; Duayaw Nkwanta Substation,39.1,60.3,50.0,0.0,5,5
+Tafo,6.20950,-0.36877,161,True,Tafo Substation,61.3,44.0,0.0,0.0,3,5
+Takoradi,4.96372,-1.72911,161,True,Takoradi Sub-Station,216.2,53.5,"1,662.8",0.0,3,3
+Tamale,9.41943,-0.85312,330,True,Gridco Substation Tamale; Savelugu Substation 1,19.8,14.7,0.0,0.0,4,4
+Tarkwa,5.31449,-2.00036,161,True,Tarkwa Substation 1; Aboso Substation 1; Tarkwa Substation 2,19.2,70.4,0.0,66.0,4,3
+Techiman,7.57641,-1.92638,161,True,Techiman Substation,82.4,44.0,0.0,0.0,4,4
+Tumu,10.87832,-1.94283,161,True,Leo Substation,10.8,44.0,0.0,0.0,2,2
+Volta,5.69497,0.00068,330,True,Tema Substation 1; Kpone,14.9,16.8,0.1,220.0,8,8
+Wa,10.07089,-2.48850,161,True,Wa Substation,52.1,44.1,19.5,42.3,2,2
+Winneba,5.38863,-0.64547,161,True,Winneba Substation,75.0,8.2,40.0,40.0,4,2
+Yendi,9.45705,-0.01512,330,True,Yendi Substation,26.5,45.2,0.0,50.0,2,1
+Youga,11.03504,-0.43633,35,False,,27.5,0.0,0.0,0.0,0,0
+Zagtouli,12.30865,-1.64152,225,False,,27.5,0.0,0.0,0.0,0,0
+Zebilla,10.94775,-0.45970,161,True,Zebilla Substation,15.4,22.1,0.0,0.0,2,2
+Adubuliyili,9.32861,-0.94541,161,True,,0.0,0.0,0.0,0.0,1,0
+Nayagnia,10.87721,-1.06171,161,True,,0.0,0.0,0.0,0.0,1,0
+Kasoa,5.53068,-0.44227,161,True,Kasoa; Kasoa Substation,0.0,16.8,0.0,0.0,1,2
+K3BSP,6.67905,-1.61738,330,True,,0.0,0.0,0.0,0.0,0,0
+Karpower,4.93868,-1.69678,330,True,,0.0,0.0,0.0,0.0,1,0
+A4BSP,5.69404,-0.26666,161,True,,0.0,0.0,0.0,0.0,1,0

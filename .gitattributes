@@ -1,0 +1,2 @@
+*.aux filter=lfs diff=lfs merge=lfs -text
+*.AUX filter=lfs diff=lfs merge=lfs -text

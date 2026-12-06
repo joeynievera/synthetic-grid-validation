@@ -1,0 +1,11 @@
+rank,type,name,from_substation,to_substation,dns_mw
+1,line,Akosombo to Tafo (161 kV),Akosombo,Tafo,46.69
+2,line,Akosombo to Tafo (161 kV),Akosombo,Tafo,39.99
+3,line,Nkawkaw to Tafo (161 kV),Nkawkaw,Tafo,29.00
+4,transformer,Asiekpe 161/69 kV,Asiekpe,Asiekpe,10.22
+5,line,Prestea to Tarkwa (161 kV),Prestea,Tarkwa,9.45
+6,transformer,NewTamale 161/330 kV,NewTamale,NewTamale,9.14
+7,transformer,Bolgatanga2 330/225 kV,Bolgatanga2,Bolgatanga2,8.72
+8,line,Asiekpe to Ho (69 kV),Asiekpe,Ho,8.58
+9,line,Ho to Kpevee (69 kV),Ho,Kpevee,8.08
+10,line,Bolgatanga2 to NewTamale (330 kV),Bolgatanga2,NewTamale,7.20

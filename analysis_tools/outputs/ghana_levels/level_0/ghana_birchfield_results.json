@@ -1,0 +1,217 @@
+{
+  "country": "Ghana",
+  "expected_ranges": {
+    "source": "Birchfield et al. (2017), real US grids",
+    "changed_for_this_country": []
+  },
+  "baseline": {
+    "label": "Validated V3",
+    "transformer_rule": "voltage_mismatch",
+    "substation_grouping": "name_suffix",
+    "data_notes": [
+      "transformers identified by rule: voltage_mismatch",
+      "coordinates from embedded mpc.coordinates (lat,lon)",
+      "fuel list had one surplus 'ng' entry; removed per config fuel_fix",
+      "generator fuel from embedded mpc.fuel"
+    ],
+    "n_buses": 107,
+    "n_substations": 90,
+    "buses_per_substation_mean": 1.1888888888888889,
+    "pct_sub_lt200kV": 85.55555555555556,
+    "pct_sub_ge201kV": 27.77777777777778,
+    "pct_sub_with_load": 70.0,
+    "load_per_bus_mean_MW": 42.03854098723811,
+    "total_load_MW": 2648.428082196,
+    "n_negative_load_buses": 0,
+    "pct_sub_with_gen": 13.333333333333334,
+    "n_generators": 24,
+    "gen_cap_to_load_ratio": 2.110780367260238,
+    "pct_gen_25_200MW": 33.333333333333336,
+    "pct_gen_gt200MW": 41.666666666666664,
+    "pct_gen_committed": 100.0,
+    "pct_gen_dispatched_gt80pct": 41.666666666666664,
+    "pct_gen_QP_ratio_in_range": 25.0,
+    "n_transformer_branches": 21,
+    "n_line_branches": 167,
+    "n_cable_branches": 0,
+    "n_lines_joining_different_bus_kV": 0,
+    "n_dclines": 0,
+    "n_xfmr_rateA_missing_or_zero": 0,
+    "pct_xfmr_x_in_0.05_0.2_TRANSFORMER_BASE": 85.71428571428571,
+    "xfmr_rateA_distinct_values": [
+      740.0,
+      875.0,
+      1000.0
+    ],
+    "per_km_reactance_by_kv_median": {
+      "30.0": 0.0009242946927065081,
+      "35.0": 0.0030220803452225167,
+      "69.0": 0.0008762632026441497,
+      "161.0": 0.0016047230774500424,
+      "225.0": 0.001574524241055685,
+      "330.0": 0.001561526770121207
+    },
+    "lines_per_substation_by_kv": {
+      "161.0": 1.9154929577464788,
+      "330.0": 1.0,
+      "30.0": 0.5,
+      "69.0": 0.8,
+      "225.0": 0.875,
+      "35.0": 0.5
+    },
+    "topology_by_tier": {
+      "<200kV tier": {
+        "kv_range": [
+          60,
+          200
+        ],
+        "line_voltages_present": [
+          69.0,
+          161.0
+        ],
+        "n_substations_this_voltage_total": 73,
+        "n_connected_components": 2,
+        "component_sizes": [
+          71,
+          2
+        ],
+        "n_substations_largest_network": 71,
+        "n_lines_largest_network": 139,
+        "lines_per_substation": 1.9577464788732395,
+        "pct_lines_on_mst": 72.91666666666667,
+        "total_length_km": 5118.959044010668,
+        "mst_length_km": 2934.0147483917026,
+        "length_to_mst_ratio": 1.7446943805639201,
+        "delaunay_sep_1_pct": 72.91666666666667,
+        "delaunay_sep_2_pct": 23.958333333333332,
+        "delaunay_sep_3plus_pct": 3.125
+      },
+      ">=200kV tier": {
+        "kv_range": [
+          200,
+          10000
+        ],
+        "line_voltages_present": [
+          225.0,
+          330.0
+        ],
+        "n_substations_this_voltage_total": 23,
+        "n_connected_components": 3,
+        "component_sizes": [
+          10,
+          9,
+          4
+        ],
+        "n_substations_largest_network": 10,
+        "n_lines_largest_network": 10,
+        "lines_per_substation": 1.0,
+        "pct_lines_on_mst": 100.0,
+        "total_length_km": 1765.6452234719932,
+        "mst_length_km": 1765.6452234719932,
+        "length_to_mst_ratio": 1.0,
+        "delaunay_sep_1_pct": 100.0,
+        "delaunay_sep_2_pct": 0.0,
+        "delaunay_sep_3plus_pct": 0.0
+      }
+    }
+  },
+  "generated": {
+    "label": "Automated",
+    "transformer_rule": "voltage_mismatch",
+    "substation_grouping": "name_suffix",
+    "data_notes": [
+      "transformers identified by rule: voltage_mismatch",
+      "coordinates from embedded mpc.coordinates (lat,lon)",
+      "generator fuel from embedded mpc.fuel"
+    ],
+    "n_buses": 94,
+    "n_substations": 77,
+    "buses_per_substation_mean": 1.2207792207792207,
+    "pct_sub_lt200kV": 97.40259740259741,
+    "pct_sub_ge201kV": 22.07792207792208,
+    "pct_sub_with_load": 100.0,
+    "load_per_bus_mean_MW": 26.923075641025637,
+    "total_load_MW": 2099.9999,
+    "n_negative_load_buses": 0,
+    "pct_sub_with_gen": 32.467532467532465,
+    "n_generators": 39,
+    "gen_cap_to_load_ratio": 2.534952501664405,
+    "pct_gen_25_200MW": 35.483870967741936,
+    "pct_gen_gt200MW": 29.032258064516128,
+    "pct_gen_committed": 79.48717948717949,
+    "pct_gen_dispatched_gt80pct": 74.19354838709677,
+    "pct_gen_QP_ratio_in_range": 41.935483870967744,
+    "n_transformer_branches": 17,
+    "n_line_branches": 219,
+    "n_cable_branches": 0,
+    "n_lines_joining_different_bus_kV": 0,
+    "n_dclines": 0,
+    "n_xfmr_rateA_missing_or_zero": 0,
+    "pct_xfmr_x_in_0.05_0.2_TRANSFORMER_BASE": 0.0,
+    "xfmr_rateA_distinct_values": [
+      1000.0
+    ],
+    "per_km_reactance_by_kv_median": {
+      "161.0": 0.0012542136777322973,
+      "330.0": 0.00023223996525744542,
+      "225.0": 0.0008462417754398627
+    },
+    "lines_per_substation_by_kv": {
+      "161.0": 2.6533333333333333,
+      "330.0": 1.2666666666666666,
+      "225.0": 0.3333333333333333
+    },
+    "topology_by_tier": {
+      "<200kV tier": {
+        "kv_range": [
+          60,
+          200
+        ],
+        "line_voltages_present": [
+          161.0
+        ],
+        "n_substations_this_voltage_total": 75,
+        "n_connected_components": 1,
+        "component_sizes": [
+          75
+        ],
+        "n_substations_largest_network": 75,
+        "n_lines_largest_network": 199,
+        "lines_per_substation": 2.6533333333333333,
+        "pct_lines_on_mst": 77.89473684210526,
+        "total_length_km": 3638.310801957145,
+        "mst_length_km": 2493.232238115545,
+        "length_to_mst_ratio": 1.459274730342442,
+        "delaunay_sep_1_pct": 82.10526315789474,
+        "delaunay_sep_2_pct": 15.789473684210526,
+        "delaunay_sep_3plus_pct": 2.1052631578947367
+      },
+      ">=200kV tier": {
+        "kv_range": [
+          200,
+          10000
+        ],
+        "line_voltages_present": [
+          225.0,
+          330.0
+        ],
+        "n_substations_this_voltage_total": 17,
+        "n_connected_components": 2,
+        "component_sizes": [
+          15,
+          2
+        ],
+        "n_substations_largest_network": 15,
+        "n_lines_largest_network": 19,
+        "lines_per_substation": 1.2666666666666666,
+        "pct_lines_on_mst": 100.0,
+        "total_length_km": 1129.974187460113,
+        "mst_length_km": 1129.974187460113,
+        "length_to_mst_ratio": 1.0,
+        "delaunay_sep_1_pct": 85.71428571428571,
+        "delaunay_sep_2_pct": 14.285714285714286,
+        "delaunay_sep_3plus_pct": 0.0
+      }
+    }
+  }
+}

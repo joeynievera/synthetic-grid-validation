@@ -1,0 +1,136 @@
+rank,branch,type,from,to,corridor,impact_mw,share_pct,overloads,impact_all_hours_mw
+1,65,line,Aboadze Substation_330kV,Mamponteng Substation 2_330kV,Aboadze - K2BSP,75954.3,53.93,0,101265.7
+2,118,line,Dunkwa_161kV,Asawinso Substation_161kV,Asawinso - Dunkwa,8483.6,6.02,0,32099.3
+3,216,line,Tema Substation 3_330kV,Lome Substation_330kV,LomeAflao - SunonAsogli,7215.7,5.12,0,34455.6
+4,5,line,Juabeso Substation_161kV,Mim Substation_161kV,Juabeso - Mim,3882.6,2.76,0,32621.6
+5,227,transformer,Lome Substation_161kV,Lome Substation_330kV,LomeAflao (transformer),3587.8,2.55,0,28686.1
+6,11,line,Bolgatanga Substation 2_161kV,Zebilla Substation_161kV,Bolgatanga - Zebilla,3314.8,2.35,0,50032.5
+7,181,line,Kpeve Substation_161kV,Asiekpe Substaion_161kV,Asiekpe - Kpevee,3193.9,2.27,0,38931.7
+8,207,line,Ahafo Site_161kV,Kumasi Substation_161kV,Kenyase - Kumasi,3184.3,2.26,0,47003.8
+9,81,line,Berekum Substation_161kV,Volta River Authority_161kV,Berekum - Sunyani,3132.8,2.22,0,39399.4
+10,52,line,Akropong Substation_161kV,Asiekpe Substaion_161kV,Akosombo - Asiekpe,2979.3,2.12,0,37153.7
+11,179,line,Bolgatanga Substation 2_161kV,Bolgatanga Substation 1_161kV,Bolgatanga (internal line),2605.1,1.85,0,44065.3
+12,176,line,Obuasi Substation_161kV,ECG Substation_161kV,Kumasi - Obuasi,2207.5,1.57,0,36614.6
+13,102,line,Tema Substation 1_161kV,Tema Substation 2_161kV,Volta (internal line),1785.7,1.27,0,32654.6
+14,66,line,Shama Junction Substation_330kV,Aboadze Substation_330kV,Aboadze (internal line),1773.9,1.26,0,27084.0
+15,109,line,Kasoa_161kV,Gbawe Substation_161kV,Kasoa - Mallam,1701.6,1.21,0,39509.9
+16,180,line,Asawinso Substation_161kV,Bibiani Substation_161kV,Asawinso (internal line),1649.1,1.17,0,44694.6
+17,134,line,Kpong_161kV,Kpong Generating Station_161kV,Kpong (internal line),1495.7,1.06,0,30437.6
+18,23,line,Akropong Substation_161kV,Kpong Generating Station_161kV,Akosombo - Kpong,1486.9,1.06,0,53653.5
+19,40,line,Bolgatanga II Substation_161kV,Bolgatanga Substation 2_161kV,Bolgatanga - Bolgatanga2,1225.7,0.87,0,40954.8
+20,135,line,Station D_161kV,Medina Estates Substation 2_161kV,Achimota (internal line),651.5,0.46,0,31809.8
+21,1,line,Savelugu Substation 2_161kV,Savelugu Substation 1_161kV,Tamale - [unmatched] Savelugu Substation 2,547.5,0.39,0,25543.2
+22,140,line,Gbawe Substation_161kV,Kasoa Substation_161kV,Kasoa - Mallam,519.6,0.37,0,38368.7
+23,27,line,Asawinso Substation_161kV,Juabeso Substation_161kV,Asawinso - Juabeso,425.2,0.3,0,33108.1
+24,125,line,Volta River Authority_161kV,Duayaw Nkwanta Substation_161kV,Sunyani (internal line),402.4,0.29,0,34811.6
+25,145,line,Bui Hydro Substation_330kV,Kintampo Substation_330kV,Bui - Savannah,373.3,0.27,0,30729.7
+26,22,line,Volta River Authority_161kV,Ahafo Site_161kV,Kenyase - Sunyani,273.7,0.19,0,34615.0
+27,60,line,Smelter 2_161kV,Tema Substation 5_161kV,SmelterII (internal line),249.4,0.18,0,29617.1
+28,122,line,Tema Substation 2_161kV,Tema Substation 1_161kV,Volta (internal line),208.7,0.15,0,37044.2
+29,113,line,Aboso Substation 1_161kV,Tarkwa Substation 2_161kV,Tarkwa (internal line),205.0,0.15,0,42152.6
+30,106,line,Tema Substation 3_161kV,Tema Substation 5_161kV,SmelterII - SunonAsogli,198.4,0.14,0,30773.7
+31,79,line,Tema Substation 1_161kV,Tema Substation 6_161kV,JNSunonAsogli - Volta,182.8,0.13,0,43611.4
+32,117,line,Aflao Sub Station_161kV,Lome Substation_161kV,Aflao - LomeAflao,181.4,0.13,0,43151.7
+33,193,line,Cape Coast Substation 1_161kV,Cape Coast Substation 2_161kV,CapeCoast (internal line),181.3,0.13,0,31050.2
+34,128,line,Medina Estates Substation 1_161kV,Medina Estates Substation 2_161kV,A3BSP - Achimota,181.0,0.13,0,34146.4
+35,182,line,Techiman Substation_161kV,Duayaw Nkwanta Substation_161kV,Sunyani - Techiman,159.4,0.11,0,39537.4
+36,194,line,Elmina Substation_161kV,Cape Coast Substation 1_161kV,CapeCoast (internal line),157.9,0.11,0,32532.7
+37,76,line,Smelter 2_161kV,Tema Substation 5_161kV,SmelterII (internal line),154.8,0.11,0,45252.9
+38,53,line,Smelter 2_161kV,Tema Substation 4_161kV,EnclavedPower - SmelterII,147.0,0.1,0,41921.4
+39,15,line,Asiekpe Substaion_161kV,Aflao Sub Station_161kV,Aflao - Asiekpe,141.6,0.1,0,46941.7
+40,71,line,Tema Substation 5_161kV,Smelter 2_161kV,SmelterII (internal line),136.9,0.1,0,40095.8
+41,172,line,Tafo Substation_161kV,Nkawkaw Substation_161kV,Nkawkaw - Tafo,125.4,0.09,0,20844.3
+42,141,line,Navrongo Substation_330kV,Bolgatanga II Substation_330kV,Bolgatanga2 - Nayagnia,111.5,0.08,0,36500.3
+43,16,line,Obuasi Substation_161kV,Akwatia Substation_161kV,Akwatia - Obuasi,110.6,0.08,0,27900.2
+44,18,line,Tema Substation 1_330kV,Aboadze Substation_330kV,Aboadze - Volta,110.6,0.08,0,43625.8
+45,154,line,Obuasi Substation_161kV,Dunkwa_161kV,Dunkwa - Obuasi,104.0,0.07,0,37746.1
+46,4,line,Yendi Substation_161kV,Gridco Substation Tamale_161kV,Tamale - Yendi,103.5,0.07,0,38954.7
+47,61,line,Smelter 2_161kV,Tema Substation 5_161kV,SmelterII (internal line),98.4,0.07,0,32314.0
+48,73,line,Smelter 2_161kV,Tema Substation 5_161kV,SmelterII (internal line),94.7,0.07,0,44764.9
+49,124,line,Bui Hydro Substation_161kV,Duayaw Nkwanta Substation_161kV,Bui - Sunyani,90.5,0.06,0,27236.8
+50,8,line,Wa Substation_161kV,Leo Substation_161kV,Tumu - Wa,90.1,0.06,0,29143.4
+51,17,line,Sawla Substation_161kV,Bui Hydro Substation_161kV,Bui - Sawla,90.1,0.06,0,23174.8
+52,189,line,Kumasi Substation_161kV,ECG Substation_161kV,Kumasi (internal line),87.3,0.06,0,25636.9
+53,132,line,Medina Estates Substation 1_161kV,Medina Estates Substation 2_161kV,A3BSP - Achimota,85.6,0.06,0,32414.8
+54,215,line,Kumasi Substation_161kV,Techiman Substation_161kV,Kumasi - Techiman,81.2,0.06,0,41853.6
+55,191,line,Akwatia Substation_161kV,Tafo Substation_161kV,Akwatia - Tafo,77.5,0.06,0,23731.3
+56,121,line,Gbawe Substation_161kV,Station B Korlebu_161kV,Industry - Mallam,77.4,0.05,0,34607.0
+57,100,line,Tema Substation 1_161kV,Tema Substation 4_161kV,EnclavedPower - Volta,76.6,0.05,0,34711.6
+58,111,line,Kumasi Substation_161kV,ECG Substation_161kV,Kumasi (internal line),74.7,0.05,0,25537.8
+59,50,line,Smelter 2_161kV,Tema Substation 5_161kV,SmelterII (internal line),71.7,0.05,0,45771.5
+60,58,line,Tema Substation 5_161kV,Smelter 2_161kV,SmelterII (internal line),64.0,0.05,0,37888.2
+61,115,line,Medina Estates Substation 1_161kV,Medina Estates Substation 2_161kV,A3BSP - Achimota,64.0,0.05,0,37977.5
+62,39,line,Tema Substation 1_161kV,Medina Estates Substation 1_161kV,A3BSP - Volta,63.6,0.05,0,25348.7
+63,119,line,Gbawe Substation_161kV,Station B Korlebu_161kV,Industry - Mallam,63.4,0.05,0,21626.1
+64,112,line,Bolgatanga II Substation_161kV,Navrongo Substation_161kV,Bolgatanga2 - Nayagnia,61.5,0.04,0,37092.9
+65,185,line,Kumasi Substation_161kV,ECG Substation_161kV,Kumasi (internal line),61.4,0.04,0,19958.8
+66,84,line,Tema Substation 1_161kV,Tema Substation 4_161kV,EnclavedPower - Volta,59.8,0.04,0,30546.4
+67,98,line,Tema Substation 1_161kV,Tema Substation 4_161kV,EnclavedPower - Volta,57.6,0.04,0,21303.9
+68,24,line,Bui Hydro Substation_161kV,Techiman Substation_161kV,Bui - Techiman,53.4,0.04,0,52851.9
+69,13,line,Techiman Substation_161kV,Bui Hydro Substation_161kV,Bui - Techiman,51.8,0.04,0,29285.1
+70,167,line,Winneba Substation_161kV,Saltpond Substation_161kV,CapeCoast - Winneba,50.9,0.04,0,23402.2
+71,157,line,Akropong Substation_161kV,Kpong_161kV,Akosombo - Kpong,50.9,0.04,0,45206.5
+72,93,line,Dunkwa_161kV,GRIDCo Prestea Substation_161kV,Dunkwa - Prestea,50.8,0.04,0,36084.4
+73,57,line,Tema Substation 5_161kV,Smelter 2_161kV,SmelterII (internal line),50.6,0.04,0,32669.2
+74,236,transformer,Kintampo Substation_161kV,Kintampo Substation_330kV,Savannah (transformer),50.2,0.04,0,21383.0
+75,25,line,Konongo Substation_161kV,Mamponteng Substation 2_161kV,K2BSP - Konongo,50.2,0.04,0,18470.4
+76,37,line,Aboadze Substation_161kV,Takoradi Sub-Station_161kV,Aboadze - Takoradi,50.0,0.04,26,23912.4
+77,220,transformer,Tema Substation 1_330kV,Tema Substation 1_161kV,Volta (transformer),50.0,0.04,0,36215.9
+78,198,line,Winneba Substation_161kV,Saltpond Substation_161kV,CapeCoast - Winneba,50.0,0.04,0,32664.4
+79,142,line,Tema Substation 6_161kV,Kpone_161kV,JNSunonAsogli - Volta,49.3,0.03,0,41210.3
+80,130,line,Savelugu Substation 1_161kV,Gridco Substation Tamale_161kV,Tamale (internal line),49.1,0.03,0,41388.7
+81,208,line,Saltpond Substation_161kV,Winneba Substation_161kV,CapeCoast - Winneba,49.1,0.03,0,19618.3
+82,83,line,Tema Substation 1_161kV,Tema Substation 4_161kV,EnclavedPower - Volta,48.9,0.03,0,32376.0
+83,116,line,Aboadze Substation_330kV,Shama Junction Substation_330kV,Aboadze (internal line),48.9,0.03,0,46603.2
+84,70,line,Smelter 2_161kV,Tema Substation 5_161kV,SmelterII (internal line),48.3,0.03,0,48843.9
+85,49,line,Smelter 2_161kV,Tema Substation 1_161kV,SmelterII - Volta,47.9,0.03,0,17573.8
+86,3,line,Prestea Substation_161kV,Dunkwa_161kV,Bogoso - Dunkwa,47.7,0.03,0,22070.8
+87,64,line,Tema Substation 1_161kV,Smelter 2_161kV,SmelterII - Volta,47.5,0.03,0,35807.6
+88,87,line,Tema Substation 1_161kV,Tema Substation 4_161kV,EnclavedPower - Volta,44.9,0.03,0,41457.2
+89,175,line,ECG Substation_161kV,Kumasi Substation_161kV,Kumasi (internal line),44.5,0.03,0,28696.9
+90,74,line,Smelter 2_161kV,Tema Substation 5_161kV,SmelterII (internal line),44.4,0.03,0,32615.2
+91,196,line,Winneba Substation_161kV,Kasoa_161kV,Kasoa - Winneba,44.3,0.03,0,34526.3
+92,171,line,Nkawkaw Substation_161kV,Tafo Substation_161kV,Nkawkaw - Tafo,43.3,0.03,0,41505.5
+93,72,line,Tema Substation 5_161kV,Smelter 2_161kV,SmelterII (internal line),42.9,0.03,0,23649.0
+94,187,line,Saltpond Substation_161kV,Cape Coast Substation 2_161kV,CapeCoast (internal line),41.9,0.03,0,42962.3
+95,138,line,Aboso Substation 1_161kV,Tarkwa Substation 1_161kV,Tarkwa (internal line),39.9,0.03,0,39991.9
+96,147,line,Winneba Substation_161kV,Kasoa_161kV,Kasoa - Winneba,37.1,0.03,0,20251.0
+97,45,line,Leo Substation_161kV,Bolgatanga II Substation_161kV,Bolgatanga2 - Tumu,36.5,0.03,0,41604.0
+98,201,line,Nkawkaw Substation_161kV,Konongo Substation_161kV,Konongo - Nkawkaw,35.9,0.03,0,23421.1
+99,183,line,Obuasi Substation_161kV,Dunkwa_161kV,Dunkwa - Obuasi,34.7,0.02,0,34117.8
+100,85,line,Tema Substation 1_161kV,Tema Substation 4_161kV,EnclavedPower - Volta,31.3,0.02,0,37880.5
+101,148,line,Aboso Substation 1_161kV,Aboso Substation 2_161kV,Akyempim - Tarkwa,29.5,0.02,0,32425.8
+102,228,transformer,GRIDCo Prestea Substation_161kV,GRIDCo Prestea Substation_225kV,Prestea (transformer),28.0,0.02,0,28435.9
+103,169,line,Kpong_161kV,Tafo Substation_161kV,Kpong - Tafo,27.1,0.02,0,43108.9
+104,62,line,Smelter 2_161kV,Tema Substation 5_161kV,SmelterII (internal line),26.3,0.02,0,39374.6
+105,225,transformer,Tamale Substation_330kV,Tamale Substation_161kV,NewTamale (transformer),25.7,0.02,0,18157.4
+106,188,line,Cape Coast Substation 2_161kV,Saltpond Substation_161kV,CapeCoast (internal line),21.7,0.02,0,36429.2
+107,211,line,Tamale Substation_330kV,Kintampo Substation_330kV,NewTamale - Savannah,21.7,0.02,0,39242.5
+108,46,line,Smelter 2_161kV,Tema Substation 1_161kV,SmelterII - Volta,21.6,0.02,0,34633.7
+109,19,line,Tamale Substation_161kV,Buipe Substation_161kV,Buipe - NewTamale,21.3,0.02,0,23155.8
+110,20,line,Winneba Substation_161kV,Kasoa_161kV,Kasoa - Winneba,21.3,0.02,0,23153.7
+111,127,line,Prestea Substation_161kV,Akyempim_161kV,Akyempim - Bogoso,21.2,0.02,0,35078.9
+112,202,line,Tema Substation 6_161kV,Kpong Generating Station_161kV,JNSunonAsogli - Kpong,21.0,0.01,0,37872.3
+113,12,line,Volta River Authority_161kV,Mim Substation_161kV,Mim - Sunyani,20.6,0.01,0,36676.1
+114,29,line,Takoradi Sub-Station_161kV,Tarkwa Substation 1_161kV,Takoradi - Tarkwa,12.7,0.01,0,37802.3
+115,212,line,Mamponteng Substation 2_330kV,Bui Hydro Substation_330kV,Bui - K2BSP,12.7,0.01,0,38016.9
+116,55,line,Tema Substation 1_161kV,Kpone_161kV,Volta (internal line),12.5,0.01,0,30710.3
+117,123,line,Tarkwa Substation 1_161kV,Tarkwa Substation 2_161kV,Tarkwa (internal line),12.2,0.01,0,22133.0
+118,178,line,Dunkwa_161kV,GENSER_161kV,Ayanfuri - Dunkwa,12.2,0.01,0,48723.3
+119,222,transformer,Tema Substation 3_330kV,Tema Substation 3_161kV,SunonAsogli (transformer),12.2,0.01,0,36132.3
+120,67,line,Tafo Substation_161kV,Akropong Substation_161kV,Akosombo - Tafo,11.9,0.01,0,32607.6
+121,164,line,Aboadze Substation_161kV,Elmina Substation_161kV,Aboadze - CapeCoast,11.9,0.01,0,30172.4
+122,221,transformer,Aboadze Substation_330kV,Aboadze Substation_161kV,Aboadze (transformer),11.9,0.01,0,26901.4
+123,108,line,Tema Substation 6_161kV,Kpong_161kV,JNSunonAsogli - Kpong,10.8,0.01,0,21464.1
+124,47,line,Tafo Substation_161kV,Akropong Substation_161kV,Akosombo - Tafo,9.1,0.01,0,39742.3
+125,120,line,Elmina Substation_161kV,Cape Coast Substation 1_161kV,CapeCoast (internal line),9.1,0.01,0,32675.4
+126,103,line,Mamponteng Substation 2_161kV,Mamponteng Substation 1_161kV,K2BSP (internal line),8.9,0.01,0,38040.2
+127,133,line,Gbawe Substation_161kV,Station B Korlebu_161kV,Industry - Mallam,8.9,0.01,0,24891.0
+128,151,line,Saltpond Substation_161kV,Winneba Substation_161kV,CapeCoast - Winneba,8.5,0.01,0,44608.1
+129,149,line,Sawla Substation_161kV,Wa Substation_161kV,Sawla - Wa,8.2,0.01,0,27136.2
+130,63,line,Tema Substation 4_161kV,Tema Substation 5_161kV,EnclavedPower - SmelterII,8.1,0.01,0,23562.2
+131,156,line,Buipe Substation_161kV,Techiman Substation_161kV,Buipe - Techiman,7.8,0.01,0,17911.7
+132,96,line,Tema Substation 1_161kV,Tema Substation 4_161kV,EnclavedPower - Volta,7.4,0.01,0,32833.0
+133,235,transformer,Savelugu Substation 1_161kV,Savelugu Substation 1_330kV,Tamale (transformer),7.2,0.01,0,23540.6
+134,99,line,Tema Substation 1_161kV,Tema Substation 4_161kV,EnclavedPower - Volta,3.2,0.0,0,27085.9
+135,80,line,Tema Substation 1_161kV,Tema Substation 4_161kV,EnclavedPower - Volta,2.0,0.0,0,45519.7

@@ -1,0 +1,33 @@
+{
+  "_about": "Expected ranges for the validation checks, from Birchfield et al. (2017), 'A Metric-Based Validation Process to Assess the Realism of Synthetic Power Grids'. They describe REAL grids in the United States. To use different ranges for a country, copy this file, edit the values you want to change, and point to it with \"expected_ranges\" in that country's config (see README.md, section Expected ranges). A copy only needs the values it changes.",
+  "name": "Birchfield et al. (2017), real US grids",
+  "substation_voltage_split_kv": 200,
+  "topology_tiers_kv": {
+    "<200kV tier": [60, 200],
+    ">=200kV tier": [200, 10000]
+  },
+  "ranges": {
+    "buses_per_substation_mean": "1.7-3.5",
+    "pct_sub_lt200kV": "85-100%",
+    "pct_sub_ge201kV": "7-25%",
+    "pct_sub_with_load": "75-90%",
+    "load_per_bus_mean_MW": "6-18 MW",
+    "pct_sub_with_gen": "5-25%",
+    "gen_cap_to_load_ratio": "1.2-1.6",
+    "gen_cap_to_load_ratio_incl_extra": "1.2-1.6",
+    "pct_gen_25_200MW": ">=40%",
+    "pct_gen_gt200MW": "5-20%",
+    "pct_gen_committed": "60-80%",
+    "pct_gen_dispatched_gt80pct": ">=50%",
+    "pct_gen_QP_ratio_in_range": ">=70%",
+    "pct_xfmr_x_in_0.05_0.2_TRANSFORMER_BASE": ">=80%"
+  },
+  "topology_ranges": {
+    "lines_per_substation": "1.1-1.4",
+    "pct_lines_on_mst": "45-55%",
+    "length_to_mst_ratio": "1.2-2.2",
+    "delaunay_sep_1_pct": "65-80%",
+    "delaunay_sep_2_pct": "15-25%",
+    "delaunay_sep_3plus_pct": "3-10%"
+  }
+}

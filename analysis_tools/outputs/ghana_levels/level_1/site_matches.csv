@@ -1,0 +1,78 @@
+generated_site,lat,lon,highest_kV,load_MW,capacity_MW,baseline_site,km,how,name_agrees
+Konongo Substation,6.63466,-1.21947,161,43.6,0.0,Konongo,0.01,location + name,True
+Ahafo Site,7.02728,-2.34122,161,86.6,0.0,Kenyase,0.09,location only,False
+Buipe Substation,8.78031,-1.44975,161,15.7,0.0,Buipe,0.03,location + name,True
+Akropong Substation,6.29539,0.05681,161,14.8,"1,020.0",Akosombo,0.03,location only,False
+Kpong Generating Station,6.11679,0.12506,161,14.8,160.0,Kpong,9.35,location + name,True
+Techiman Substation,7.57625,-1.92643,161,44.0,0.0,Techiman,0.02,location + name,True
+Kpong,6.17396,0.06285,161,14.9,0.0,Kpong,0.03,location + name,True
+Tema Substation 1,5.69473,0.00073,330,9.1,0.0,Volta,0.03,location only,False
+Station B Korlebu,5.54660,-0.23988,161,7.7,0.0,Industry,4.59,location only,False
+Station D,5.57952,-0.22138,161,7.7,0.0,Achimota,3.53,location; tied with Industry,False
+Volta River Authority,7.33326,-2.31892,161,28.7,0.0,Sunyani,0.06,location only,False
+Obuasi Substation,6.16470,-1.68830,161,51.3,0.0,Obuasi,0.01,location + name,True
+Akwatia Substation,6.01354,-0.82348,161,48.5,0.0,Akwatia,0.04,location + name,True
+Asawinso Substation,6.24635,-2.22207,161,94.0,0.0,Asawinso,0.04,location + name,True
+GENSER,5.95925,-1.93133,161,38.1,33.0,Ayanfuri,0.12,location only,False
+Dunkwa,5.96297,-1.77968,161,28.1,0.0,Dunkwa,0.02,location + name,True
+Kumasi Substation,6.67757,-1.61571,161,58.3,0.0,Kumasi,0.09,location + name,True
+Tafo Substation,6.20940,-0.36889,161,44.0,0.0,Tafo,0.02,location + name,True
+Wa Substation,10.07060,-2.48830,161,44.1,42.3,Wa,0.04,location + name,True
+Zebilla Substation,10.94783,-0.46020,161,22.1,0.0,Zebilla,0.05,location + name,True
+Bolgatanga Substation 1,10.62659,-0.85614,161,37.8,0.0,Bolgatanga,18.76,location + name,True
+Bolgatanga Substation 2,10.79476,-0.87030,161,14.9,0.0,Bolgatanga,0.02,location + name,True
+Tarkwa Substation 1,5.31344,-2.00050,161,21.8,0.0,Tarkwa,0.12,location + name,True
+Sawla Substation,9.26027,-2.42336,161,45.3,0.0,Sawla,0.06,location + name,True
+Gridco Substation Tamale,9.41948,-0.85343,161,7.3,0.0,Tamale,0.03,location + name,True
+Leo Substation,10.86394,-1.99094,161,44.0,0.0,Tumu,5.49,location only,False
+Lome Substation,6.12352,1.18491,330,66.7,0.0,LomeAflao,5.08,location + name,True
+GRIDCo Prestea Substation,5.43785,-2.13852,225,14.3,0.0,Prestea,0.22,location + name,True
+Aboso Substation 1,5.36073,-1.95445,161,13.7,0.0,Tarkwa,7.23,location only,False
+Bui Hydro Substation,8.27726,-2.23298,330,35.3,455.0,Bui,0.33,location + name,True
+Aflao Sub Station,6.16711,1.17436,161,33.3,0.0,Aflao,0.04,location + name,True
+Elmina Substation,5.09900,-1.34354,161,11.4,0.0,CapeCoast,11.14,location only,False
+Saltpond Substation,5.21979,-1.05672,161,11.3,0.0,CapeCoast,23.69,location only,False
+Mamponteng Substation 1,6.72737,-1.46217,161,24.4,0.0,K2BSP,7.45,location only,False
+Aburi Substation,5.88788,-0.09675,161,7.7,0.0,JNSunonAsogli,10.25,location only,False
+Tema Substation 2,5.69917,-0.04681,330,7.7,0.1,NewTema,6.90,"name, 1.6 km farther than the nearest site (Volta)",True
+Yendi Substation,9.45717,-0.01532,161,45.2,50.0,Yendi,0.03,location + name,True
+Winneba Substation,5.38853,-0.64580,161,8.2,40.0,Winneba,0.04,location + name,True
+Takoradi Sub-Station,4.96047,-1.73634,161,53.5,0.0,Takoradi,0.88,location + name,True
+Aboadze Substation,4.97314,-1.66008,330,24.0,792.0,Aboadze,0.14,location + name,True
+Medina Estates Substation 1,5.65187,-0.10852,161,7.7,0.0,A3BSP,0.04,location only,False
+Gbawe Substation,5.58007,-0.28298,161,7.7,0.0,Mallam,0.02,location only,False
+Bawku Substation,11.05735,-0.23347,161,22.1,0.0,Bawku,0.04,location + name,True
+Nkawkaw Substation,6.56046,-0.77539,161,76.1,0.0,Nkawkaw,0.01,location + name,True
+Prestea Substation,5.52190,-2.05173,161,15.0,0.0,Bogoso,8.22,location only,False
+Tarkwa Substation 2,5.32805,-2.02711,161,34.9,66.0,Tarkwa,3.32,location + name,True
+Cape Coast Substation 1,5.11823,-1.24477,161,11.3,0.0,CapeCoast,0.02,location + name,True
+Mafere Substation,5.28895,-2.75224,225,63.0,125.0,Elubo,0.00,location only,False
+Essiama Substation,4.94275,-2.34435,161,44.6,0.0,Essiama,0.01,location + name,True
+Tema Substation 3,5.68156,0.04545,330,8.0,900.0,SunonAsogli,0.05,location only,False
+Tema Substation 4,5.69594,0.02121,330,7.7,370.0,EnclavedPower,0.05,location only,False
+Bolgatanga II Substation,10.87678,-1.06207,330,14.9,2.5,Bolgatanga2,0.08,location + name,True
+Smelter 2,5.67498,0.01358,161,8.0,302.0,SmelterII,0.09,location + name,True
+Tamale Substation,9.32765,-0.94560,330,7.3,0.0,NewTamale,0.09,location + name,True
+ECG Substation,6.66882,-1.57638,330,21.2,0.0,Kumasi,4.49,location; tied with K3BSP,False
+Mamponteng Substation 2,6.69368,-1.51944,330,20.3,2.0,K2BSP,0.10,location only,False
+Shama Junction Substation,4.96837,-1.66492,330,23.1,650.0,Aboadze,0.67,location only,False
+Tema Substation 5,5.67825,0.01785,161,7.7,0.0,NewTema,0.81,location + name,True
+Mim Substation,6.91597,-2.55988,161,38.5,0.0,Mim,0.04,location + name,True
+Berekum Substation,7.42813,-2.61261,161,44.0,0.0,Berekum,0.04,location + name,True
+Juabeso Substation,6.35275,-2.83235,161,44.0,0.0,Juabeso,0.04,location + name,True
+Kpone,5.73483,0.00844,161,7.7,220.0,Volta,4.51,location; tied with EnclavedPower,False
+Kasoa,5.53104,-0.44225,161,9.0,0.0,Kasoa,0.04,location + name,True
+Kpeve Substation,6.69252,0.33398,161,44.0,0.0,Kpevee,0.02,location + name,True
+Navrongo Substation,10.88434,-1.09926,330,14.9,0.0,Navrongo,6.38,"name, 2.2 km farther than the nearest site (Nayagnia)",True
+Medina Estates Substation 2,5.65509,-0.17982,161,7.7,2.0,Achimota,6.06,location only,False
+Kasoa Substation,5.55088,-0.37294,161,7.7,0.0,Kasoa,8.00,location + name,True
+Cape Coast Substation 2,5.20883,-1.20806,161,11.3,0.0,CapeCoast,10.86,location + name,True
+Bibiani Substation,6.28737,-2.37334,161,59.6,33.0,Bibiani,20.70,"name, 3.4 km farther than the nearest site (Asawinso)",True
+Savelugu Substation 1,9.55492,-0.85308,330,7.3,0.0,Tamale,15.07,location only,False
+Savelugu Substation 2,9.62782,-1.01063,161,7.3,0.0,,28.90,nearest baseline site is Tamale at 28.9 km,False
+Asiekpe Substaion,6.26019,0.55222,161,44.0,0.0,Asiekpe,0.03,location + name,True
+Tema Substation 6,5.82820,0.01989,161,13.0,0.0,JNSunonAsogli,4.90,location only,False
+Kintampo Substation,8.78277,-1.45425,330,16.5,0.0,Savannah,0.02,location; tied with Buipe,False
+Akyempim,5.48775,-1.71455,161,20.7,33.0,Akyempim,0.13,location + name,True
+Aboso Substation 2,5.52224,-1.84991,161,26.2,25.5,Akyempim,15.57,location only,False
+Duayaw Nkwanta Substation,7.25355,-2.19272,161,31.6,0.0,Sunyani,16.48,location only,False

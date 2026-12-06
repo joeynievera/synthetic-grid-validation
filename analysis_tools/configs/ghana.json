@@ -1,0 +1,22 @@
+{
+  "country": "Ghana",
+  "output_prefix": "ghana",
+  "output_dir": "../outputs",
+  "grids": {
+    "baseline": {
+      "label": "Validated V3",
+      "case": "../inputs/GhanaGrid_V3.m",
+      "embedded_coordinate_order": "lat,lon",
+      "fuel_fix": {
+        "drop_one": "ng"
+      },
+      "cascades_name": "Ghana_V3"
+    },
+    "generated": {
+      "label": "Automated",
+      "case": "../inputs/ghana_ac_feasible.m",
+      "embedded_coordinate_order": "lat,lon",
+      "cascades_name": "Ghana_Auto"
+    }
+  }
+}
