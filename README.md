@@ -38,7 +38,7 @@ git lfs pull
 ```
 
 ## Synthetic Grid Validation from Texas A&M
-Many of the grids in this repository come from the [TAMU Electric Grid Test Case Repository](https://electricgrids.engr.tamu.edu/) by Adam Birchfield. The criteria and pass/fail ranges come from:
+Many of the grids in this repository come from the [TAMU Electric Grid Test Case Repository](https://electricgrids.engr.tamu.edu/) by Texas A&M University's energy and power group researchers. The criteria and pass/fail ranges come from:
 
 > A. B. Birchfield, E. Schweitzer, M. H. Athari, T. Xu, T. J. Overbye, A. Scaglione, Z. Wang,
 > "A Metric-Based Validation Process to Assess the Realism of Synthetic Power Grids,"
