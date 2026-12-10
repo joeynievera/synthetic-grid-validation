@@ -7,7 +7,7 @@
       "Bash(python levels/run_levels.py *)",
       "Bash(python levels/level_0/level_0.py *)",
       "Bash(python levels/level_1/level_1.py *)",
-      "Bash(python birchfield_metrics.py *)",
+      "Bash(python tamu_metrics.py *)",
       "Bash(python element_comparison.py *)",
       "Bash(python plot_grid_comparison.py *)",
       "Bash(venv/Scripts/python.exe *)",

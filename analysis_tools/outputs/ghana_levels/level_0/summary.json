@@ -5,19 +5,19 @@
   "note": "",
   "scores": [
     {
-      "name": "Birchfield checks within range: Validated V3",
+      "name": "TAMU checks within range: Validated V3",
       "value": "7 of 25",
       "band": "-",
       "meaning": "checks with data where the grid falls in the expected range (realism against the reference grids, not agreement between the two grids)"
     },
     {
-      "name": "Birchfield checks within range: Automated",
+      "name": "TAMU checks within range: Automated",
       "value": "7 of 25",
       "band": "-",
       "meaning": "checks with data where the grid falls in the expected range (realism against the reference grids, not agreement between the two grids)"
     },
     {
-      "name": "Same Birchfield verdict as the baseline",
+      "name": "Same TAMU verdict as the baseline",
       "value": "64%",
       "band": "moderate",
       "meaning": "16 of 25 checks give both grids the same verdict"
@@ -48,7 +48,7 @@
     }
   ],
   "details": {
-    "birchfield_within_range": {
+    "tamu_within_range": {
       "Validated V3": [
         7,
         25

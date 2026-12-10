@@ -1,6 +1,6 @@
 # Grid validation results: Ghana
 
-This file explains the numbers in `ghana_birchfield_results.json` in plain words.
+This file explains the numbers in `ghana_tamu_results.json` in plain words.
 
 ## What was done
 

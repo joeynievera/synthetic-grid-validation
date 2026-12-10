@@ -70,7 +70,7 @@ Expected range: >= 80%
 Validation Criteria 11 at 500 kV: **Met**
 
 #### Validation Criteria 12: Transformer MVA and X/R
-Validation Criteria 12 at 66 kV: **Not Applicable** (no Birchfield reference data for 66 kV)
+Validation Criteria 12 at 66 kV: **Not Applicable** (no TAMU reference data for 66 kV)
 
 Validation Criteria 12 at 115 kV: **Not Met**
 
@@ -97,7 +97,7 @@ Expected range: >= 80%
 Validation Criteria 13 at 500 kV: **Met**
 
 #### Validation Criteria 14: Line X/R and MVA
-Validation Criteria 14 at 66 kV: **Not Applicable** (no Birchfield reference data for 66 kV)
+Validation Criteria 14 at 66 kV: **Not Applicable** (no TAMU reference data for 66 kV)
 
 Percentage of lines at 115 kV with X/R ratio between the 10th and 90th percentile: 84.25%
 Percentage of lines at 115 kV with MVA limit between the 10th and 90th percentile: 80.41%
@@ -263,5 +263,5 @@ Validation Criteria 18 at 500 kV: **Met**
 - `CaliforniaTestSystem.aux` in the upload is a Git LFS pointer (132 bytes), not the real file, so the load and generator-status data the script reads from the aux tables were taken from `CaliforniaTestSystem.m` instead (bus `Pd` for load, gen `status` column for committed). Criterion 8 (100% committed) is the most sensitive to this; re-run against the real `.aux` to confirm criteria 3, 4, 8 and 9.
 - Substations are built the same way as the script: transformer-connected buses plus buses within 15 m are merged into one substation.
 - Bugs in the original script that were corrected here: criteria 11 and 13 printed "met" on failure (and 13 decremented the met counter), criterion 14 tested X/R twice instead of X/R and MVA, and criterion 18 used 1.2-2.2 instead of the 1.4-2.6 used in the Illinois output.
-- Transformers are grouped by high-side voltage for criteria 11 and 12. 66 kV has no transformers with a 66 kV high side, and the Birchfield tables have no 66 kV entry, so criteria 11, 12 and 14 are Not Applicable at 66 kV and not counted.
+- Transformers are grouped by high-side voltage for criteria 11 and 12. 66 kV has no transformers with a 66 kV high side, and the TAMU tables have no 66 kV entry, so criteria 11, 12 and 14 are Not Applicable at 66 kV and not counted.
 - "Off by" is the distance to the nearest bound as a percentage of that bound, matching the Illinois output.

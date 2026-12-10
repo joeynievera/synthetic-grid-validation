@@ -1,0 +1,115 @@
+{
+  "country": "South Korea",
+  "expected_ranges": {
+    "source": "Birchfield et al. (2017), real US grids",
+    "changed_for_this_country": []
+  },
+  "baseline": {
+    "label": "KPG 193 (2025)",
+    "transformer_rule": "comment",
+    "substation_grouping": "none",
+    "data_notes": [
+      "transformers identified by rule: comment",
+      "coordinates from korea_bus_metadata_2025.csv (columns bus_id, Latitude, Longitude, name name_English, area area)",
+      "area names from korea_bus_area_codes_2025.csv (columns area, area_name_eng)",
+      "generator metadata row order verified against mpc.gen using column bus_id",
+      "generator names from korea_generator_metadata_2025.csv columns ['plant_name_kor', 'unit_name']",
+      "generator fuel from korea_generator_metadata_2025.csv column gen_type",
+      "extra capacity from korea_solar_generators_2025.csv (columns bus_ID, Pmax [MW]): 193 buses with capacity, 31,964 MW",
+      "extra capacity from korea_wind_generators_2025.csv (columns bus_ID, Pmax [MW]): 94 buses with capacity, 3,017 MW",
+      "extra capacity from korea_hydropower_generators_2025.csv (columns bus_ID, Pmax [MW]): 19 buses with capacity, 6,270 MW"
+    ],
+    "n_buses": 193,
+    "n_substations": 193,
+    "buses_per_substation_mean": 1.0,
+    "pct_sub_lt200kV": 51.295336787564764,
+    "pct_sub_ge201kV": 48.704663212435236,
+    "pct_sub_with_load": 98.44559585492227,
+    "load_per_bus_mean_MW": 307.2369184887368,
+    "total_load_MW": 58077.43784916,
+    "n_negative_load_buses": 3,
+    "pct_sub_with_gen": 29.533678756476682,
+    "n_generators": 190,
+    "gen_cap_to_load_ratio": 1.9237989852476938,
+    "extra_capacity_MW": 41250.6,
+    "gen_cap_to_load_ratio_incl_extra": 2.634067921476199,
+    "pct_gen_25_200MW": 8.947368421052632,
+    "pct_gen_gt200MW": 90.0,
+    "pct_gen_committed": 51.05263157894737,
+    "pct_gen_dispatched_gt80pct": 76.28865979381443,
+    "pct_gen_QP_ratio_in_range": 100.0,
+    "n_transformer_branches": 0,
+    "n_line_branches": 746,
+    "n_cable_branches": 50,
+    "n_lines_joining_different_bus_kV": 346,
+    "n_dclines": 2,
+    "n_areas": 14,
+    "pct_lines_inter_area": 31.635388739946382,
+    "n_xfmr_rateA_missing_or_zero": 0,
+    "pct_xfmr_x_in_0.05_0.2_TRANSFORMER_BASE": NaN,
+    "xfmr_rateA_distinct_values": [],
+    "per_km_reactance_by_kv_median": {
+      "154.0": 0.0014205884627344722,
+      "345.0": 0.00027844834362002077,
+      "765.0": 5.6804497894468615e-05
+    },
+    "lines_per_substation_by_kv": {
+      "154.0": 4.98989898989899,
+      "345.0": 2.8117647058823527,
+      "765.0": 1.4444444444444444
+    },
+    "topology_by_tier": {
+      "<200kV tier": {
+        "kv_range": [
+          60,
+          200
+        ],
+        "line_voltages_present": [
+          154.0
+        ],
+        "n_substations_this_voltage_total": 185,
+        "n_connected_components": 2,
+        "component_sizes": [
+          182,
+          3
+        ],
+        "n_substations_largest_network": 182,
+        "n_lines_largest_network": 490,
+        "lines_per_substation": 2.6923076923076925,
+        "pct_lines_on_mst": 74.79338842975207,
+        "total_length_km": 5613.063357547939,
+        "mst_length_km": 3636.3931785584646,
+        "length_to_mst_ratio": 1.543579883122832,
+        "delaunay_sep_1_pct": 91.32231404958678,
+        "delaunay_sep_2_pct": 8.677685950413224,
+        "delaunay_sep_3plus_pct": 0.0
+      },
+      ">=200kV tier": {
+        "kv_range": [
+          200,
+          10000
+        ],
+        "line_voltages_present": [
+          345.0,
+          765.0
+        ],
+        "n_substations_this_voltage_total": 95,
+        "n_connected_components": 1,
+        "component_sizes": [
+          95
+        ],
+        "n_substations_largest_network": 95,
+        "n_lines_largest_network": 252,
+        "lines_per_substation": 2.6526315789473682,
+        "pct_lines_on_mst": 76.42276422764228,
+        "total_length_km": 4157.162791172464,
+        "mst_length_km": 2400.851540316737,
+        "length_to_mst_ratio": 1.731536799074224,
+        "delaunay_sep_1_pct": 73.98373983739837,
+        "delaunay_sep_2_pct": 24.390243902439025,
+        "delaunay_sep_3plus_pct": 1.6260162601626016
+      }
+    }
+  },
+  "generated": null
+}

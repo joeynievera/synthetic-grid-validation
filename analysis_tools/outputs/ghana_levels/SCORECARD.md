@@ -21,9 +21,9 @@ Details: `level_0/level_0_report.md`
 
 | Check | Result | Agreement | What it means |
 |---|---:|---|---|
-| Birchfield checks within range: Validated V3 | 7 of 25 | - | checks with data where the grid falls in the expected range (realism against the reference grids, not agreement between the two grids) |
-| Birchfield checks within range: Automated | 7 of 25 | - | checks with data where the grid falls in the expected range (realism against the reference grids, not agreement between the two grids) |
-| Same Birchfield verdict as the baseline | 64% | moderate | 16 of 25 checks give both grids the same verdict |
+| TAMU checks within range: Validated V3 | 7 of 25 | - | checks with data where the grid falls in the expected range (realism against the reference grids, not agreement between the two grids) |
+| TAMU checks within range: Automated | 7 of 25 | - | checks with data where the grid falls in the expected range (realism against the reference grids, not agreement between the two grids) |
+| Same TAMU verdict as the baseline | 64% | moderate | 16 of 25 checks give both grids the same verdict |
 | Substations (generated / baseline) | 0.86 | moderate | 77 vs 90 |
 | Lines (in service) (generated / baseline) | 1.31 | low | 219 vs 167 |
 | Total load (MW) (generated / baseline) | 0.79 | moderate | 2,100 vs 2,648 |

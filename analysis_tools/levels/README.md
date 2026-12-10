@@ -30,7 +30,7 @@ From the `analysis_tools` folder:
 The same configs as the other tools are used (see the main [`README.md`](../README.md), section "Validation-level settings"). Outputs go to `<output_dir>/<prefix>_levels/`:
 
     SCORECARD.md      every level's headline numbers on one page (start here)
-    level_0/          level_0_report.md, summary.json, plus copies of the Birchfield results,
+    level_0/          level_0_report.md, summary.json, plus copies of the TAMU results,
                       element comparison and maps
     level_1/          level_1_report.md, CSV tables, corridor_map.html, summary.json
     level_2/          level_2_report.md, CSV tables, summary.json

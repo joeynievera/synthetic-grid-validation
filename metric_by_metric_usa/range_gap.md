@@ -95,7 +95,7 @@ Recorded range entirely inside the band: 2a Substations with a bus below 200 kV,
 
 ## International grids
 
-Ghana (validated V3 and automated), South Korea (KPG 193) and Ukraine, read from `analysis_tools/outputs/ghana_birchfield_results_README.md`, `analysis_tools/outputs/south_korea_kpg_birchfield_results_README.md` and `validation/compare_internation_grids.md`.
+Ghana (validated V3 and automated), South Korea (KPG 193) and Ukraine, read from `analysis_tools/outputs/ghana_tamu_results_README.md`, `analysis_tools/outputs/south_korea_kpg_tamu_results_README.md` and `validation/compare_internation_grids.md`.
 
 - Each cell is the value and how far it is from the band, using the same "Off by" formula as above (*in band* = inside it). **†** marks a value outside the range the US grids recorded.
 - `analysis_tools` measures topology (criteria 15–18) for two voltage tiers, lines below 200 kV and at 200 kV and above, so these rows are compared with the US checks in the same tier. Ukraine gives one value per kV level (110 kV is below 200 kV; 220–750 kV are above), so its cell shows the range across those levels and the % away of the furthest one.

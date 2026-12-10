@@ -4,7 +4,7 @@ This level asks whether the generated grid has about the right amount of everyth
 
 The original tools' full results are copied into this folder:
 
-* `ghana_birchfield_results_README.md`: every Birchfield check, explained (numbers in `ghana_birchfield_results.json`)
+* `ghana_tamu_results_README.md`: every TAMU check, explained (numbers in `ghana_tamu_results.json`)
 * `ghana_element_comparison.md`: element-by-element counts (also reproduced in full below)
 * `ghana_grid_*.html`: interactive maps (open in a browser)
 
@@ -14,9 +14,9 @@ Bands (high / moderate / low) are only a reading aid: for percentages high is 80
 
 | Check | Result | Agreement | What it means |
 |---|---:|---|---|
-| Birchfield checks within range: Validated V3 | 7 of 25 | - | checks with data where the grid falls in the expected range (realism against the reference grids, not agreement between the two grids) |
-| Birchfield checks within range: Automated | 7 of 25 | - | checks with data where the grid falls in the expected range (realism against the reference grids, not agreement between the two grids) |
-| Same Birchfield verdict as the baseline | 64% | moderate | 16 of 25 checks give both grids the same verdict |
+| TAMU checks within range: Validated V3 | 7 of 25 | - | checks with data where the grid falls in the expected range (realism against the reference grids, not agreement between the two grids) |
+| TAMU checks within range: Automated | 7 of 25 | - | checks with data where the grid falls in the expected range (realism against the reference grids, not agreement between the two grids) |
+| Same TAMU verdict as the baseline | 64% | moderate | 16 of 25 checks give both grids the same verdict |
 | Substations (generated / baseline) | 0.86 | moderate | 77 vs 90 |
 | Lines (in service) (generated / baseline) | 1.31 | low | 219 vs 167 |
 | Total load (MW) (generated / baseline) | 0.79 | moderate | 2,100 vs 2,648 |
@@ -153,7 +153,7 @@ Fuel labels are normalized for known synonyms only (e.g. `ng`, `lng` -> `gas`); 
 | Latitude range | 4.939 to 12.340 | 4.943 to 11.057 |  |
 | Longitude range | -4.328 to 1.223 | -2.832 to 1.185 |  |
 
-## Birchfield checks where the two grids get different verdicts
+## TAMU checks where the two grids get different verdicts
 
 | Check | Expected | Validated V3 | Automated |
 |---|---|---|---|
@@ -167,14 +167,14 @@ Fuel labels are normalized for known synonyms only (e.g. `ng`, `lng` -> `gas`); 
 | Lines skipping two or more neighbours (<200kV tier) | 3-10% | 3.1% (Within range) | 2.1% (Too low) |
 | Lines per substation (>=200kV tier) | 1.1-1.4 | 1.00 (Too low) | 1.27 (Within range) |
 
-A different verdict is where the generated grid behaves unlike its baseline on a general statistic. Being outside the US range is not by itself a fault (see the Birchfield README).
+A different verdict is where the generated grid behaves unlike its baseline on a general statistic. Being outside the US range is not by itself a fault (see the TAMU README).
 
 ## Tools run
 
-* Birchfield metrics: done
+* TAMU metrics: done
 * element-by-element table: done
 * maps: done
 
 ## Summary in plain words
 
-In size, Automated has 77 substations against 90 (14% fewer) and 219 lines against 167 (31% more) in service. Its total load is 2,100 MW against 2,648 (21% less) and its generating capacity 5,323 MW against 5,590 (about the same). The biggest difference in amount is the number of generators (1.6 times more in Automated). On the Birchfield statistics, which compare a grid with typical real (US) grids, Validated V3 is within the expected range on 7 of 25 checks and Automated on 7 of 25, and the two get the same verdict on 64% of the checks. Where they differ, Automated is in range and Validated V3 is not on 4 checks (e.g. substations above 200 kV and generators switched on), and the reverse on 4 (e.g. substations with a generator and transformer reactance). Bottom line: Automated has roughly the right amount of substations, buses and generating capacity, and on general statistics it looks about as realistic as Validated V3; whether the same equipment is in the same places is Level 1's question.
+In size, Automated has 77 substations against 90 (14% fewer) and 219 lines against 167 (31% more) in service. Its total load is 2,100 MW against 2,648 (21% less) and its generating capacity 5,323 MW against 5,590 (about the same). The biggest difference in amount is the number of generators (1.6 times more in Automated). On the TAMU statistics, which compare a grid with typical real (US) grids, Validated V3 is within the expected range on 7 of 25 checks and Automated on 7 of 25, and the two get the same verdict on 64% of the checks. Where they differ, Automated is in range and Validated V3 is not on 4 checks (e.g. substations above 200 kV and generators switched on), and the reverse on 4 (e.g. substations with a generator and transformer reactance). Bottom line: Automated has roughly the right amount of substations, buses and generating capacity, and on general statistics it looks about as realistic as Validated V3; whether the same equipment is in the same places is Level 1's question.

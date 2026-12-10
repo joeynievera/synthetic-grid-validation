@@ -5,14 +5,14 @@
   "note": "Baseline only: the comparison rows need a generated grid.",
   "scores": [
     {
-      "name": "Birchfield checks within range: KPG 193 (2025)",
+      "name": "TAMU checks within range: KPG 193 (2025)",
       "value": "6 of 25",
       "band": "-",
       "meaning": "checks with data where the grid falls in the expected range (realism against the reference grids, not agreement between the two grids)"
     }
   ],
   "details": {
-    "birchfield_within_range": {
+    "tamu_within_range": {
       "KPG 193 (2025)": [
         6,
         25

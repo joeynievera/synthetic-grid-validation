@@ -1,4 +1,4 @@
-# Validation pass rates: TAMU / Birchfield synthetic grids
+# Validation pass rates: TAMU synthetic grids
 
 Generated from the summary table in each grid's `validation_output_<grid>.md`, after the criterion fixes from the debug guide (items 1–8) were applied to every `validation_automation_<grid>.py`.
 

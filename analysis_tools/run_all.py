@@ -6,7 +6,7 @@ Run:    python run_all.py configs/<country>.json
 
 Steps:
   1. check_config.py           checks the config and its files; stops here if there are errors
-  2. birchfield_metrics.py     validation checks  -> <prefix>_birchfield_results.json and _README.md
+  2. tamu_metrics.py     validation checks  -> <prefix>_tamu_results.json and _README.md
   3. element_comparison.py     baseline vs. generated table -> <prefix>_element_comparison.md
                                (skipped automatically if the config has no generated grid)
   4. plot_grid_comparison.py   interactive maps -> <prefix>_grid_*.html
@@ -26,7 +26,7 @@ import grid_io
 HERE = os.path.dirname(os.path.abspath(__file__))
 # (short name used with --skip, script, what it does)
 TOOLS = [
-    ("metrics", "birchfield_metrics.py", "validation checks (Birchfield metrics)"),
+    ("metrics", "tamu_metrics.py", "validation checks (TAMU metrics)"),
     ("elements", "element_comparison.py", "element-by-element comparison"),
     ("maps", "plot_grid_comparison.py", "interactive maps"),
 ]
@@ -34,7 +34,7 @@ TOOLS = [
 
 # Runs one script on the config and shows its output as it goes.
 # In:
-#   script - the script's file name, e.g. 'birchfield_metrics.py'
+#   script - the script's file name, e.g. 'tamu_metrics.py'
 #   config - path to the config file
 # Out:
 #   True if the script finished without an error, otherwise False

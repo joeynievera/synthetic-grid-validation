@@ -1,0 +1,8 @@
+{
+  "level": 2,
+  "title": "Electrical parameters",
+  "status": "skipped",
+  "note": "Needs a generated grid; this config has a baseline only.",
+  "scores": [],
+  "details": {}
+}

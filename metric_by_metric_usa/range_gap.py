@@ -25,8 +25,8 @@ One-sided targets ("≥ x%") get 100% as their upper edge, since they are percen
 
 International grids (last section of range_gap.md, and range_gap_international.csv):
 Ghana (V3 and automated), South Korea (KPG 193) and Ukraine values are read from
-  analysis_tools/outputs/ghana_birchfield_results_README.md
-  analysis_tools/outputs/south_korea_kpg_birchfield_results_README.md
+  analysis_tools/outputs/ghana_tamu_results_README.md
+  analysis_tools/outputs/south_korea_kpg_tamu_results_README.md
   validation/compare_internation_grids.md
 (those files are not changed). Each value gets the same % away from the band,
 is checked against the range the US grids recorded, and is added to the
@@ -56,9 +56,9 @@ REPO = HERE.parent
 # not changed.
 # ---------------------------------------------------------------------------
 TOOL_READMES = {  # analysis_tools results READMEs; column label -> name used here
-    REPO / "analysis_tools/outputs/ghana_birchfield_results_README.md":
+    REPO / "analysis_tools/outputs/ghana_tamu_results_README.md":
         {"Validated V3": "Ghana V3", "Automated": "Ghana Auto"},
-    REPO / "analysis_tools/outputs/south_korea_kpg_birchfield_results_README.md":
+    REPO / "analysis_tools/outputs/south_korea_kpg_tamu_results_README.md":
         {"KPG 193 (2025)": "South Korea"},
 }
 UKRAINE_MD = REPO / "validation/compare_internation_grids.md"
@@ -203,8 +203,8 @@ def international_section(d: pd.DataFrame, order: list[str]) -> list[str]:
 
     L = ["", "## International grids", "",
          "Ghana (validated V3 and automated), South Korea (KPG 193) and Ukraine, read from "
-         "`analysis_tools/outputs/ghana_birchfield_results_README.md`, "
-         "`analysis_tools/outputs/south_korea_kpg_birchfield_results_README.md` and "
+         "`analysis_tools/outputs/ghana_tamu_results_README.md`, "
+         "`analysis_tools/outputs/south_korea_kpg_tamu_results_README.md` and "
          "`validation/compare_internation_grids.md`.", "",
          "- Each cell is the value and how far it is from the band, using the same \"Off by\" formula as above "
          "(*in band* = inside it). **†** marks a value outside the range the US grids recorded.",

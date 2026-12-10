@@ -29,7 +29,7 @@ if _missing:
 import networkx as nx  # noqa: E402  (imported after the check above on purpose)
 
 import grid_io  # noqa: E402
-from birchfield_metrics import load_reference  # noqa: E402
+from tamu_metrics import load_reference  # noqa: E402
 
 # Every config key the tools understand. Keys starting with "_" are treated as comments.
 TOP_KEYS = {"country", "output_prefix", "output_dir", "grids", "topology_tiers_kv", "expected_ranges",
@@ -337,7 +337,7 @@ def check(config_path):
                 skipped.append(f"transformer reactance for {d['label']} (no transformers)")
             if d and not d["coords"]:
                 skipped.append(f"map-based network-shape checks for {d['label']} (no coordinates)")
-        rep.note("birchfield_metrics.py will run" + (f"; not available: {'; '.join(skipped)}." if skipped else "."))
+        rep.note("tamu_metrics.py will run" + (f"; not available: {'; '.join(skipped)}." if skipped else "."))
         if "generated" not in cfg["grids"] or not cfg["grids"].get("generated"):
             rep.note("element_comparison.py will be skipped (the config has no 'generated' grid).")
         elif gen:

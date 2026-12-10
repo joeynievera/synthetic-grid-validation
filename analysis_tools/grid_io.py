@@ -1,6 +1,6 @@
 """
 grid_io.py -- shared, country-agnostic loading of MATPOWER grids for the
-validation scripts (birchfield_metrics.py, element_comparison.py,
+validation scripts (tamu_metrics.py, element_comparison.py,
 plot_grid_comparison.py).
 
 Everything country-specific lives in a JSON config file (see configs/), not
@@ -95,7 +95,7 @@ def load_config(path):
             extra["path"] = resolve(extra["path"])
     cfg.setdefault("output_prefix", cfg.get("country", "grid").lower().replace(" ", "_"))
     cfg["output_dir"] = resolve(cfg.get("output_dir", "."))
-    if isinstance(cfg.get("expected_ranges"), str):              # a ranges file, for birchfield_metrics.py
+    if isinstance(cfg.get("expected_ranges"), str):              # a ranges file, for tamu_metrics.py
         cfg["expected_ranges"] = resolve(cfg["expected_ranges"])
     # Extra fuel spellings for this country, e.g. {"gas turbine (ocgt)": "gas"}, added to FUEL_SYNONYMS.
     for raw, clean in (cfg.get("fuel_synonyms") or {}).items():

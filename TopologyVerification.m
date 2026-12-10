@@ -144,7 +144,7 @@ for v = voltageLevels
     fprintf('MST length: %.3f km\n', MST_length_km);
     fprintf('Actual length / MST length: %.3f\n', lengthRatio);
 
-    %% Birchfield verification requirement 13, Line p.u., per-dist. 
+    %% TAMU verification requirement 13, Line p.u., per-dist. 
     % reactance, by kV level
     % branches from Matpower standard - col 3=BR_R, 4=BR_X 6=RATE_A, 9=TAP
     branchR = mpc.branch(:,3);
@@ -171,7 +171,7 @@ for v = voltageLevels
 
 
 %Step 14 stuff but not working right now :(
-   % %% Birchfield verification requirement 14, Line X/R ratio and MVA Limits, by kV level
+   % %% TAMU verification requirement 14, Line X/R ratio and MVA Limits, by kV level
    %  fprintf('\nLine X/R ratio and MVA limit, by kV level\n');
    %  fprintf('%8s %6s | %9s %9s %9s | %9s %9s %9s | %14s\n', ...
    %      'kV','N','XR-10%','XR-Med','XR-90%','MVA-10%','MVA-Med','MVA-90%','%in10-90 (XR/MVA)');

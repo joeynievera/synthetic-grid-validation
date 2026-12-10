@@ -24,7 +24,7 @@ Test configs: `configs/ghana.json` (two grids) and `configs/south_korea_kpg_only
 
 ## Layout (short)
 - `grid_io.py`: the shared loader. `load_comparison(config)` returns `(cfg, baseline, generated or None)`.
-- `birchfield_metrics.py`, `element_comparison.py`, `plot_grid_comparison.py`: the original three tools. Their
+- `tamu_metrics.py`, `element_comparison.py`, `plot_grid_comparison.py`: the original three tools. Their
   outputs go to `outputs/<prefix>_*`. Level 0 reuses them.
 - `levels/`: the validation ladder.
   - `common/sites.py` (substation matching, corridors).
@@ -32,7 +32,7 @@ Test configs: `configs/ghana.json` (two grids) and `configs/south_korea_kpg_only
   - `level_0/`, `level_1/` and `level_2/` (built); `level_3/` to `level_7/` (planned; each has a README with its plan).
   - Outputs go to `outputs/<prefix>_levels/level_<n>/`.
 - `make_cascades_inputs.py` and `compare_cascades_results.py`: Ghana-only Cascades scripts, not part of the runners.
-- `configs/`, `reference/birchfield_2017_us.json` (expected ranges), `inputs/` (source data).
+- `configs/`, `reference/tamu_2017_us.json` (expected ranges), `inputs/` (source data).
 
 ## Rules
 - **Never modify anything in `inputs/`.** Those are the source models.

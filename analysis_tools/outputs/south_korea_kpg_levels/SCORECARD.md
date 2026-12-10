@@ -21,4 +21,4 @@ Details: `level_0/level_0_report.md`
 
 | Check | Result | Agreement | What it means |
 |---|---:|---|---|
-| Birchfield checks within range: KPG 193 (2025) | 6 of 25 | - | checks with data where the grid falls in the expected range (realism against the reference grids, not agreement between the two grids) |
+| TAMU checks within range: KPG 193 (2025) | 6 of 25 | - | checks with data where the grid falls in the expected range (realism against the reference grids, not agreement between the two grids) |

@@ -1,6 +1,6 @@
 # Grid validation results: South Korea
 
-This file explains the numbers in `south_korea_kpg_birchfield_results.json` in plain words.
+This file explains the numbers in `south_korea_kpg_tamu_results.json` in plain words.
 
 ## What was done
 

@@ -23,7 +23,7 @@ Everything is driven by one JSON config per country, so the same code runs on Gh
 - [Tools](#tools)
   - [Checking a config: `check_config.py`](#checking-a-config-check_configpy)
   - [Running everything: `run_all.py`](#running-everything-run_allpy)
-  - [Birchfield metrics: `birchfield_metrics.py`](#birchfield-metrics-birchfield_metricspy)
+  - [TAMU metrics: `tamu_metrics.py`](#tamu-metrics-tamu_metricspy)
   - [Element-by-element comparison: `element_comparison.py`](#element-by-element-comparison-element_comparisonpy)
   - [Maps: `plot_grid_comparison.py`](#maps-plot_grid_comparisonpy)
 - [Validation Levels](#validation-levels)
@@ -50,14 +50,14 @@ Everything is driven by one JSON config per country, so the same code runs on Gh
 | [`grid_io.py`](grid_io.py) | Shared loader used by every tool: reads MATPOWER cases and optional CSV tables, identifies transformers, groups buses into substations |
 | [`check_config.py`](check_config.py) | Checks a config and its files before anything runs; writes nothing |
 | [`run_all.py`](run_all.py) | Runs the config check, then the three original tools below, in order |
-| [`birchfield_metrics.py`](birchfield_metrics.py) | Birchfield (2017) validation checks for each grid |
+| [`tamu_metrics.py`](tamu_metrics.py) | TAMU (2017) validation checks for each grid |
 | [`element_comparison.py`](element_comparison.py) | Element-by-element counts, baseline vs. generated |
 | [`plot_grid_comparison.py`](plot_grid_comparison.py) | Interactive maps of one or both grids |
 | [`levels/`](levels/) | The validation levels (Levels 0 to 2, and folders for Levels 3 to 7). Each level folder also has its own short README |
 | [`make_cascades_inputs.py`](make_cascades_inputs.py) | Ghana only: converts grids into inputs for the Cascades blackout simulator |
 | [`compare_cascades_results.py`](compare_cascades_results.py) | Ghana only: compares the Cascades results of two grids |
 | [`configs/`](configs/) | One config per country (`ghana.json`, `south_korea_kpg_only.json`, `south_korea.json`) and `TEMPLATE_new_country.json` |
-| [`reference/`](reference/) | `birchfield_2017_us.json`: the expected ranges for the Birchfield checks |
+| [`reference/`](reference/) | `tamu_2017_us.json`: the expected ranges for the TAMU checks |
 | [`inputs/`](inputs/) | Case files and data tables (see below) |
 | `outputs/` | Everything the tools write (created automatically) |
 | [`requirements.txt`](requirements.txt) | Python packages |
@@ -111,16 +111,16 @@ It exits with an error code if it finds errors. Run it first whenever you set up
 python run_all.py configs/<country>.json
 python run_all.py configs/<country>.json --skip maps     # leave out a tool: metrics, elements, maps
 ```
-This runs the config check, then the Birchfield metrics, the element-by-element comparison (only if the config has a generated grid), and the maps. It ends with a list of every file written. It does not run the validation levels; use [`levels/run_levels.py`](#running-the-levels) for those.
+This runs the config check, then the TAMU metrics, the element-by-element comparison (only if the config has a generated grid), and the maps. It ends with a list of every file written. It does not run the validation levels; use [`levels/run_levels.py`](#running-the-levels) for those.
 
-### Birchfield metrics: `birchfield_metrics.py`
+### TAMU metrics: `tamu_metrics.py`
 ```shell
-python birchfield_metrics.py configs/<country>.json
+python tamu_metrics.py configs/<country>.json
 ```
 | Output | Contents |
 | --- | --- |
-| `outputs/<prefix>_birchfield_results.json` | Every calculated number |
-| `outputs/<prefix>_birchfield_results_README.md` | Each check in plain words: what it measures, the expected range, and whether each grid is within it |
+| `outputs/<prefix>_tamu_results.json` | Every calculated number |
+| `outputs/<prefix>_tamu_results_README.md` | Each check in plain words: what it measures, the expected range, and whether each grid is within it |
 
 The checks are applied to each grid. The network-shape checks (lines per substation, minimum spanning tree, Delaunay) are done separately for lines below and above 200 kV, using the largest connected part of each.
 
@@ -144,7 +144,7 @@ The checks are applied to each grid. The network-shape checks (lines per substat
 | Total line length / minimum spanning tree length (per tier) | 1.2 – 2.2 |
 | Lines between Delaunay neighbours: separation 1 / 2 / 3+ (per tier) | 65 – 80% / 15 – 25% / 3 – 10% |
 
-These ranges describe **real grids in the United States**. They are stored in [`reference/birchfield_2017_us.json`](reference/birchfield_2017_us.json), not in the code, and a country can change them (see [Expected ranges](#expected-ranges)). A value outside a range is worth a look, but it is not automatically a fault: the country may simply be different, or the model simplified.
+These ranges describe **real grids in the United States**. They are stored in [`reference/tamu_2017_us.json`](reference/tamu_2017_us.json), not in the code, and a country can change them (see [Expected ranges](#expected-ranges)). A value outside a range is worth a look, but it is not automatically a fault: the country may simply be different, or the model simplified.
 
 ### Element-by-element comparison: `element_comparison.py`
 ```shell
@@ -209,21 +209,21 @@ Outputs go to `outputs/<prefix>_levels/`:
 | File / Folder | Contents |
 | --- | --- |
 | `SCORECARD.md` | Every level's headline numbers on one page (start here) |
-| `level_0/` | `level_0_report.md`, `summary.json`, and copies of the Birchfield results, element comparison and maps |
+| `level_0/` | `level_0_report.md`, `summary.json`, and copies of the TAMU results, element comparison and maps |
 | `level_1/` | `level_1_report.md`, CSV tables, `corridor_map.html`, `summary.json` |
 | `level_2/` | `level_2_report.md`, CSV tables, `summary.json` |
 
 ### Level 0: inventory and statistics
 Level 0 runs the three original tools and copies their files into `level_0/`, so every Level 0 result is in one folder. The originals also stay in `outputs/`. It then writes `level_0_report.md`, which contains:
 - **Scorecard:**
-  - how many Birchfield checks each grid passes;
+  - how many TAMU checks each grid passes;
   - on how many checks the two grids get the same verdict;
   - size ratios (generated / baseline) for substations, lines, load and generating capacity.
 - **The full element-by-element comparison**, identical to `<prefix>_element_comparison.md`. Both are written by the same code.
-- **Disagreements:** the Birchfield checks where the two grids get different verdicts.
+- **Disagreements:** the TAMU checks where the two grids get different verdicts.
 - **Summary in plain words.**
 
-With a baseline-only config (such as Korea's KPG 193), only the baseline's Birchfield results are reported.
+With a baseline-only config (such as Korea's KPG 193), only the baseline's TAMU results are reported.
 
 ### Level 1: geometry and topology
 Level 1 asks whether the generated grid puts its substations, lines, load and generation in the same places as the baseline, and connects them the same way. It uses no electrical data. It needs both grids and bus coordinates for both; otherwise it is skipped with a clear message.
@@ -370,16 +370,16 @@ The Ghana config, as an example:
 The other method, **`coordinates`**, merges buses within 1 km of each other (change this with `substation_radius_km`). If a country names its buses differently, e.g. `Tafo-161`, set `"substation_name_pattern": "-\\d+$"`.
 
 ### Expected ranges
-The ranges for the Birchfield checks live in [`reference/birchfield_2017_us.json`](reference/birchfield_2017_us.json). The same file sets the voltage that splits "low" from "high" voltage substations (`substation_voltage_split_kv`, default 200) and the default `topology_tiers_kv`. To use different values for a country, write only the changes into its config:
+The ranges for the TAMU checks live in [`reference/tamu_2017_us.json`](reference/tamu_2017_us.json). The same file sets the voltage that splits "low" from "high" voltage substations (`substation_voltage_split_kv`, default 200) and the default `topology_tiers_kv`. To use different values for a country, write only the changes into its config:
 
 ```json
 "expected_ranges": {
-  "name": "Birchfield (2017) ranges, load per bus adjusted for KPG's regional buses",
+  "name": "TAMU (2017) ranges, load per bus adjusted for KPG's regional buses",
   "ranges": {"load_per_bus_mean_MW": "100-400 MW"}
 }
 ```
 
-Alternatively, copy the reference file, edit it (it only needs the values it changes), and point to it: `"expected_ranges": "../reference/<country>_ranges.json"`. Ranges are written like `"1.2-1.6"`, `"85-100%"`, `"6-18 MW"` or `">=40%"`. The Birchfield README states where its ranges came from and lists every value the config changed.
+Alternatively, copy the reference file, edit it (it only needs the values it changes), and point to it: `"expected_ranges": "../reference/<country>_ranges.json"`. Ranges are written like `"1.2-1.6"`, `"85-100%"`, `"6-18 MW"` or `">=40%"`. The TAMU README states where its ranges came from and lists every value the config changed.
 
 ### Validation-level settings
 All of these are optional; the defaults suit Ghana.
@@ -423,7 +423,7 @@ All of these are optional; the defaults suit Ghana.
 
 ## Notes and Limitations
 - **Only MATPOWER `.m` case files are read.** PSS/E `.raw`, pandapower, PowerModels or PyPSA grids must be converted first.
-- **The Birchfield ranges are US-derived.** Values outside them can reflect a different country or a simplified model, not necessarily an error.
+- **The TAMU ranges are US-derived.** Values outside them can reflect a different country or a simplified model, not necessarily an error.
 - **KPG 193 is built differently from a substation-level grid.**
   - Its `Pd` values are net loads at January 1, hour 1, after renewable, hydro and pumped-storage injections; three buses are negative.
   - `mpc.gen` holds conventional plants only; the other capacity is in the extra CSVs.

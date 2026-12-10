@@ -143,7 +143,7 @@ def pct(n, d):
     return 100.0 * n / d if d else float("nan")
 
 # uses a bunch of inner helper functions and predicate functions (small functions that return booleans)
-# in order to build up one big dict for each of the 18 Birchfield metrics
+# in order to build up one big dict for each of the 18 TAMU metrics
 # again lots of python logic that I trust Claude with understanding
 # BUT with computing topology there is a lot of pretty complex application of topology computing equations
 # to get the MST and Delauney stats (might be worth verifying how accurate these really are)
@@ -197,7 +197,7 @@ def compute_metrics(data, label):
     m["n_transformer_branches"] = len(xfmr)
     m["n_line_branches"] = len(lines)
 
-    # Birchfield Eq. 1: X_pu_on_transformer_base = X_pu_on_system_base * (S_transformer_base / S_system_base).
+    # TAMU Eq. 1: X_pu_on_transformer_base = X_pu_on_system_base * (S_transformer_base / S_system_base).
     # The case format has no explicit transformer-base-MVA field, so rateA (the
     # branch's MVA rating) is used as the best available proxy for each
     # transformer's own base, per common MATPOWER convention.
@@ -227,7 +227,7 @@ def compute_metrics(data, label):
 
     # SUPPLEMENTARY ONLY -- fine-grained per-exact-voltage breakdown (69/161/225/330
     # kept separate, all substations pooled regardless of connectivity). This does
-    # NOT match Birchfield's actual two-tier, largest-network-only definition of
+    # NOT match TAMU's actual two-tier, largest-network-only definition of
     # this metric -- see topology_by_tier below for the metric that does.
     subs_by_kv = defaultdict(set)
     for key, members in subs.items():
@@ -238,7 +238,7 @@ def compute_metrics(data, label):
         kv: lines_by_kv[kv] / len(subs_by_kv[kv]) for kv in subs_by_kv if subs_by_kv[kv]
     }
 
-    # ---- topology, computed per Birchfield's actual protocol: SEPARATELY for
+    # ---- topology, computed per TAMU's actual protocol: SEPARATELY for
     # each voltage tier ("115-200kV" and "201kV+"), restricted to the SINGLE
     # LARGEST connected network at that tier (paper: "subset networks with at
     # least 50 substations" / "Largest Network 201+ kV" / "Largest Network
@@ -334,7 +334,7 @@ if __name__ == "__main__":
     m_v3 = compute_metrics(v3, "Validated V3")
     m_auto = compute_metrics(auto, "Auto-generated")
 
-    with open("output/birchfield_results.json", "w") as f:
+    with open("output/tamu_results.json", "w") as f:
         json.dump({"validated_v3": m_v3, "auto_generated": m_auto}, f, indent=2, default=str)
 
     keys_scalar = [
@@ -360,7 +360,7 @@ if __name__ == "__main__":
     print("  V3:  ", m_v3.get("per_km_reactance_by_kv_median"))
     print("  auto:", m_auto.get("per_km_reactance_by_kv_median"))
 
-    print("\n--- Topology, per Birchfield's actual tiered / largest-network-only protocol ---")
+    print("\n--- Topology, per TAMU's actual tiered / largest-network-only protocol ---")
     for tier in ["115-200kV", "201kV+"]:
         print(f"\n[{tier}]")
         for label, mm in [("Validated V3", m_v3), ("Auto-generated", m_auto)]:

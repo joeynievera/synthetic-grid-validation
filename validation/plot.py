@@ -100,7 +100,7 @@ def repair_v3_fuel(fuel, gens, gentype, surplus_label="ng"):
           f"all generators will be shown as 'unknown' fuel")
     return ["unknown"] * len(gens)
 
-# takes the parsed case from the birchfield validation file's parsing helpers and constructs
+# takes the parsed case from the TAMU validation file's parsing helpers and constructs
 # a structure that will then be parsed into the folium map construct format that I was talking about before
 
 # # "Substations. Buses are grouped into physical substations using the same name-based grouping as the earlier scripts. 

@@ -4,15 +4,15 @@ two grids named in a config file (a baseline and a generated grid) and prints
 a side-by-side comparison. Works for any country; everything country-specific
 is in the config (see configs/ghana.json and configs/south_korea.json).
 
-Run:    python3 birchfield_metrics.py configs/ghana.json
-Output: <output_dir>/<output_prefix>_birchfield_results.json
+Run:    python3 tamu_metrics.py configs/ghana.json
+Output: <output_dir>/<output_prefix>_tamu_results.json
 
 Notes on the method (unchanged from the Ghana version):
   * Topology metrics (lines per substation, MST overlap, length/MST ratio,
     Delaunay separation) are computed separately for each voltage tier and
     only on that tier's largest connected network, following the paper.
   * Transformer reactance is rescaled to each transformer's own MVA base,
-    using rateA as the transformer base (Birchfield Eq. 1).
+    using rateA as the transformer base (TAMU Eq. 1).
   * Geographic metrics need bus coordinates; if a grid has none, they are
     reported as unavailable rather than guessed.
 """
@@ -33,7 +33,7 @@ from grid_io import load_comparison, group_substations, haversine_km
 # in this code. The default file describes real US grids (Birchfield et al., 2017).
 # A country config can replace any of these values with "expected_ranges" (see
 # README.md, "Expected ranges"); "topology_tiers_kv" in a config still overrides the tiers.
-DEFAULT_REFERENCE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "reference", "birchfield_2017_us.json")
+DEFAULT_REFERENCE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "reference", "tamu_2017_us.json")
 
 
 # Loads the expected ranges: the default reference file, then any changes from the config.
@@ -82,7 +82,7 @@ def pct(n, d):
     return 100.0 * n / d if d else float("nan")
 
 
-# The main calculation: every Birchfield metric for one grid.
+# The main calculation: every TAMU metric for one grid.
 # In:
 #   grid - a grid from grid_io.load_grid
 #   tiers - the voltage ranges to check, e.g. {'<200kV tier': [60, 200], ...}
@@ -160,7 +160,7 @@ def compute_metrics(grid, tiers, split_kv=200):
     m["n_dclines"] = len(grid["dclines"])
 
     # Area structure (only when the grid's bus data names an area per bus, e.g. KPG).
-    # Not a Birchfield metric: Kunkolienkar et al. (2026) report that real grids are
+    # Not a TAMU metric: Kunkolienkar et al. (2026) report that real grids are
     # modular, with few lines between areas, and that synthetic grids over-mesh them.
     areas = grid.get("bus_area") or {}
     if areas:
@@ -169,7 +169,7 @@ def compute_metrics(grid, tiers, split_kv=200):
         m["n_areas"] = len(set(areas.values()))
         m["pct_lines_inter_area"] = pct(len(inter), len(lined))
 
-    # Birchfield Eq. 1: X on transformer base = X on system base * (S_xfmr / S_system), rateA as S_xfmr.
+    # TAMU Eq. 1: X on transformer base = X on system base * (S_xfmr / S_system), rateA as S_xfmr.
     sb = grid["baseMVA"]
     xr = [b["x"] * (b["rateA"] / sb) for b in xfmr if b["rateA"] > 0]
     m["n_xfmr_rateA_missing_or_zero"] = len(xfmr) - len(xr)
@@ -300,7 +300,7 @@ SCALAR_ROWS = [
 
 
 # ======================================================================
-# Plain-language report (<output_prefix>_birchfield_results_README.md)
+# Plain-language report (<output_prefix>_tamu_results_README.md)
 # ======================================================================
 # Every metric that has an expected range, in report order:
 # (key in the results, short name, what it checks in plain words).
@@ -530,8 +530,8 @@ def write_readme(cfg, results, tiers, ref, path):
 # In:
 #   (nothing; reads the config path from the command line)
 # Out:
-#   nothing (prints the table and writes two files: <output_prefix>_birchfield_results.json with all
-#   the numbers, and <output_prefix>_birchfield_results_README.md explaining them in plain words)
+#   nothing (prints the table and writes two files: <output_prefix>_tamu_results.json with all
+#   the numbers, and <output_prefix>_tamu_results_README.md explaining them in plain words)
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("config", help="path to a comparison config JSON (e.g. configs/ghana.json)")
@@ -543,7 +543,7 @@ def main():
     grids = [base] + ([gen] if gen else [])
     results = [compute_metrics(g, tiers, ref["substation_voltage_split_kv"]) for g in grids]
 
-    print(f"Birchfield metrics: {cfg.get('country', '')}")
+    print(f"TAMU metrics: {cfg.get('country', '')}")
     print(f"Expected ranges: {ref['name']}" + (f" (changed for this country: {', '.join(ref['changed'])})"
                                                if ref["changed"] else "") + "\n")
     for m in results:
@@ -584,7 +584,7 @@ def main():
                   f"{tr['delaunay_sep_2_pct']} / {tr['delaunay_sep_3plus_pct']})")
 
     os.makedirs(cfg["output_dir"], exist_ok=True)
-    out = os.path.join(cfg["output_dir"], f"{cfg['output_prefix']}_birchfield_results.json")
+    out = os.path.join(cfg["output_dir"], f"{cfg['output_prefix']}_tamu_results.json")
     with open(out, "w") as f:
         json.dump({"country": cfg.get("country"),
                    "expected_ranges": {"source": ref["name"], "changed_for_this_country": ref["changed"]},

@@ -3,11 +3,11 @@ level_0.py -- Level 0 of the validation ladder: inventory and statistics.
 
 Question answered: does the generated grid have about the right amount of
 everything (buses, substations, lines, load, generation), and does it look like
-a real grid on the Birchfield (2017) statistics, as the baseline does?
+a real grid on the TAMU (2017) statistics, as the baseline does?
 
 This level reuses the three original tools, which stay in the analysis_tools
 folder and keep writing their usual files to <output_dir>:
-    birchfield_metrics.py     -> <prefix>_birchfield_results.json and _README.md
+    tamu_metrics.py     -> <prefix>_tamu_results.json and _README.md
     element_comparison.py     -> <prefix>_element_comparison.md   (only with a generated grid)
     plot_grid_comparison.py   -> <prefix>_grid_*.html
 It then copies those files into <output_dir>/<prefix>_levels/level_0/, so every
@@ -30,13 +30,13 @@ import sys
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))
 import grid_io                                            # noqa: E402
-import birchfield_metrics as bm                           # noqa: E402
+import tamu_metrics as bm                           # noqa: E402
 import element_comparison as ec                           # noqa: E402
 from levels.common.report import (ROOT, band, fmt, md_table, write_summary, level_dir,  # noqa: E402
                                   summary_section, ratio_words)
 
 LEVEL, TITLE = 0, "Inventory and statistics"
-TOOLS = [("birchfield_metrics.py", "Birchfield metrics"), ("element_comparison.py", "element-by-element table"),
+TOOLS = [("tamu_metrics.py", "TAMU metrics"), ("element_comparison.py", "element-by-element table"),
          ("plot_grid_comparison.py", "maps")]
 
 
@@ -59,7 +59,7 @@ def run_tool(script, config):
 #   names of the files copied (only files that exist; a tool that did not run has nothing to copy)
 def copy_tool_outputs(cfg, folder):
     prefix = os.path.join(cfg["output_dir"], cfg["output_prefix"])
-    patterns = [prefix + "_birchfield_results.json", prefix + "_birchfield_results_README.md",
+    patterns = [prefix + "_tamu_results.json", prefix + "_tamu_results_README.md",
                 prefix + "_element_comparison.md", prefix + "_grid_*.html"]
     copied = []
     for pat in patterns:
@@ -69,11 +69,11 @@ def copy_tool_outputs(cfg, folder):
     return copied
 
 
-# Gives every Birchfield check a verdict for each grid (same rules as the Birchfield README).
+# Gives every TAMU check a verdict for each grid (same rules as the TAMU README).
 # In:
-#   results - the metrics of each grid (from birchfield_metrics.compute_metrics), baseline first
+#   results - the metrics of each grid (from tamu_metrics.compute_metrics), baseline first
 #   tiers - the voltage tiers for the network-shape checks
-#   ref - the expected ranges (from birchfield_metrics.load_reference)
+#   ref - the expected ranges (from tamu_metrics.load_reference)
 # Out:
 #   rows - list of (check name, expected range, [(value text, verdict) per grid])
 def verdicts(results, tiers, ref):
@@ -103,7 +103,7 @@ def verdicts(results, tiers, ref):
 # In:
 #   labels - grid labels, baseline first
 #   n_in - per grid: (checks within range, checks with data)
-#   rows - every Birchfield check with its verdicts (from verdicts)
+#   rows - every TAMU check with its verdicts (from verdicts)
 #   sizes - (element, baseline value, generated value) rows; empty without a generated grid
 #   disagree - the checks where the two grids get different verdicts
 #   same_pct - share of checks with the same verdict
@@ -113,7 +113,7 @@ def plain_summary(labels, n_in, rows, sizes, disagree, same_pct):
     bl = labels[0]
     if len(labels) == 1:
         outside = [n for n, _, c in rows if c[0][1] in ("Too low", "Too high")]
-        return (f"There is no generated grid in this config, so only {bl} itself was measured. On the Birchfield "
+        return (f"There is no generated grid in this config, so only {bl} itself was measured. On the TAMU "
                 f"statistics, which compare a grid with typical real (US) grids, {bl} is within the expected range "
                 f"on {n_in[0][0]} of {n_in[0][1]} checks. It is outside the range on, for example: "
                 f"{', '.join(o[:1].lower() + o[1:] for o in outside[:5]) or 'none'}. Being outside a US range is not automatically a fault; "
@@ -142,7 +142,7 @@ def plain_summary(labels, n_in, rows, sizes, disagree, same_pct):
         parts.append(f"The biggest difference in amount is the number of {name.split(' (')[0].lower()} "
                      f"({ratio_words(rt, 'more', 'fewer')} in {gl}).")
     (kb, nb), (kg, ng) = n_in
-    parts.append(f"On the Birchfield statistics, which compare a grid with typical real (US) grids, {bl} is within "
+    parts.append(f"On the TAMU statistics, which compare a grid with typical real (US) grids, {bl} is within "
                  f"the expected range on {kb} of {nb} checks and {gl} on {kg} of {ng}, and the two get the same "
                  f"verdict on {fmt(same_pct, 0, '%')} of the checks.")
     gained = [n for n, _, c in disagree if c[1][1] == "Within range"]
@@ -195,7 +195,7 @@ def run(config_path, run_tools=True):
         avail = [r for r in rows if not r[2][i][1].startswith("Not available")]
         k = sum(1 for r in avail if r[2][i][1] == "Within range")
         n_in.append((k, len(avail)))
-        scores.append({"name": f"Birchfield checks within range: {lab}", "value": f"{k} of {len(avail)}",
+        scores.append({"name": f"TAMU checks within range: {lab}", "value": f"{k} of {len(avail)}",
                        "band": "-",
                        "meaning": "checks with data where the grid falls in the expected range (realism against "
                                   "the reference grids, not agreement between the two grids)"})
@@ -205,7 +205,7 @@ def run(config_path, run_tools=True):
         both = [r for r in rows if not any(c[1].startswith("Not available") for c in r[2])]
         disagree = [r for r in both if r[2][0][1] != r[2][1][1]]
         same_pct = 100 * (len(both) - len(disagree)) / len(both) if both else None
-        scores.append({"name": "Same Birchfield verdict as the baseline", "value": fmt(same_pct, 0, "%"),
+        scores.append({"name": "Same TAMU verdict as the baseline", "value": fmt(same_pct, 0, "%"),
                        "band": band(same_pct, "pct"),
                        "meaning": f"{len(both) - len(disagree)} of {len(both)} checks give both grids the same verdict"})
         sb, sg = ec.summarize(base), ec.summarize(gen)
@@ -226,8 +226,8 @@ def run(config_path, run_tools=True):
            "This level asks whether the generated grid has about the right amount of everything, and whether it "
            "looks like a real grid on general statistics (Birchfield et al., 2017), as the baseline does.", "",
            "The original tools' full results are copied into this folder:", "",
-           f"* `{cfg['output_prefix']}_birchfield_results_README.md`: every Birchfield check, explained "
-           f"(numbers in `{cfg['output_prefix']}_birchfield_results.json`)",
+           f"* `{cfg['output_prefix']}_tamu_results_README.md`: every TAMU check, explained "
+           f"(numbers in `{cfg['output_prefix']}_tamu_results.json`)",
            f"* `{cfg['output_prefix']}_element_comparison.md`: element-by-element counts"
            + (" (also reproduced in full below)" if gen else " (not made: no generated grid)"),
            f"* `{cfg['output_prefix']}_grid_*.html`: interactive maps (open in a browser)", "",
@@ -240,14 +240,14 @@ def run(config_path, run_tools=True):
         # the full element-by-element table, identical to <prefix>_element_comparison.md
         ec_lines, _ = ec.render(cfg, base, gen, level=2)
         out += [""] + ec_lines
-        out += ["", "## Birchfield checks where the two grids get different verdicts", ""]
+        out += ["", "## TAMU checks where the two grids get different verdicts", ""]
         if disagree:
             out += md_table(["Check", "Expected", labels[0], labels[1]],
                             [[n, e, f"{c[0][0]} ({c[0][1]})", f"{c[1][0]} ({c[1][1]})"] for n, e, c in disagree], "llll")
         else:
             out.append("None: every check with data gives both grids the same verdict.")
         out += ["", "A different verdict is where the generated grid behaves unlike its baseline on a general "
-                "statistic. Being outside the US range is not by itself a fault (see the Birchfield README)."]
+                "statistic. Being outside the US range is not by itself a fault (see the TAMU README)."]
     if tool_status:
         out += ["", "## Tools run", ""] + [f"* {w}: {s}" for w, s in tool_status]
     out += summary_section(plain_summary(labels, n_in, rows, sizes, disagree, same_pct))
@@ -256,7 +256,7 @@ def run(config_path, run_tools=True):
         f.write("\n".join(out) + "\n")
     write_summary(folder, LEVEL, TITLE, "done", scores,
                   note="" if gen else "Baseline only: the comparison rows need a generated grid.",
-                  extra={"birchfield_within_range": dict(zip(labels, n_in)), "same_verdict_pct": same_pct})
+                  extra={"tamu_within_range": dict(zip(labels, n_in)), "same_verdict_pct": same_pct})
 
     print(f"\nLevel 0 ({TITLE})")
     for s in scores:

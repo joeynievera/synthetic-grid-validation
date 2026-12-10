@@ -19,7 +19,7 @@
 ## Repository Layout
 | Folder / File | Description |
 | --- | --- |
-| [`TAMU_Birchfield_Grids/`](TAMU_Birchfield_Grids/) | Each grid available on the [Electric Grid Test Case Repository](https://electricgrids.engr.tamu.edu/) has a folder and its own validation_automation script. |
+| [`TAMU_Grids/`](TAMU_Grids/) | Each grid available on the [Electric Grid Test Case Repository](https://electricgrids.engr.tamu.edu/) has a folder and its own validation_automation script. |
 | [`California/`](California/) | Validation of the California Test System (CATS) |
 | [`analysis_tools/`](analysis_tools/) | Contains various tools for analyzing international grids. This directory has its own README and toolchain; navigate to within for a more detailed overview. |
 | [`USA-overall/`](USA-overall/) |  |
@@ -48,26 +48,26 @@ Many of the grids in this repository come from the [TAMU Electric Grid Test Case
 Run a script from inside its folder. Results are written to `validation_output_<region>.md` in the same folder.
 
 ```shell
-cd TAMU_Birchfield_Grids/texas
+cd TAMU_Grids/texas
 python validation_automation_texas.py
 ```
 
 ### Grid Rankings
 | Rank | Grid | Case file | Percentage |
 | :---: | --- | --- | :---: |
-| 1 | [illinois](TAMU_Birchfield_Grids/illinois/validation_output_illinois.md) | `ACTIVSg200.aux` | 91.7% |
-| 2 | [western](TAMU_Birchfield_Grids/western/validation_output_western.md) | `ACTIVSg10k.aux` | 86.0% |
-| 3 | [syntheticUSA](TAMU_Birchfield_Grids/syntheticUSA/validation_output_syntheticUSA.md) | `case_SyntheticUSA.m` | 80.6% |
-| 4 | [northeastern](TAMU_Birchfield_Grids/northeastern/validation_output_northeastern.md) | `ACTIVSg25k.aux` | 78.8% |
-| 5 | [southcarolina](TAMU_Birchfield_Grids/southcarolina/validation_output_southcarolina.md) | `ACTIVSg500.aux` | 72.2% |
-| 6 | [eastern](TAMU_Birchfield_Grids/eastern/validation_output_eastern.md) | `ACTIVSg70k.aux` | 69.4% |
-| 7 | [eastwest](TAMU_Birchfield_Grids/eastwest/validation_output_eastwest.md) | `Synthetic_East_West_US.aux` | 67.3% |
-| 8 | [texas](TAMU_Birchfield_Grids/texas/validation_output_texas.md) | `Texas7k_20210804.AUX` | 62.0% |
-| 9 | [memphis](TAMU_Birchfield_Grids/memphis/validation_output_memphis.md) | `MemphisCase2026_Mar7.AUX` | 51.9% |
-| 10 | [midwest](TAMU_Birchfield_Grids/midwest/validation_output_midwest.md) | `Midwest24k_20220923.AUX` | 47.2% |
+| 1 | [illinois](TAMU_Grids/illinois/validation_output_illinois.md) | `ACTIVSg200.aux` | 91.7% |
+| 2 | [western](TAMU_Grids/western/validation_output_western.md) | `ACTIVSg10k.aux` | 86.0% |
+| 3 | [syntheticUSA](TAMU_Grids/syntheticUSA/validation_output_syntheticUSA.md) | `case_SyntheticUSA.m` | 80.6% |
+| 4 | [northeastern](TAMU_Grids/northeastern/validation_output_northeastern.md) | `ACTIVSg25k.aux` | 78.8% |
+| 5 | [southcarolina](TAMU_Grids/southcarolina/validation_output_southcarolina.md) | `ACTIVSg500.aux` | 72.2% |
+| 6 | [eastern](TAMU_Grids/eastern/validation_output_eastern.md) | `ACTIVSg70k.aux` | 69.4% |
+| 7 | [eastwest](TAMU_Grids/eastwest/validation_output_eastwest.md) | `Synthetic_East_West_US.aux` | 67.3% |
+| 8 | [texas](TAMU_Grids/texas/validation_output_texas.md) | `Texas7k_20210804.AUX` | 62.0% |
+| 9 | [memphis](TAMU_Grids/memphis/validation_output_memphis.md) | `MemphisCase2026_Mar7.AUX` | 51.9% |
+| 10 | [midwest](TAMU_Grids/midwest/validation_output_midwest.md) | `Midwest24k_20220923.AUX` | 47.2% |
 | 11 | [california](California/validation_output_california.md) | `CaliforniaTestSystem.aux` | 42.6% |
-| 12 | [florida](TAMU_Birchfield_Grids/florida/validation_output_florida.md) | `Florida_Branches.csv` | 41.2% |
-| 13 | [hawaii](TAMU_Birchfield_Grids/hawaii/validation_output_hawaii.md) | `Hawaii40_20231026.AUX` | 27.8% |
+| 12 | [florida](TAMU_Grids/florida/validation_output_florida.md) | `Florida_Branches.csv` | 41.2% |
+| 13 | [hawaii](TAMU_Grids/hawaii/validation_output_hawaii.md) | `Hawaii40_20231026.AUX` | 27.8% |
 
 Ranked by percentage of criteria met. Click a grid to see its full report.
 

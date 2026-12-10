@@ -1,7 +1,7 @@
 """
 Element-by-element comparison of a generated grid against a baseline grid,
 for any country. The baseline is treated as the "correct answer"; no external
-acceptance ranges are used (that is birchfield_metrics.py's job).
+acceptance ranges are used (that is tamu_metrics.py's job).
 
 Run:    python3 element_comparison.py configs/ghana.json
 Output: <output_dir>/<output_prefix>_element_comparison.md
